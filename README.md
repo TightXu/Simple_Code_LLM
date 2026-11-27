@@ -34,10 +34,11 @@ The reason the scores differ is worth stating plainly: these are the same kind o
 ├── requirements.txt     # Python dependencies (install a CUDA build of PyTorch separately)
 │
 ├── src/                 # all runnable code
-│   ├── train.py         #   unified training (parameterized arch: --num-layers/--d_ff;
-│   │                    #   LR schedules: wsm / wsd / cosine, incl. 353M & 435M both)
+│   ├── train.py         #   unified training (parameterized arch: --num-layers/--d_model/--d_ff;
+│   │                    #   LR schedules: wsm / wsd / cosine, 353M / 435M / 1B)
 │   ├── merge_checkpoints.py           #   uniform checkpoint averaging
 │   ├── merge_checkpoints_weighted.py  #   LR-weighted averaging (used for the 435M merged model)
+│   ├── plot_loss.py     #   training-log → loss curve (the figures in results/)
 │   ├── data/            #   filter.py (strict filtering + copyright), prepare_stream.py
 │   ├── tokenizer/       #   train_tokenizer.py, strip_metadata.py, retokenize.py
 │   └── eval/            #   eval.py — unified multi-model × multi-algorithm × multi-seed
@@ -53,9 +54,9 @@ The reason the scores differ is worth stating plainly: these are the same kind o
 │   └── results/         #   summary tables + every generation, indexed (RAW-INDEX.md)
 │
 ├── archive/353M/        # first version: README / TECHNICAL / CHALLENGES / loss curve
-├── results/             # pretraining loss curves + cross-model comparison figure
+├── results/             # loss curves (353M / 435M / 1B), training logs, comparison figure
 ├── data/README.md       # dataset sources + pipeline reproduction
-├── tokenizer/           # tokenizer_353m.json, tokenizer_435m.json
+├── tokenizer/           # tokenizer_353m.json, tokenizer_435m.json (1B reuses the 435M file, byte-identical)
 └── experiments/         # .gitignored — checkpoints / eval outputs (not in git)
 ```
 
@@ -81,6 +82,8 @@ The 1B rebuild described in [§12](DESIGN.md) is published alongside it:
 
 All four repositories are public on the Hub.
 
+The 1B run keeps its own evidence in the repo rather than only in a table: `results/loss_curve_1b.png` and `results/1b-training-log.csv` (140 logged points from step 5,000 to 630,030; best validation loss 1.1609), the same 32K tokenizer as the 435M (`tokenizer/tokenizer_435m.json` — byte-identical to the file the 1B run used), and the 1B half of [`results/post-training-audit/`](results/post-training-audit/) — every hand-scored sample behind the signature and instruction columns.
+
 ## How to run
 
 Python 3.12 and one CUDA GPU. `pip install -r requirements.txt` (install a CUDA build of PyTorch for your GPU first). Everything below was run on a single RTX 5090.
@@ -98,6 +101,17 @@ py -3.12 src/train.py --mode offline \
     --bin-data data/all/train.bin --val-bin data/all/val.bin \
     --num-layers 22 --d_ff 4096 --lr-schedule wsm \
     --warmup-steps 500 --final-lr-steps 30000 --compile-mode default
+
+# 3b. the 1B run: same script, wider (20 layers / d_model 2048 / 16 heads / d_ff 5120),
+#     630K steps ≈ 30.98B tokens, cooldown over the last 55K steps
+py -3.12 src/train.py --mode offline \
+    --bin-data data/all/train.bin --val-bin data/all/val.bin \
+    --num-layers 20 --d_model 2048 --num-heads 16 --d_ff 5120 --lr-schedule wsm \
+    --warmup-steps 500 --final-lr-steps 55000 --compile-mode default
+
+# 3c. redraw a loss curve from a training log
+py -3.12 src/plot_loss.py --csv results/1b-training-log.csv \
+    --out results/loss_curve_1b.png --title "1B-v3 WSM Training Loss"
 
 # 4. merge: the final model is a weighted average of the last checkpoints, not the last step
 py -3.12 src/merge_checkpoints_weighted.py --ckpt-dir experiments/ckpt_435m \
