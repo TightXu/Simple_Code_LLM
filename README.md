@@ -35,7 +35,8 @@ The reason the scores differ is worth stating plainly: these are the same kind o
 │
 ├── src/                 # all runnable code
 │   ├── train.py         #   unified training (parameterized arch: --num-layers/--d_model/--d_ff;
-│   │                    #   LR schedules: wsm / wsd / cosine, 353M / 435M / 1B)
+│   │                    #   LR schedules: wsm / wsd / cosine, 353M / 435M)
+│   ├── train_wsm.py     #   the 1B trainer: same loop + fp8 and the decay-window schedule
 │   ├── merge_checkpoints.py           #   uniform checkpoint averaging
 │   ├── merge_checkpoints_weighted.py  #   LR-weighted averaging (used for the 435M merged model)
 │   ├── plot_loss.py     #   training-log → loss curve (the figures in results/)
@@ -102,12 +103,15 @@ py -3.12 src/train.py --mode offline \
     --num-layers 22 --d_ff 4096 --lr-schedule wsm \
     --warmup-steps 500 --final-lr-steps 30000 --compile-mode default
 
-# 3b. the 1B run: same script, wider (20 layers / d_model 2048 / 16 heads / d_ff 5120),
-#     630K steps ≈ 30.98B tokens, cooldown over the last 55K steps
-py -3.12 src/train.py --mode offline \
-    --bin-data data/all/train.bin --val-bin data/all/val.bin \
-    --num-layers 20 --d_model 2048 --num-heads 16 --d_ff 5120 --lr-schedule wsm \
-    --warmup-steps 500 --final-lr-steps 55000 --compile-mode default
+# 3b. the 1B run: same data and tokenizer, wider, fp8, and a 10%-decay window
+#     (630K steps ≈ 30.98B tokens; cooldown from ~575K to the end, 2.5e-4 → 1e-4)
+py -3.12 src/train_wsm.py --mode offline \
+    --bin-data data/all/train.bin --val-bin data/all/val.bin --fp8 \
+    --d_model 2048 --num-layers 20 --num-heads 16 --d_ff 5120 \
+    --batch-size 6 --grad-accum 8 --seq-len 1024 --lr 2.5e-4 \
+    --lr-schedule wsd --wsd-decay-fraction 0.0 --warmup-steps 500 \
+    --lr-decay-start-frac 0.10 --lr-decay-hold-frac 0.05 --final-lr 1e-4 \
+    --compile-mode default --max-tokens 31013881856
 
 # 3c. redraw a loss curve from a training log
 py -3.12 src/plot_loss.py --csv results/1b-training-log.csv \
