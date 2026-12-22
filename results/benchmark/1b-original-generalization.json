@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-11",
+  "locked": "2026-12-11T04:57:00.201546+08:00",
+  "winner": "I_576",
+  "models": {
+    "I_576": {
+      "checkpoint_sha256": "32f7cb86d0539e051024222c0b6d2d8427bfbad1d22650cf8a8ad874da79cfa1",
+      "project": {
+        "passed": 26,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 42,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 25,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 20,
+        "total": 164
+      },
+      "originals": {
+        "dev": {
+          "single": {
+            "passed": 266,
+            "total": 792
+          },
+          "paired": {
+            "passed": 97,
+            "total": 396
+          },
+          "families": {
+            "passed": 8,
+            "total": 22
+          }
+        },
+        "legacy": {
+          "single": {
+            "passed": 146,
+            "total": 576
+          },
+          "paired": {
+            "passed": 44,
+            "total": 288
+          },
+          "families": {
+            "passed": 3,
+            "total": 16
+          }
+        },
+        "blind": {
+          "single": {
+            "passed": 47,
+            "total": 720
+          },
+          "paired": {
+            "passed": 18,
+            "total": 360
+          },
+          "families": {
+            "passed": 1,
+            "total": 20
+          }
+        }
+      },
+      "sum_out_of_219": 51
+    },
+    "mix42": {
+      "checkpoint_sha256": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f",
+      "project": {
+        "passed": 31,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 42,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 0,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 22,
+        "total": 164
+      },
+      "originals": {
+        "dev": {
+          "single": {
+            "passed": 12,
+            "total": 792
+          },
+          "paired": {
+            "passed": 1,
+            "total": 396
+          },
+          "families": {
+            "passed": 1,
+            "total": 22
+          }
+        },
+        "legacy": {
+          "single": {
+            "passed": 5,
+            "total": 576
+          },
+          "paired": {
+            "passed": 0,
+            "total": 288
+          },
+          "families": {
+            "passed": 0,
+            "total": 16
+          }
+        },
+        "blind": {
+          "single": {
+            "passed": 16,
+            "total": 720
+          },
+          "paired": {
+            "passed": 0,
+            "total": 360
+          },
+          "families": {
+            "passed": 0,
+            "total": 20
+          }
+        }
+      },
+      "sum_out_of_219": 31
+    },
+    "A": {
+      "checkpoint_sha256": "2e4be529b4940c8ec306b8dce4c308988b241bd8796ff4d1faf60fb7f7e10fc0",
+      "project": {
+        "passed": 35,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 40,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 26,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 23,
+        "total": 164
+      },
+      "originals": {
+        "dev": {
+          "single": {
+            "passed": 125,
+            "total": 792
+          },
+          "paired": {
+            "passed": 30,
+            "total": 396
+          },
+          "families": {
+            "passed": 4,
+            "total": 22
+          }
+        },
+        "legacy": {
+          "single": {
+            "passed": 81,
+            "total": 576
+          },
+          "paired": {
+            "passed": 1,
+            "total": 288
+          },
+          "families": {
+            "passed": 1,
+            "total": 16
+          }
+        },
+        "blind": {
+          "single": {
+            "passed": 60,
+            "total": 720
+          },
+          "paired": {
+            "passed": 11,
+            "total": 360
+          },
+          "families": {
+            "passed": 1,
+            "total": 20
+          }
+        }
+      },
+      "sum_out_of_219": 61
+    },
+    "B": {
+      "checkpoint_sha256": "68f4ee196b903b295855794092a642626f22ec213ef05960c62c1984127e3ba7",
+      "project": {
+        "passed": 35,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 42,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 27,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 26,
+        "total": 164
+      },
+      "originals": {
+        "dev": {
+          "single": {
+            "passed": 124,
+            "total": 792
+          },
+          "paired": {
+            "passed": 28,
+            "total": 396
+          },
+          "families": {
+            "passed": 3,
+            "total": 22
+          }
+        },
+        "legacy": {
+          "single": {
+            "passed": 81,
+            "total": 576
+          },
+          "paired": {
+            "passed": 1,
+            "total": 288
+          },
+          "families": {
+            "passed": 1,
+            "total": 16
+          }
+        },
+        "blind": {
+          "single": {
+            "passed": 62,
+            "total": 720
+          },
+          "paired": {
+            "passed": 12,
+            "total": 360
+          },
+          "families": {
+            "passed": 1,
+            "total": 20
+          }
+        }
+      },
+      "sum_out_of_219": 62
+    }
+  },
+  "target": {
+    "single": false,
+    "paired": false,
+    "families": false
+  },
+  "selection": "Ranked the three finalists on 22 development families under the original three seeds. Ties are broken by family coverage, individual passes and historical project tasks. The 20 new blind families and HumanEval were scored only after this checkpoint was fixed.",
+  "original_tasks": "Each family supplies three parameter values with two requirements under one signature, two indentation conditions and three seeds. The 16 historical families and 20 new families are reported separately.",
+  "decoding": {
+    "max_new": 256,
+    "temperature": 0.2,
+    "top_k": 50,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05
+  },
+  "family_comparisons": {
+    "mix42": {
+      "order": [
+        "single",
+        "both",
+        "family-covered"
+      ],
+      "counts": [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          47,
+          18,
+          1
+        ]
+      ],
+      "denominators": [
+        720,
+        360,
+        20
+      ],
+      "difference_percentage_points": [
+        4.305555555555555,
+        5.0,
+        5.0
+      ],
+      "paired_family_bootstrap_percentile_95": [
+        [
+          -2.2222222222222223,
+          13.333333333333334
+        ],
+        [
+          0.0,
+          15.000000000000002
+        ],
+        [
+          0.0,
+          15.0
+        ]
+      ],
+      "exact_family_signflip_p": [
+        0.5,
+        1.0,
+        1.0
+      ],
+      "families": 20
+    },
+    "A": {
+      "order": [
+        "single",
+        "both",
+        "family-covered"
+      ],
+      "counts": [
+        [
+          60,
+          11,
+          1
+        ],
+        [
+          47,
+          18,
+          1
+        ]
+      ],
+      "denominators": [
+        720,
+        360,
+        20
+      ],
+      "difference_percentage_points": [
+        -1.8055555555555556,
+        1.9444444444444444,
+        0.0
+      ],
+      "paired_family_bootstrap_percentile_95": [
+        [
+          -13.194444444444445,
+          12.222222222222223
+        ],
+        [
+          -9.166666666666666,
+          15.000000000000002
+        ],
+        [
+          -15.0,
+          15.0
+        ]
+      ],
+      "exact_family_signflip_p": [
+        0.9375,
+        1.0,
+        1.0
+      ],
+      "families": 20
+    },
+    "B": {
+      "order": [
+        "single",
+        "both",
+        "family-covered"
+      ],
+      "counts": [
+        [
+          62,
+          12,
+          1
+        ],
+        [
+          47,
+          18,
+          1
+        ]
+      ],
+      "denominators": [
+        720,
+        360,
+        20
+      ],
+      "difference_percentage_points": [
+        -2.0833333333333335,
+        1.6666666666666667,
+        0.0
+      ],
+      "paired_family_bootstrap_percentile_95": [
+        [
+          -13.750000000000002,
+          12.083333333333332
+        ],
+        [
+          -10.0,
+          15.000000000000002
+        ],
+        [
+          -15.0,
+          15.0
+        ]
+      ],
+      "exact_family_signflip_p": [
+        0.90625,
+        1.0,
+        1.0
+      ],
+      "families": 20
+    }
+  },
+  "prior_control_reproduction": {
+    "mix42": {
+      "checkpoint_sha256": true,
+      "project": true,
+      "project_instruction": true,
+      "humaneval_original": true,
+      "humaneval_four_spaces": true,
+      "sum_out_of_219": true,
+      "legacy_single": true,
+      "legacy_paired": true
+    },
+    "A": {
+      "checkpoint_sha256": true,
+      "project": true,
+      "project_instruction": true,
+      "humaneval_original": true,
+      "humaneval_four_spaces": true,
+      "sum_out_of_219": true,
+      "legacy_single": true,
+      "legacy_paired": true
+    },
+    "B": {
+      "checkpoint_sha256": true,
+      "project": true,
+      "project_instruction": true,
+      "humaneval_original": true,
+      "humaneval_four_spaces": true,
+      "sum_out_of_219": true,
+      "legacy_single": true,
+      "legacy_paired": true
+    }
+  },
+  "first_holdout_seal": "044930a3311b91b36ac2d7891a8e37c6624828c30d95941534b03efa24230042",
+  "selection_sha256": "fca9b8bb42501cbe1e06868eb738d005e4f20bf0bf65ced42de68a8ce966e78c",
+  "source_summaries": {
+    "dev/I_576": "4e4f326d3191881ef9d02a3761d28cf98fe510b9c7b5b2f080c3524a0348faf6",
+    "legacy/I_576": "b49d0911ce5f34b55fabc1a62bf3b0497ca4e5c219a3a1b3ea2780b624750a8a",
+    "blind/I_576": "b05cd552f7b60c8010cd709a1f8b19c435aaeaa861f509c009ff3f1782eeebf1",
+    "dev/mix42": "9135bf25a2eb7191708e122e6928a90c3b84f1de2b95f393babe83c5426ca32a",
+    "legacy/mix42": "72ecc4eae311819143fd3e4d1d27f41354aec424eba555ef317e330e336a1760",
+    "blind/mix42": "11fcaa8223359e540c3e68c79202d70cfa98ab37b96e6e423385ab4c2d90de2c",
+    "dev/A": "6b1593592f66d355e3ccd7fba60d06be535cbbe423faaf6aeca4020a8fa09fae",
+    "legacy/A": "2c1e07dd41bf959a56d04e38e05942ad745510ec49bafc0af6d0f3933aad8c2a",
+    "blind/A": "0a547c131a99674e9e3f53dd450a7df893209907af6d9afb25b89364768de731",
+    "dev/B": "a8368ca3e3144f106519dbffda703dc06142fa98e9169263d1af315589078388",
+    "legacy/B": "90125312c16e9a2b27c4268f7e03d57e625eeb223ac09bca8f76ef37bb49f5cf",
+    "blind/B": "1fcc38f0fb5a6ef4f9ad2bd54974128f20ebc131a25e084cd57aa5b026cd9e02"
+  },
+  "excluded_from_training": "Original held-family implementations and project and public references were used solely for exclusion. HumanEval questions and answers were not used to generate training problems."
+}

@@ -12,7 +12,7 @@ import numpy as np
 
 # reuse the filter rules from filter.py
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pretrain_data import (
+from filter import (
     load_tokenizer, is_filename_poison,
     check_l1_framework, check_l2_python2, check_l3_config,
     strip_all_copyright_comments, check_l4_tests, compute_quality_metrics,

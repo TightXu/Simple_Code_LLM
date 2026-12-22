@@ -1,0 +1,3811 @@
+{
+  "scope": "First 28 registered endpoints in the fixed-size follow-up, in actual run order. Development only. No new HumanEval or independent-exam result used for checkpoint choice. This record does not select a public model.",
+  "architecture": {
+    "parameters": 1095845888,
+    "pretraining_tokens": 30977679360
+  },
+  "generation": {
+    "max_new": 256,
+    "temperature": 0.2,
+    "top_k": 50,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05
+  },
+  "design": "22 development families, 3 parameterizations, 2 indentation boundaries and 3 seeds. A pair requires both versions to pass. Intervals resample the 22 whole families jointly 24000 times and are not adjusted for repeated exploration.",
+  "previous_assessment": {
+    "families": 20,
+    "source": "b8eeed7931ad407299e5e14e09999a9d277053753e5f75d553b2400ba315d3db",
+    "models": {
+      "AQ_24": {
+        "both": 2,
+        "covered": 2,
+        "single": 56,
+        "preference": 86,
+        "delta_pairs": 1,
+        "gained_families": 1,
+        "lost_families": 0,
+        "difference_pp_interval": [
+          0.0,
+          0.8333333333333334
+        ],
+        "hash": "d6668c213f23702a98d427449306f5a29123ece034460d7eba63419387bfef7c"
+      },
+      "AO_72": {
+        "both": 1,
+        "covered": 1,
+        "single": 51,
+        "preference": 86,
+        "delta_pairs": 0,
+        "gained_families": 0,
+        "lost_families": 0,
+        "difference_pp_interval": [
+          0.0,
+          0.0
+        ],
+        "hash": "3e9cfeb7e8fde8e606b452c7bf3a62b381fbef5a1de37a7e350551ef2bea10be"
+      },
+      "A": {
+        "both": 0,
+        "covered": 0,
+        "single": 18,
+        "preference": 82,
+        "delta_pairs": -1,
+        "gained_families": 0,
+        "lost_families": 1,
+        "difference_pp_interval": [
+          -0.8333333333333334,
+          0.0
+        ],
+        "hash": "ebb981c278369e319ab16dc90cb79900e6e88b80b818167dbf47d98e69261748"
+      },
+      "I_576": {
+        "both": 1,
+        "covered": 1,
+        "single": 58,
+        "preference": 81,
+        "delta_pairs": 0,
+        "gained_families": 1,
+        "lost_families": 1,
+        "difference_pp_interval": [
+          -0.8333333333333334,
+          0.8333333333333334
+        ],
+        "hash": "4035ff4bafdb05aaceeb7114201fec9361e2aa2d288bb60ad5d2de40de628f49"
+      },
+      "mix42": {
+        "both": 0,
+        "covered": 0,
+        "single": 7,
+        "preference": 76,
+        "delta_pairs": -1,
+        "gained_families": 0,
+        "lost_families": 1,
+        "difference_pp_interval": [
+          -0.8333333333333334,
+          0.0
+        ],
+        "hash": "b7ac2b6cebc16ce2ea7fd4988d74f789faa613b0acd30713b35833cd7384a854"
+      }
+    }
+  },
+  "screening": {
+    "independent": {
+      "alpaca": {
+        "requests": 253,
+        "usable_tests": 133,
+        "qualified": 60,
+        "generated_tokens": 20859,
+        "prompt_tokens": 65878
+      },
+      "evol": {
+        "requests": 1550,
+        "usable_tests": 645,
+        "qualified": 172,
+        "generated_tokens": 148794,
+        "prompt_tokens": 479741
+      },
+      "feedback_unique": {
+        "requests": 1100,
+        "usable_tests": 523,
+        "qualified": 153,
+        "generated_tokens": 108221,
+        "prompt_tokens": 345581
+      },
+      "fuse": {
+        "requests": 1100,
+        "usable_tests": 623,
+        "qualified": 154,
+        "generated_tokens": 112387,
+        "prompt_tokens": 292002
+      },
+      "fuseevol": {
+        "requests": 900,
+        "usable_tests": 358,
+        "qualified": 94,
+        "generated_tokens": 82175,
+        "prompt_tokens": 271981
+      },
+      "genetic": {
+        "requests": 2048,
+        "usable_tests": 799,
+        "qualified": 206,
+        "generated_tokens": 198457,
+        "prompt_tokens": 674796
+      },
+      "interact": {
+        "requests": 854,
+        "usable_tests": 542,
+        "qualified": 240,
+        "generated_tokens": 87747,
+        "prompt_tokens": 262404
+      },
+      "oss": {
+        "requests": 583,
+        "usable_tests": 365,
+        "qualified": 126,
+        "generated_tokens": 61734,
+        "prompt_tokens": 201892
+      },
+      "packages1": {
+        "requests": 2,
+        "usable_tests": 0,
+        "qualified": 0,
+        "generated_tokens": 105,
+        "prompt_tokens": 704
+      },
+      "packages2": {
+        "requests": 4,
+        "usable_tests": 1,
+        "qualified": 0,
+        "generated_tokens": 286,
+        "prompt_tokens": 1392
+      },
+      "real0": {
+        "requests": 1100,
+        "usable_tests": 433,
+        "qualified": 154,
+        "generated_tokens": 97305,
+        "prompt_tokens": 325042
+      },
+      "self": {
+        "requests": 2200,
+        "usable_tests": 1087,
+        "qualified": 510,
+        "generated_tokens": 245458,
+        "prompt_tokens": 706978
+      }
+    },
+    "checks": {
+      "requests": 11694,
+      "usable_tests": 5509,
+      "qualified": 1869,
+      "generated_tokens": 1163528,
+      "prompt_tokens": 3628391
+    },
+    "packs": {
+      "PublicFirst": {
+        "steps": 64,
+        "physical": 2097152,
+        "nonpad": 1987339,
+        "active_labels": 845182,
+        "total_mass": 1953541
+      },
+      "KODfirst": {
+        "steps": 64,
+        "physical": 2097152,
+        "nonpad": 1986962,
+        "active_labels": 867997,
+        "total_mass": 2064778
+      },
+      "NaturalOnly": {
+        "steps": 158,
+        "physical": 5177344,
+        "nonpad": 1727088,
+        "active_labels": 652656,
+        "total_mass": 3263280
+      },
+      "NaturalPlusReview": {
+        "steps": 158,
+        "physical": 5177344,
+        "nonpad": 4905162,
+        "active_labels": 2051267,
+        "total_mass": 5777851
+      },
+      "LocalBreadth": {
+        "steps": 96,
+        "physical": 3145728,
+        "nonpad": 2980809,
+        "active_labels": 1353620,
+        "total_mass": 3789041
+      },
+      "VerifiedCallRelease": {
+        "steps": 649,
+        "physical": 21266432,
+        "nonpad": 7756086,
+        "active_labels": 2897879,
+        "total_mass": 2897879
+      },
+      "Chronological": {
+        "steps": 1118,
+        "physical": 36634624,
+        "nonpad": 36215235,
+        "active_labels": 16294548,
+        "total_mass": 30615853
+      },
+      "Permuted": {
+        "steps": 1118,
+        "physical": 36634624,
+        "nonpad": 36215235,
+        "active_labels": 16294548,
+        "total_mass": 30615853
+      },
+      "TinyStable": {
+        "steps": 48,
+        "physical": 1572864,
+        "nonpad": 1486742,
+        "active_labels": 663535,
+        "total_mass": 1416980
+      },
+      "TinyChange": {
+        "steps": 48,
+        "physical": 1572864,
+        "nonpad": 1486742,
+        "active_labels": 663535,
+        "total_mass": 1416980
+      }
+    },
+    "open_code_instruct": {
+      "rows": 5000000,
+      "files": 50,
+      "eligible": 25903,
+      "selected": 20768,
+      "preflight": 22496,
+      "filtered_types": {
+        "explicit_set_or_hash": 1390,
+        "unspecified_order": 129,
+        "possible_dictionary_view_set": 156
+      },
+      "nested_sets": 52
+    },
+    "review_order_anomaly": {
+      "source": "nv_1ed9e8db0f62884f8004586646a11dfc",
+      "presentations": 2,
+      "raw_cases": 10,
+      "new_cases": 64,
+      "independent_repeats": 12,
+      "results": {
+        "passed": 24
+      },
+      "policy": "Original strict execution retained. Additional diagnostic only for this explicit order-independent contract. Check list type, string element types, multiplicity, case and membership. Do not change any benchmark or add the failed task to the large stream."
+    },
+    "public_mixture": {
+      "reader_evol": 120,
+      "nvextra": 1635,
+      "reader_genetic": 160,
+      "reader_real0": 130,
+      "nvin15": 928,
+      "apps": 185,
+      "reader_oss": 92,
+      "nvin14": 973,
+      "reader_self": 415,
+      "reader_feedback_unique": 116,
+      "reader_interact": 147,
+      "reader_alpaca": 49,
+      "r1_train": 15,
+      "localnv13": 90,
+      "taco0": 1
+    },
+    "noncommercial": {
+      "kodcomplete11": 881,
+      "kod8": 973,
+      "kod0": 973,
+      "reader_fuse": 129,
+      "reader_fuseevol": 78,
+      "kod3": 38
+    }
+  },
+  "execution_feedback": {
+    "BP": {
+      "exact": 1760,
+      "partial": 0,
+      "active": 459,
+      "groups": 1280,
+      "dev": [
+        102,
+        8,
+        297,
+        36,
+        40
+      ]
+    },
+    "CC": {
+      "exact": 1787,
+      "partial": 3368,
+      "active": 1028,
+      "groups": 1280,
+      "dev": [
+        104,
+        7,
+        296,
+        36,
+        39
+      ]
+    },
+    "CN": {
+      "exact": 1751,
+      "partial": 0,
+      "active": 458,
+      "groups": 1280,
+      "dev": [
+        111,
+        9,
+        289,
+        35,
+        41
+      ]
+    },
+    "CR": {
+      "exact": 1755,
+      "partial": 3283,
+      "active": 1023,
+      "groups": 1280,
+      "dev": [
+        111,
+        8,
+        289,
+        35,
+        41
+      ]
+    },
+    "CM": {
+      "exact": 1864,
+      "partial": 0,
+      "active": 466,
+      "groups": 1280,
+      "dev": [
+        94,
+        7,
+        279,
+        35,
+        43
+      ]
+    },
+    "CD": {
+      "exact": 1265,
+      "partial": 3707,
+      "active": 874,
+      "groups": 1024,
+      "dev": [
+        102,
+        7,
+        297,
+        35,
+        37
+      ]
+    }
+  },
+  "scoring_comparison": {
+    "AQ_24": {
+      "greedy": {
+        "single": 100,
+        "both": 39,
+        "families": 7,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "first_sample": {
+        "single": 81,
+        "both": 26,
+        "families": 7,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "likelihood": {
+        "single": 94,
+        "both": 29,
+        "families": 6,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "learned": {
+        "single": 101,
+        "both": 30,
+        "families": 7,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "unavailable_oracle": {
+        "single": 135,
+        "both": 49,
+        "families": 11,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "exploratory_unlabeled_vote": {
+        "single": 99,
+        "both": 37,
+        "families": 7,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      }
+    },
+    "BP_80": {
+      "greedy": {
+        "single": 100,
+        "both": 35,
+        "families": 6,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "first_sample": {
+        "single": 85,
+        "both": 22,
+        "families": 7,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "likelihood": {
+        "single": 97,
+        "both": 30,
+        "families": 6,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "learned": {
+        "single": 104,
+        "both": 31,
+        "families": 7,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "unavailable_oracle": {
+        "single": 137,
+        "both": 53,
+        "families": 11,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      },
+      "exploratory_unlabeled_vote": {
+        "single": 100,
+        "both": 29,
+        "families": 7,
+        "single_out_of": 264,
+        "paired_out_of": 132
+      }
+    }
+  },
+  "models": {
+    "BM_96": {
+      "parent": "Q_384",
+      "sha256": "0bec54f1c7580ed18118654e0cd802f99cb4a1cefae28e2ae0abab944df609ff",
+      "registration": "dd3066868fe12cd33e34836a50cd590d38eea190783f655746a8fdf91c65368b",
+      "summary": "8c5aaf76118250e4655187c282b88d11ec33e118332878c7749884918411424c",
+      "method": "OpenCoder education from Q",
+      "development": {
+        "paired": 94,
+        "coverage": 7,
+        "single": 274,
+        "signature": 31,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 2,
+          "single_pass": 15
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 11,
+          "single_pass": 25
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 378,
+        "single_gained": 14,
+        "single_lost": 37,
+        "pair_gained": 6,
+        "pair_lost": 14,
+        "gained_families": 2,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -5.555555555555555,
+          0.7575757575757575
+        ]
+      },
+      "physical_slots": 3145728
+    },
+    "BN_96": {
+      "parent": "AH_32",
+      "sha256": "22de4e8fb81c61bc9b029938f9c1db2c549acb9f4946fc238522d3fc6883edab",
+      "registration": "142522d708ac0a812f4bece25bf70162209f38a9f17af5c6ba155e919849bf2b",
+      "summary": "7c8ac4f3bfb2a9f3212fd2b08cde31ff08c74141cdaab3b7efab28ee010e7815",
+      "method": "OpenCoder education from AH",
+      "development": {
+        "paired": 93,
+        "coverage": 8,
+        "single": 275,
+        "signature": 31,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "totals_by_code": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "bookends": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 27
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "AH_32",
+        "different_completions": 369,
+        "single_gained": 28,
+        "single_lost": 41,
+        "pair_gained": 5,
+        "pair_lost": 14,
+        "gained_families": 2,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -5.808080808080808,
+          0.25252525252525254
+        ]
+      },
+      "physical_slots": 3145728
+    },
+    "BO_64": {
+      "parent": "Q_384",
+      "sha256": "e87515647497a65be1f51c8d74dbad013a5d3c38d218899941c8ba920ed5c12c",
+      "registration": "dc53c7b5838d8409f226a58c2ea03565e8df8cf1dd6cfaa98948269743295140",
+      "summary": "af10cb6771432cfadc71cf2e1f6e9daadbe170679721cb58589eddb1607a33f1",
+      "method": "KodCode functions",
+      "development": {
+        "paired": 84,
+        "coverage": 7,
+        "single": 265,
+        "signature": 31,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 5,
+          "single_pass": 22
+        },
+        "bookends": {
+          "both_pass": 10,
+          "single_pass": 25
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 14,
+          "single_pass": 31
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 362,
+        "single_gained": 13,
+        "single_lost": 45,
+        "pair_gained": 3,
+        "pair_lost": 21,
+        "gained_families": 1,
+        "lost_families": 4,
+        "paired_change_pp_interval": [
+          -10.85858585858586,
+          0.0
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "BS_64": {
+      "parent": "Q_384",
+      "sha256": "597be9ba11ace599ed8df41515b2fa82bcc99f8a9383166b72571c662eb90aa5",
+      "registration": "73343e9da46ea7ce25ed5b0d269abe0c739f238d093be21ace1bc3ed67188fc6",
+      "summary": "5d41d7474262b64067f3e9c7af4499a011294fbb688668b2846e50c29168673e",
+      "method": "APPS and OpenCodeInstruct",
+      "development": {
+        "paired": 88,
+        "coverage": 6,
+        "single": 264,
+        "signature": 36,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 2,
+          "single_pass": 20
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 352,
+        "single_gained": 17,
+        "single_lost": 50,
+        "pair_gained": 5,
+        "pair_lost": 19,
+        "gained_families": 2,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -12.12121212121212,
+          1.515151515151515
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "BT_64": {
+      "parent": "Q_384",
+      "sha256": "ce2dbc7f6d77e3d2cac3f1060b0ef8a329cf5924e0d618f99a3a9e29c15383a0",
+      "registration": "3add6ec47482dcd3a1ec72e78f668f4c9aede10fdf7b326ccb9e88d4c9763085",
+      "summary": "a97338b9b5f7032afe1d1a221ca053e1bc7000092208cdd4465103fdf14a6e28",
+      "method": "Low-rank adaptation on the BS stream",
+      "development": {
+        "paired": 83,
+        "coverage": 6,
+        "single": 253,
+        "signature": 35,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 12
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 414,
+        "single_gained": 18,
+        "single_lost": 62,
+        "pair_gained": 3,
+        "pair_lost": 22,
+        "gained_families": 0,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -13.131313131313131,
+          0.0
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "BP_80": {
+      "parent": "Q_384",
+      "sha256": "f5519eae35efd7bd0e9f6658bbf16fd731560803781b1113194525447429c257",
+      "registration": "056f79fb18a6a2afdff396e7e0369dca1a31429f1a84eac86c2b6f8f2b9c3d3e",
+      "summary": "d3da4931ee08196696eec13e030401ea674a8b285e46b4bf7800e08add80a046",
+      "method": "Binary execution reward",
+      "development": {
+        "paired": 102,
+        "coverage": 8,
+        "single": 297,
+        "signature": 36,
+        "instruction": 40
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 141,
+        "single_gained": 5,
+        "single_lost": 5,
+        "pair_gained": 3,
+        "pair_lost": 3,
+        "gained_families": 1,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -1.7676767676767675,
+          2.0202020202020203
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "BQ_32": {
+      "parent": "Q_384",
+      "sha256": "a65c4d44dd473d5d70e16276d4f742a0a41d4e9138d5bcae58632ea713d07b8c",
+      "registration": "b893ef05f3da3efdf4da77d089329e36311f868e9d8f2402563fa918791ca329",
+      "summary": "808004eef4d65f2a711f826b4d143fb55c305c82c4d9344d2c961fdca911349f",
+      "method": "Accepted solutions with rehearsal",
+      "development": {
+        "paired": 84,
+        "coverage": 7,
+        "single": 264,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 6,
+          "single_pass": 23
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 30
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 347,
+        "single_gained": 19,
+        "single_lost": 52,
+        "pair_gained": 2,
+        "pair_lost": 20,
+        "gained_families": 1,
+        "lost_families": 6,
+        "paired_change_pp_interval": [
+          -9.854797979797976,
+          -0.5050505050505051
+        ]
+      },
+      "physical_slots": 1048576
+    },
+    "BR_32": {
+      "parent": "Q_384",
+      "sha256": "56b3ab3ec34eb0342f420df901569d671756c3388c9f72377e91517baa9f2d04",
+      "registration": "2ba2c7762d6719accb1d67cad1087284b8f13d8cce12795fd801e9bcc9e6d3f2",
+      "summary": "4e93db142b974700d08a8519119327773f9eeb295c691bf370f5b0e414a492f5",
+      "method": "BQ plus reference-relative preference loss",
+      "development": {
+        "paired": 84,
+        "coverage": 7,
+        "single": 264,
+        "signature": 34,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 6,
+          "single_pass": 20
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 3,
+          "single_pass": 20
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 351,
+        "single_gained": 20,
+        "single_lost": 53,
+        "pair_gained": 6,
+        "pair_lost": 24,
+        "gained_families": 1,
+        "lost_families": 6,
+        "paired_change_pp_interval": [
+          -12.373737373737374,
+          2.0202020202020203
+        ]
+      },
+      "physical_slots": 1048576
+    },
+    "CN_80": {
+      "parent": "AQ_24",
+      "sha256": "01b83fd466e8d57fcb9bb01a0acae9e79f887ef12c63ac44ffeb1a1c3cf3de82",
+      "registration": "79392472f22f66478298c2824798eaeec3df6e13ad289cbdc899c44109c92818",
+      "summary": "24ca9e680c9a2066745ed93f5a1e3da0388d12ef1e575b1f7623505b5c831d04",
+      "method": "Binary execution reward from AQ",
+      "development": {
+        "paired": 111,
+        "coverage": 9,
+        "single": 289,
+        "signature": 35,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 8,
+          "single_pass": 25
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 156,
+        "single_gained": 7,
+        "single_lost": 13,
+        "pair_gained": 3,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.525252525252525,
+          1.0101010101010102
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "CM_80": {
+      "parent": "Q_384",
+      "sha256": "758a63d82699cde44b57fec2842764b98f41fa6cac7609ddf959403ae6a020d1",
+      "registration": "aeca0338be3f5a17f0cc7f756133d7d0142a2d8a6621dd57c299abbd30a57965",
+      "summary": "b77ed1bcd3ba6caf88567398b8d603ebdc98ca57db7b6bcdc1009461cb6c0e63",
+      "method": "BP at four times the peak learning rate",
+      "development": {
+        "paired": 94,
+        "coverage": 7,
+        "single": 279,
+        "signature": 35,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 33
+        },
+        "bookends": {
+          "both_pass": 9,
+          "single_pass": 22
+        },
+        "extract_costs": {
+          "both_pass": 6,
+          "single_pass": 23
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 9,
+          "single_pass": 21
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 284,
+        "single_gained": 16,
+        "single_lost": 34,
+        "pair_gained": 7,
+        "pair_lost": 15,
+        "gained_families": 2,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -7.828282828282828,
+          3.282828282828283
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "CC_80": {
+      "parent": "Q_384",
+      "sha256": "259c2b9f075198c0dd858a67cc4a0caf68439a45850ec736b3b334d92c86816d",
+      "registration": "06feb11bac9f3a02efcd6e12b9ef0e4f97eaae86bf3e21de36192b07f4bf998e",
+      "summary": "aa5f589256bd2dccaee0a3894216702b01fd1b7cd86d59489b707329529ec3a8",
+      "method": "Partial execution credit",
+      "development": {
+        "paired": 104,
+        "coverage": 7,
+        "single": 296,
+        "signature": 36,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 5,
+          "single_pass": 19
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 153,
+        "single_gained": 8,
+        "single_lost": 9,
+        "pair_gained": 7,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.272727272727273,
+          3.787878787878787
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "CD_64": {
+      "parent": "Q_384",
+      "sha256": "79d70124c6dcbad86c258fec73f669b3f5be7426d5255e3e507e0c0e7a6e5ea2",
+      "registration": "fccfdb3d8c5b46ca52c59bdbe78092d8415313b8a96ec0c210e07d4700eb799c",
+      "summary": "66f04c23c814b0695a4bb61df93d3a7753188c475fb631aad7baef7bbece88f3",
+      "method": "Partial credit on KodCode",
+      "development": {
+        "paired": 102,
+        "coverage": 7,
+        "single": 297,
+        "signature": 35,
+        "instruction": 37
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 135,
+        "single_gained": 9,
+        "single_lost": 9,
+        "pair_gained": 5,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -2.525252525252525,
+          2.525252525252525
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CE_48": {
+      "parent": "Q_384",
+      "sha256": "a33de24d6387dd2fdf532abaa31429eed7d088a5b306a6ad56cd5fd1164a7d50",
+      "registration": "55fa01c20a4649800b67743350195d6d8caaa40b91525abeb79d37275fd53fd2",
+      "summary": "a59f56dab052b31a898c36db4527b8afd660989f52ccfe0d381488d61f69d440",
+      "method": "Uniform supervision on TinyPython pairs",
+      "development": {
+        "paired": 103,
+        "coverage": 8,
+        "single": 291,
+        "signature": 34,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 3,
+          "single_pass": 12
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 13,
+          "single_pass": 30
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 361,
+        "single_gained": 23,
+        "single_lost": 29,
+        "pair_gained": 9,
+        "pair_lost": 8,
+        "gained_families": 4,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.7777777777777777,
+          2.7777777777777777
+        ]
+      },
+      "physical_slots": 1572864
+    },
+    "CF_48": {
+      "parent": "Q_384",
+      "sha256": "e248c7e6c188135fae0f1d52e9f9be28f07604b49d877c01a4890dd93e0d852d",
+      "registration": "b84ffc4340ea86c8226954bfd9d4da8e7e5ce04838ec20a1bc862b940beb809a",
+      "summary": "8dd8d2c0c41135b77b177c3fba759ebab6e18c0f88ecc575748f6e640a51b04a",
+      "method": "TinyPython changed token emphasis",
+      "development": {
+        "paired": 100,
+        "coverage": 7,
+        "single": 293,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "residues": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 12,
+          "single_pass": 29
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 351,
+        "single_gained": 23,
+        "single_lost": 27,
+        "pair_gained": 6,
+        "pair_lost": 8,
+        "gained_families": 3,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -3.282828282828283,
+          2.0202020202020203
+        ]
+      },
+      "physical_slots": 1572864
+    },
+    "CI_64": {
+      "parent": "Q_384",
+      "sha256": "b85be52a8ca350b178c645d2e025c043342af7a0438274084a551d590bc5d576",
+      "registration": "f22bd0a3df8664cd8bfe7b793aeb2af4efbcc15ba540d5a33204844c8b87d0c5",
+      "summary": "96f1fa29afb888a35fde5a62605b7dc66a758b52b418ddee4c2ff9a5050cdd52",
+      "method": "BS new labels only",
+      "development": {
+        "paired": 83,
+        "coverage": 5,
+        "single": 231,
+        "signature": 35,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 29
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 498,
+        "single_gained": 10,
+        "single_lost": 76,
+        "pair_gained": 2,
+        "pair_lost": 21,
+        "gained_families": 0,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -13.131313131313131,
+          0.0
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CJ_64": {
+      "parent": "Q_384",
+      "sha256": "ca2218b4be62312bcf7b69bed80cf43eac36be4469fe58cae307aa62d37a925f",
+      "registration": "667fc622cfa177d8e9873f92ebd44df0d3a496565e21ab4295ff0deeb1077ae3",
+      "summary": "cb8d0acba037fcf9693631dfac06b0ce216c3e08e75cbdd0c88ba0c8b011a270",
+      "method": "BS rehearsal only",
+      "development": {
+        "paired": 88,
+        "coverage": 8,
+        "single": 264,
+        "signature": 35,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 18
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 7,
+          "single_pass": 15
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "safety_stock": {
+          "both_pass": 13,
+          "single_pass": 31
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 329,
+        "single_gained": 11,
+        "single_lost": 44,
+        "pair_gained": 4,
+        "pair_lost": 18,
+        "gained_families": 1,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -9.343434343434344,
+          0.7575757575757575
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CQ_64": {
+      "parent": "Q_384",
+      "sha256": "6490008a41dbd0c9f5315b96e3873aab8300c5ab06e22e678e85adc47ceab623",
+      "registration": "f8b28be9d6eebeceec2708637a671180034c87b091ee049eafb45e55126f4979",
+      "summary": "87a28dec2d1357e61144586404f7a85d0d0382d4b8c1d98c07975fc9324ad021",
+      "method": "New labels plus distribution retention",
+      "development": {
+        "paired": 90,
+        "coverage": 6,
+        "single": 278,
+        "signature": 33,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "totals_by_code": {
+          "both_pass": 4,
+          "single_pass": 21
+        },
+        "bookends": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 212,
+        "single_gained": 9,
+        "single_lost": 28,
+        "pair_gained": 2,
+        "pair_lost": 14,
+        "gained_families": 1,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -9.090909090909092,
+          0.25252525252525254
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CR_80": {
+      "parent": "AQ_24",
+      "sha256": "502cd297d84bae5617727d5af29d1dabf572f520c60630559f40fc2c5042537d",
+      "registration": "8e036756907c3a484e7e035a124a4cd11f843228ffa6728575ab7fe86dcd6229",
+      "summary": "2e8b9b96fca159adeff352ea67549961132c64fe40fe62bfffa99819c110cec9",
+      "method": "Partial execution credit from AQ",
+      "development": {
+        "paired": 111,
+        "coverage": 8,
+        "single": 289,
+        "signature": 35,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "extract_costs": {
+          "both_pass": 8,
+          "single_pass": 24
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 157,
+        "single_gained": 8,
+        "single_lost": 14,
+        "pair_gained": 3,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.525252525252525,
+          1.0101010101010102
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "BX_158": {
+      "parent": "AQ_24",
+      "sha256": "fec9e33b5d1c6155f8a0660f4905294bf0b70a1b00513b090534a6f67dbed5c8",
+      "registration": "508799b8685a98a9ec76ba821150dbdcbc3fc352d7a487c81ee7861841c290a6",
+      "summary": "3b5186c4b23283b4aaa0a638785fe330361376821603a5e45d4ac07fa0fde656",
+      "method": "Public mixture only",
+      "development": {
+        "paired": 86,
+        "coverage": 7,
+        "single": 226,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 2,
+          "single_pass": 14
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 4
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 25
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 466,
+        "single_gained": 27,
+        "single_lost": 96,
+        "pair_gained": 6,
+        "pair_lost": 33,
+        "gained_families": 3,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -16.666666666666668,
+          0.5050505050505051
+        ]
+      },
+      "physical_slots": 5177344
+    },
+    "BY_158": {
+      "parent": "AQ_24",
+      "sha256": "3f25e235843b9fca005831bdb5d7ddcce7ab7d5d26e9d0989f1bc5b3033d6ac3",
+      "registration": "f7860c39f12755313f14aabf356654b908a21459b8125d39d36931f32032f59e",
+      "summary": "dad0046b2da7f185fc59c2c22cc5172d1f9780d6759943ecf883a32cf68341ea",
+      "method": "Public mixture with rehearsal",
+      "development": {
+        "paired": 92,
+        "coverage": 7,
+        "single": 246,
+        "signature": 35,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 3,
+          "single_pass": 12
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 14
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 401,
+        "single_gained": 24,
+        "single_lost": 73,
+        "pair_gained": 6,
+        "pair_lost": 27,
+        "gained_families": 3,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -15.151515151515149,
+          1.515151515151515
+        ]
+      },
+      "physical_slots": 5177344
+    },
+    "BZ_96": {
+      "parent": "AQ_24",
+      "sha256": "0ac3a0fd8d22e4e47fa2a32a9a3a287449b2a437e2a2c8edea1093a3f496eaa2",
+      "registration": "823c6ac77c1c9066c9ce291784d98306f6ed829c6c10232c1168883fdaaa0d0c",
+      "summary": "154bce10ba86c4d666d805ca8b1375f4c0059c5d806067771c3d7a6ca64e9e5e",
+      "method": "KodCode and CodeFuse",
+      "development": {
+        "paired": 79,
+        "coverage": 8,
+        "single": 248,
+        "signature": 33,
+        "instruction": 45
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 1,
+          "single_pass": 18
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 9,
+          "single_pass": 24
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 374,
+        "single_gained": 24,
+        "single_lost": 71,
+        "pair_gained": 4,
+        "pair_lost": 38,
+        "gained_families": 2,
+        "lost_families": 6,
+        "paired_change_pp_interval": [
+          -18.181818181818183,
+          -1.0101010101010102
+        ]
+      },
+      "physical_slots": 3145728
+    },
+    "CK_649": {
+      "parent": "Base",
+      "sha256": "e7c4c73a536fd4650a875521db52d0c21aa7e136c99d038272ebda3342323c48",
+      "registration": "8bc4fc3b03397beeb60c828d46ef9e659747003ced9535378935b5bf7b43a488",
+      "summary": "be4b1a909a2990dc20956070de296e8b17aee12353c4ad7577c4a4fa3245f9a4",
+      "method": "Full-corpus screening then SFT from Base",
+      "development": {
+        "paired": 34,
+        "coverage": 5,
+        "single": 130,
+        "signature": 33,
+        "instruction": 26
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "residues": {
+          "both_pass": 12,
+          "single_pass": 27
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "stations": {
+          "both_pass": 2,
+          "single_pass": 12
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 3,
+          "single_pass": 12
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "bookends": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 10,
+          "single_pass": 28
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "safety_stock": {
+          "both_pass": 7,
+          "single_pass": 24
+        }
+      },
+      "change": {
+        "versus": "Base",
+        "different_completions": 792,
+        "single_gained": 123,
+        "single_lost": 18,
+        "pair_gained": 32,
+        "pair_lost": 2,
+        "gained_families": 4,
+        "lost_families": 1,
+        "paired_change_pp_interval": [
+          0.49873737373737953,
+          16.161616161616163
+        ]
+      },
+      "physical_slots": 21266432
+    },
+    "CL_649": {
+      "parent": "Q_384",
+      "sha256": "fbb144fc10c18a6d2f8bb49fd29cb5423e51e7b1fcf621f8903c04b391855b68",
+      "registration": "c256774211fc98c34aa95807bc4be167fbf84acc70757f7c27ed23dd59f9fe30",
+      "summary": "a84ea4c2b48cd9aef6b80f0bcc26f0f6c4259eac787b1388c24031d1c309e640",
+      "method": "Full-corpus screening then SFT from Q",
+      "development": {
+        "paired": 82,
+        "coverage": 6,
+        "single": 247,
+        "signature": 33,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 30
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 31
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 498,
+        "single_gained": 40,
+        "single_lost": 90,
+        "pair_gained": 3,
+        "pair_lost": 23,
+        "gained_families": 0,
+        "lost_families": 4,
+        "paired_change_pp_interval": [
+          -13.131313131313131,
+          -0.25252525252525254
+        ]
+      },
+      "physical_slots": 21266432
+    },
+    "CA_1118": {
+      "parent": "Base",
+      "sha256": "d28a3e29566da927e9719c3e135588f3eec94d24a3476e321bb510ed05454f78",
+      "registration": "d048a8aa9789147c0ee1b5cb834964d69ee8e28e55ca8a80ac96ec43ebd3ca3b",
+      "summary": "638c6ee94cbb7e5b32e99fdc131edb0d6a9e454a74786e50d67e3871f7ed6549",
+      "method": "Three stages in order",
+      "development": {
+        "paired": 73,
+        "coverage": 6,
+        "single": 248,
+        "signature": 32,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 8,
+          "single_pass": 24
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 19
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Base",
+        "different_completions": 792,
+        "single_gained": 235,
+        "single_lost": 12,
+        "pair_gained": 70,
+        "pair_lost": 1,
+        "gained_families": 6,
+        "lost_families": 0,
+        "paired_change_pp_interval": [
+          5.05050505050505,
+          31.81818181818182
+        ]
+      },
+      "physical_slots": 36634624
+    },
+    "CB_1118": {
+      "parent": "Base",
+      "sha256": "8bc486212fe51585123aa6d2419e0c80aed1aa21f2cf854e4cfc1ec0b2b76658",
+      "registration": "847a4d0f7647e831ce12219146796f60e5460b6226aff45dd421f06770456f9b",
+      "summary": "90c4c9f1080401546cd6cd3d0b33522510824ae0258c2283f1ef023ce81c8507",
+      "method": "Same updates permuted",
+      "development": {
+        "paired": 93,
+        "coverage": 6,
+        "single": 273,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "totals_by_code": {
+          "both_pass": 12,
+          "single_pass": 27
+        },
+        "bookends": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 9,
+          "single_pass": 18
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Base",
+        "different_completions": 792,
+        "single_gained": 259,
+        "single_lost": 11,
+        "pair_gained": 89,
+        "pair_lost": 0,
+        "gained_families": 6,
+        "lost_families": 0,
+        "paired_change_pp_interval": [
+          7.575757575757574,
+          39.147727272726726
+        ]
+      },
+      "physical_slots": 36634624
+    },
+    "BU_59": {
+      "parent": "Q_384",
+      "sha256": "bc45f6e709689683c3b856af5be0a004878e935b8a2b11bb7f4d493eadbfa7ae",
+      "registration": "ae9685fff1849437cb0da97e57741f7633dfbf7b4158f812fc7f4e9106c5f6c0",
+      "summary": "cef711c5574cc84991280b9ecbba1ef092917c672a9ea4a33ee417291d5e3489",
+      "method": "Source solutions",
+      "development": {
+        "paired": 92,
+        "coverage": 8,
+        "single": 270,
+        "signature": 31,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "shortlist": {
+          "both_pass": 2,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 6,
+          "single_pass": 24
+        },
+        "bookends": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 373,
+        "single_gained": 18,
+        "single_lost": 45,
+        "pair_gained": 8,
+        "pair_lost": 18,
+        "gained_families": 2,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -7.828282828282828,
+          1.0101010101010102
+        ]
+      },
+      "physical_slots": 1933312
+    },
+    "BV_59": {
+      "parent": "Q_384",
+      "sha256": "a6c144da9fcfef5cc9b15a7a243432cea31cd6f62482f863a9e2b4c21b222880",
+      "registration": "63cfca7f40468eb1669185c8f1fa778db66fb7e04f8a0c88be30a171e0ce55f0",
+      "summary": "eb96cddf4430e8a6952f57c89c098fa4603b33ea5edb2f25f9c3117fcfc177e8",
+      "method": "Verified teacher solutions",
+      "development": {
+        "paired": 94,
+        "coverage": 8,
+        "single": 280,
+        "signature": 35,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "totals_by_code": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "bookends": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 18
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 351,
+        "single_gained": 16,
+        "single_lost": 33,
+        "pair_gained": 7,
+        "pair_lost": 15,
+        "gained_families": 1,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -6.565656565656566,
+          1.515151515151515
+        ]
+      },
+      "physical_slots": 1933312
+    },
+    "BW_59": {
+      "parent": "Q_384",
+      "sha256": "f93209016930e726e2d6298f4aead2dbcd98ea1ff9c877d4d54f8d9359926b44",
+      "registration": "c95bf01453850638bfd81e04e693542686037980e8a9986f81942993e5b85d3b",
+      "summary": "b00291d2dd92826e1242b61bd92d76ab845a1327819da6da852dc82d64ac9a85",
+      "method": "Teacher solutions with one short comment",
+      "development": {
+        "paired": 86,
+        "coverage": 8,
+        "single": 272,
+        "signature": 33,
+        "instruction": 46
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 10,
+          "single_pass": 27
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 10
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 8,
+          "single_pass": 26
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 15
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 29
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 440,
+        "single_gained": 32,
+        "single_lost": 57,
+        "pair_gained": 5,
+        "pair_lost": 21,
+        "gained_families": 3,
+        "lost_families": 4,
+        "paired_change_pp_interval": [
+          -10.1010101010101,
+          0.7575757575757575
+        ]
+      },
+      "physical_slots": 1933312
+    }
+  }
+}

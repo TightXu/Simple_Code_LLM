@@ -196,9 +196,8 @@ def nondeterminism_hint(text: str) -> str | None:
 DOCKER_CANDIDATES = [
     os.environ.get("ESD_DOCKER", ""),
     os.environ.get("DOCKER_BIN", ""),
-    r"C:\Program Files\Docker\Docker\resources\bin\docker.exe",
-    r"C:\Program Files\Docker\Docker\resources\bin\docker",
-    "/c/Program Files/Docker/Docker/resources/bin/docker",
+    *(str(Path(os.environ["ProgramFiles"]) / "Docker/Docker/resources/bin" / exe)
+      for exe in ("docker.exe", "docker") if os.environ.get("ProgramFiles")),
 ]
 
 

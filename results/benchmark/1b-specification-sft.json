@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-08",
+  "base": "Unedited merged 1B checkpoint",
+  "training_steps_per_new_model": 2801,
+  "selection": "Original development families first, then the held-out families and HumanEval.",
+  "new_inputs_per_problem": 28,
+  "models": {
+    "mix42": {
+      "checkpoint_sha256": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f",
+      "step": 2100,
+      "project": {
+        "passed": 31,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 42,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 0,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 22,
+        "total": 164
+      },
+      "sum_out_of_219": 31,
+      "original_single_out_of_576": 5,
+      "original_pair_out_of_288": 0,
+      "expanded_single_out_of_576": 5,
+      "expanded_pair_out_of_288": 0
+    },
+    "A": {
+      "checkpoint_sha256": "2e4be529b4940c8ec306b8dce4c308988b241bd8796ff4d1faf60fb7f7e10fc0",
+      "step": 1050,
+      "project": {
+        "passed": 35,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 40,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 26,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 23,
+        "total": 164
+      },
+      "sum_out_of_219": 61,
+      "original_single_out_of_576": 96,
+      "original_pair_out_of_288": 5,
+      "expanded_single_out_of_576": 81,
+      "expanded_pair_out_of_288": 1
+    },
+    "B": {
+      "checkpoint_sha256": "68f4ee196b903b295855794092a642626f22ec213ef05960c62c1984127e3ba7",
+      "step": 1050,
+      "project": {
+        "passed": 35,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 42,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 27,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 26,
+        "total": 164
+      },
+      "sum_out_of_219": 62,
+      "original_single_out_of_576": 94,
+      "original_pair_out_of_288": 5,
+      "expanded_single_out_of_576": 81,
+      "expanded_pair_out_of_288": 1
+    }
+  },
+  "source_sha256": {
+    "results/comparison.json": "b9a7d0cd734cca8df9d8dfe5addb7d7ad7c40d60146aa0cfbed0366196d31932",
+    "results/edge_audit.json": "38b70c77933492d69f75844f7cbe960045da51e549ecd46f697ec2d22df5db96",
+    "results/independent_recount.json": "c89af7f629c4db8025baee9c9998f7ce10776a527a12e648a85563d14328083b",
+    "results/selection.json": "93d0b7c7ffe574e2197c12229d968603005f0fa006e2b00ff04d0370da7f8e14"
+  }
+}

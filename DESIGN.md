@@ -1,10 +1,8 @@
-# Design Notes — Code LLM 435M
+# CodeLLM design notes
 
-**A clean 31B-token baseline and a controlled ablation framework for small code models.**
+Sections 1–11 document the 435M v2 baseline and its controls. [Section 12](#12-scaling-to-11b) covers the 1B architecture and the October release. [Section 13](#13-post-training-and-intervention-tests) covers later evaluations at the same pretraining budget.
 
-> This document records the design decisions and the evidence behind them: what was built, which decisions were made at each step, and why. The rationale columns are the point of the tables.
->
-> Elsewhere in this repo: the narrative overview is in [`README.md`](README.md), the bug stories are in [`CHALLENGES.md`](CHALLENGES.md), and the supervised fine-tuning experiments on top of this baseline are in [`post-training/POST_TRAINING.md`](post-training/POST_TRAINING.md).
+[Training commands](src/README.md#training-commands) · [Failure analysis](CHALLENGES.md) · [Experiment history](results/README.md) · [435M fine-tuning](post-training/POST_TRAINING.md)
 
 ---
 
@@ -12,9 +10,9 @@
 
 I trained a 434.7M-parameter decoder-only Transformer on 31B tokens of rigorously filtered Python code, and use it as a controlled baseline for ablation studies: which factor determines quality at this size — data quality, data scale, tokenizer, or context length.
 
-It is the second complete version of a from-scratch code-LLM project that started with a 353M model (archived in `archive/353M/`). That first model succeeded (it learned to generate recursive Fibonacci at ~8B tokens) but carried three known defects: loose data filtering, about 8B tokens inadvertently trained twice because resume restarted the dataset from the top, and a mid-training learning-rate increase without resetting the optimizer. An intermediate attempt at this model, "435M v1", then failed outright across 21.5B tokens, and every design decision in this report answers something it exposed; the failure itself is summarized once, in [`CHALLENGES.md`](CHALLENGES.md).
+The 353M predecessor trained on loosely filtered Python code. Its online loader reread earlier files after resume, and one mid-run learning-rate increase reused the old optimizer state. The first 435M attempt used a new model object after resume with an optimizer still attached to the previous one. Its main run reached 12.862B cumulative tokens. [Failure analysis](CHALLENGES.md)
 
-**Headline result**: at similar parameter count, the clean baseline scores **66/100** on a 10-task human-graded code-generation benchmark vs **6/100** for the first model, and continuing to train the first model on repeated data *degraded* it further (4/100), which directly shows what the resume bug cost.
+The August score sheet gave the two 353M checkpoints 6/100 and 4/100, and the merged 435M v2 scored 66/100. A December review of the saved 353M outputs corrected several grades and included an eleventh task, giving 14/110 at step 140,000 and 6/110 at step 280,591. The larger model also had a different corpus, token budget and training procedure. [Historical scores and December review](ablation/README.md#cross-model-comparison-the-headline)
 
 ---
 
@@ -24,7 +22,7 @@ Three public sources, filtered and merged into one continuous 31.01B-token strea
 
 | Dataset | Tokens | Role | Rationale |
 |---|---|---|---|
-| codeparrot_clean | 4.13B | First | Same distribution as the tokenizer training sample — the model's "first language" matches its vocabulary |
+| codeparrot_clean | 4.13B | First | One of the three sources sampled to train the tokenizer |
 | the_stack_v1 (Python) | 18.51B | Second | Bulk and diversity; permissively licensed |
 | star_coder_data (Python) | 8.37B | Third | Different provenance; metadata already stripped |
 
@@ -42,7 +40,7 @@ Three public sources, filtered and merged into one continuous 31.01B-token strea
 | Copyright | license headers (second pass) | first pass left residue |
 | Metadata | `<gh_stars>` / `<filename>` / `<reponame>` prefixes | **20% of star_coder samples** carried these; the earlier pipeline never stripped them |
 
-**Key decision: one merged stream.** I concatenate the three tokenized datasets into a single 62GB `train.bin` and train it as one continuous run (a single 630,979-step LR schedule, computed once). No dataset boundaries, no optimizer resets mid-flight. The 353M first version's training loop, and the abandoned 435M attempt that followed it, both did sequential multi-dataset rounds with an `--auto-resume` flag, and that design is what caused the repeat-training bug described in the introduction. Concatenating into one stream makes that whole class of failure structurally impossible instead of merely avoided.
+I concatenated the three sources in order into one 62 GB training file and used a single learning-rate schedule. Resumes could then restore the token offset within that file. The earlier 353M loader had restarted at its first source file. The failed 435M v1 resume had a separate fault in how it attached the optimizer.
 
 ---
 
@@ -52,7 +50,7 @@ Three public sources, filtered and merged into one continuous 31.01B-token strea
 |---|---|---|
 | Algorithm | Byte-level BPE | same as GPT-2; proven for code |
 | Vocabulary | 32,000 | fits 1024-dim embedding budget |
-| Training data | uniform sample across **all three filtered datasets** (shuffled, 80K rows each) | a tokenizer trained on "the first few files" of one source mismatches the rest; distribution match is the whole point |
+| Training data | Python from all three filtered datasets, targeting 80K records per source | The tokenizer-training script samples each source at regular intervals. |
 | Compression | 3.64 chars/token | +2.6% over the earlier generic BPE (3.54); vocabulary contains `pandas`/`asyncio`/`flask` instead of `ArrayList`/`webpack`/`php` |
 | Special tokens | `<pad>`, `<eos>`, `<unk>` | — |
 
@@ -89,15 +87,15 @@ Input Tokens (seq_len=1024)
 | Parameter | Value | Rationale |
 |-----------|-------|-----------|
 | Parameters | 434.7M | deepest/widest that sustains 52K tok/s at batch 11 on 32GB with compile |
-| Layers | 22 | deeper than the 353M model's 18 (this architecture carried over from the failed 435M v1 unchanged; the architecture was never the problem) |
+| Layers | 22 | inherited from 435M v1, up from 18 in the 353M model |
 | `d_model` | 1024 | standard for this scale |
 | Attention heads | 16 | `d_model / 64` |
 | `d_ff` (SwiGLU) | 4096 | 4.0× expansion |
 | Vocabulary | 32,000 | matched pure-Python BPE |
 | Context length | 1024 | ablation variable (see §8) |
-| Position / Norm / Activation | RoPE / RMSNorm / SwiGLU | identical choices to 353M, kept constant so data factors are the only variables |
+| Position / Norm / Activation | RoPE / RMSNorm / SwiGLU | shared building blocks across the 353M and 435M architectures |
 
-Parameter count is intentionally *not* the experiment: 353M (18L/3840) and 435M (22L/4096) differ, which is why the cross-model comparison (§7.2) is corroborating evidence, not the controlled result. All controlled claims come from the ablation framework (§8), which fixes the 435M architecture.
+The 353M had 18 layers and a 3,840-wide feed-forward block. Both 435M runs had 22 layers and a 4,096-wide feed-forward block. Section 8 lists comparisons within the 435M architecture and the data differences that persisted between runs.
 
 ---
 
@@ -109,7 +107,7 @@ $$\mathcal{L} = -\frac{1}{N} \sum_{i=1}^{N} \log P(y_i \mid x_{<i})$$
 
 No padding-masking subtleties: offline `.bin` packing produces only full 1024-token sequences, so every position is a real training signal.
 
-Perplexity at final val loss 1.2363 ≈ **3.44**: the model's average per-position uncertainty is down to ~3.5 candidate tokens, vs ≈ 7.2 for the failed v1 (1.97).
+The 435M v2 merged checkpoint measured validation loss 1.2363, equivalent to perplexity 3.44 on that evaluation sample.
 
 ---
 
@@ -126,7 +124,7 @@ Perplexity at final val loss 1.2363 ≈ **3.44**: the model's average per-positi
 | Checkpoints | every 5,000 steps + tail every 500 | enables both scaling-law snapshots and merge-window selection |
 | Merge | weighted average of last 10K steps (cooldown segment 30% / stable segment 70% weight, by LR) | treats the cooldown as a distinct quality regime rather than averaging it away |
 
-**Checkpoint hygiene** (each of these cost me a run; see [`CHALLENGES.md`](CHALLENGES.md)): optimizer created *after* resume; `torch.compile` re-applied after resume; `_orig_mod.` prefix stripped on save/load; scheduler reads `initial_lr` not current LR (the active_lr bug that silently killed the first cooldown attempt); `.bin` reads use explicit `encoding="utf-8"` (Windows GBK default crashed a training run at 31%).
+**Resume checks.** Create the optimizer against the restored model, reapply compilation, and strip the compiled-module prefix when saving. The learning-rate scheduler needs the original peak LR when resuming during cooldown. On Windows, the accompanying JSON metadata needs an explicit UTF-8 encoding. [Training incidents](CHALLENGES.md)
 
 ---
 
@@ -142,21 +140,21 @@ Perplexity at final val loss 1.2363 ≈ **3.44**: the model's average per-positi
 | Best val loss in the training log | 1.2416 (step 625,000) |
 | Train loss | ~1.34 |
 
-For reference: failed v1 stuck at val 1.97 (never lower); 353M ended at 1.21 on 16.09B cumulative (10.6B unique) tokens.
+The failed v1 main run had validation plateaus near 1.974 on its StarCoderData stage and 2.317 after switching data. The 353M final value of 1.21 is training loss at 16.09B cumulative tokens.
 
-How these two numbers were measured. The merged model is an average of the last 10K checkpoints (weighted merge, §6), not the last training checkpoint; it is evaluated on the same held-out shard the log evals use (`data/all/val.bin`, 1024-token sequences, a fixed 200-batch sample), which is what makes the row directly comparable to the log. The log row is the minimum of the logged val series. The final checkpoint also carries a `best_val_loss` field of 1.2191, a run-level running minimum that does not match the log (a known behaviour of that field), so the log value is the one used here — same rule as in [`ablation/ABLATION_REPORT.md`](ablation/ABLATION_REPORT.md).
+The merged model averages checkpoints across the final 10,000-step window. A fixed sample of 200 batches from `data/all/val.bin` gave 1.2363. Individual validation entries in the training log came from the corresponding training checkpoints. The final checkpoint also stores a separate running minimum of 1.2191. [Validation protocols](ablation/ABLATION_REPORT.md)
 
-### 7.2 Cross-model human evaluation (353M vs 435M)
+### 7.2 Cross-model algorithm review (353M and 435M)
 
-10 algorithm tasks × 5 seeds, each generation graded 0/1/2 by human review (0 = wrong/noise, 1 = right idea wrong details, 2 = fully correct). Max 100. Script-based pass rates were computed but demoted to auxiliary evidence, because they proved unreliable in both directions (see §8.3).
+The August rubric assigned 0 for an incorrect answer, 1 for the right approach with an error and 2 for a correct implementation. The score table covers ten tasks and five seeds for a maximum of 100 points. The generation set also included `is_prime`, which has no entry in the August scoring sheet. The first five tasks are shown below.
 
 | Model | fib | quicksort | binary_search | two_sum | mergesort | **Total (10 tasks)** |
 |---|---|---|---|---|---|---|
-| 353M @8B | 5 | 1 | 0 | 0 | 0 | **6/100** |
+| 353M @8B, step 140,000 | 5 | 1 | 0 | 0 | 0 | **6/100** |
 | 353M @16B (continued on repeated data) | 3 | 0 | 1 | 0 | 0 | **4/100** |
 | **435M @31B** | 7 | 8 | 8 | 8 | 9 | **66/100** |
 
-Qualitative signature of the gap: the 353M models produce comments, docstrings, or unrelated code where 435M produces working implementations. The 353M@16B regression is the resume bug paying dividends: on the archive's 14-seed human review of both checkpoints, recursive structure on fibonacci fell from 14/14 to 7/14 after the second pass, which was pure repetition (see [`archive/353M/README.md`](archive/353M/README.md)).
+The 353M generations often contain comments, docstrings or unrelated code where the 435M v2 produces a function body. December’s review found working implementations the August sheet had missed, including reverse slicing and a correct list sum at 8B. A separate 14-seed review counted recursive Fibonacci structure on 14/14 samples at the earlier 353M checkpoint and 7/14 at the later one. [353M review](archive/353M/README.md) · [December scores and samples](results/benchmark/README.md)
 
 ### 7.3 Emergence of recursion (scaling snapshot)
 
@@ -172,21 +170,21 @@ Consistent with the 353M finding (breakthrough between 2.6B and 7.7B on a weaker
 
 ### 7.4 Post-training (supervised fine-tuning)
 
-About 30 SFT runs on the merged baseline, evaluated on 11 tasks × 20 attempts per prompt style with hand-audited raw outputs.
+In September, about 30 SFT runs started from the merged 435M v2. The tuning suite had 11 tasks and several evaluation rounds, with up to 20 attempts per prompt style.
 
-The only lever that reliably helped was training on **verified** instruction data (the "gold standard" corpus: instruction examples whose reference solution passes its unit tests). It lifted the natural-language column from 42% (small public-instruction mix, 5-attempt protocol) to 78% with gold data alone, and to 91% at 20-attempt precision. The signature column fell as the gold share rose, and the combined score stayed in the 65–75% band across every gold:signature ratio from 1:1 to 8:1. These are pass rates out of attempts, a different measure from the 0/1/2-graded benchmark in §7.2 and not comparable to it.
+Instruction examples with tested reference solutions improved the natural-language column in the early five-attempt runs. The pass rate rose from 42% for the small public-instruction mix to 78% for verified instruction data alone. The early ratio sweep and later multi-seed evaluation used different protocols.
 
-Random-seed variance (±6 points) was larger than any recipe difference, weight averaging never beat its best parent model, and the leader on the tuning set finished **last** on 12 unseen tasks. The shipped model is the one that validated on the held-out set. Full experiment log, corrections included: [`post-training/POST_TRAINING.md`](post-training/POST_TRAINING.md).
+On twelve additional tasks the tuning-set leader passed 134/240 attempts. The released G9 seed-46 model passed 155/240, the best strict total among seven candidates. [September experiments and held-out counts](post-training/POST_TRAINING.md)
 
-**A stricter second pass (2026-10) overturns part of the paragraph above.** The earlier reading — that the gold:signature ratio only traded between the two columns while the combined score stayed flat — came from pass rates over repeated attempts. Re-running the same question with a 0/1/2 hand-graded protocol on 5 seeds (11 tasks × 5 seeds × 0–2 points = 110 points per column) changes the answer. At equal token budgets a 5:1 gold:signature mix beats gold-only by **17.3 points on the signature column** (176 vs 138 of 220; 10 of 10 variant-seed cells in the same direction), while training gold-only 47% longer (62.4M → 91.8M tokens) moves it by 6 points, inside seed noise. The instruction column is flat across all three arms (192 / 195 / 197 of 220). The mix is therefore not a trade between columns: it buys the signature column outright.
+In October, an 11-task review scored signatures and instructions separately at five generation seeds. The 1B runs provide a matched endpoint at step 2,801. Training on verified instructions followed by signatures gave 85/110 on signatures and 98/110 on instructions. Extending instruction-only training to the same step gave 70/110 and 94/110. Checkpoints selected for their best validation loss were saved at different points and should be compared separately.
 
-The mechanism is now identifiable, and it is a data-format problem, not a capacity one. Gold-only references are written as `def name(...):` + docstring + body, while signature-column prompts ask for the body directly; the model learns to open with a docstring, which lands mis-indented against the prompt and yields code that cannot be assembled (435M's gold-only arm: 24 of 110 samples runnable; the same `sum_list` placeholder pathology scores 0/20 on both models). Signature-style data supplies the literal continuation supervision that fixes it. The cost is interface drift: binary search returns `None` where the baseline returned `-1`. Raw per-item scores for both models: [`results/post-training-audit/`](results/post-training-audit/).
+Some instruction-only generations opened with a docstring or omitted the implementation after the signature. Signature-continuation examples supply direct supervision on the first lines of the body. Source order and corpus content both differ between the two 1B training runs, so their individual contributions remain unresolved. [October scores, reviewers and data order](results/post-training-audit/README.md)
 
 ---
 
 ## 8. Ablation framework
 
-All experiments train the **same 435M architecture from scratch**, with the same tokenizer, batch, LR schedule and val set. One variable at a time.
+This framework keeps the 435M architecture fixed and records training tokens, validation loss and generation settings. The two 18B comparisons also differ in corpus composition and data repetition.
 
 ### 8.1 Design
 
@@ -202,7 +200,7 @@ All experiments train the **same 435M architecture from scratch**, with the same
 
 | Experiment | Result | Status |
 |-----------|--------|--------|
-| Data quality @1B | no-filter val 1.91 vs filtered 1.71 → filtering is worth ~0.2 val loss at 1B tokens | done |
+| Data quality @1B | Pilot validation loss 1.71 for the filtered run and 1.91 for the weak-filter run | done |
 | Data quality @18B | 18.004B vs 18.002B tokens: filtered val 1.4103 vs no-filter 1.4315 at the mark, −0.118 mean over 73 token-aligned points, both 0/50 on the five-algorithm suite, HumanEval 4/1,630 vs 0/1,630 | done ([`ablation/ABLATION_REPORT.md`](ablation/ABLATION_REPORT.md)) |
 | Scaling (recursion emergence) | §7.3 above | first pass |
 | Tokenizer | closed by design, not run: 32K→64K vocabulary buys +1.6–2.8% compression for +7.5–15.1% parameters | closed |
@@ -213,9 +211,9 @@ All experiments train the **same 435M architecture from scratch**, with the same
 
 Five evaluation failures were diagnosed and fixed over the course of this project, and they generalize:
 
-1. **Script pass-rates cheat**: a test asserting output correctness is passed by `return arr.sort()`, so the model "solved" quicksort with a builtin. Fix: implementation checks (does binary search actually contain a `mid`? is `sort()` banned?) plus human grading.
-2. **Script pass-rates false-negative**: logically correct solutions failed on tab/space mixing (TabError). Fix: human review as the primary metric, scripts as secondary.
-3. **Base models don't read docstrings**: a from-scratch (non-instruction-tuned) model treats a docstring as the end of the function and continues with comments/test code — standard HumanEval prompts pass no problem on any checkpoint (0/164 problems). Fix: docstring-free prompts (`def fibonacci(n):` + trailing indent), which is also how the 353M numbers were obtained. HumanEval is kept in the harness for completeness with this caveat.
+1. A quicksort that calls `arr.sort()` and then returns the sorted list can pass a value check. The evaluator also inspects the implementation.
+2. **Formatting failures.** The early 435M review awarded partial credit when a recognizable algorithm failed to run because of indentation. The December execution tables count a `TabError` as a failed program and list review points separately.
+3. The base models often continued a HumanEval docstring with comments or test code. The September 18B run did solve `HumanEval/30` in four samples from the filtered checkpoint. Bare-signature tasks and standard HumanEval prompts are reported separately. [18B evaluation](ablation/ABLATION_REPORT.md)
 4. **Batch generation OOMs**: per-sample generation (≈1GB peak) vs batched attention-mask generation (5× estimated peak, SDPA inefficiency).
 5. **Reference-pass false negatives for docstring-writers** (found 2026-09-10): even with docstring-free *prompts*, a model trained on GitHub-style code writes a docstring first (`"""Binary search..."""`), consumes the generation budget, and leaves the function body truncated. Judging the raw continuation text → 0% pass on logically-correct implementations.
 
@@ -227,15 +225,15 @@ Five evaluation failures were diagnosed and fixed over the course of this projec
 
 ## 9. Discussion
 
-### Data quality is a multiplier, not an additive term
+### Differences between the two 435M runs
 
-The same 435M architecture produced no usable generation at all when fed v1's mismatched pipeline (training-log val 1.97) and scores 66/100 when fed the clean pipeline (training-log val 1.27 at the 31B mark; the merged checkpoint measures 1.2363, §7.1). Nothing about the model changed. The v1→v2 delta decomposes into: **a resume path that actually works** (v1's optimizer-references-dead-model bug froze training; its val 1.97 is that bug, not a data-law failure), a matched tokenizer, metadata stripping, data order, and zero repetition. Each is individually small, and jointly they are decisive.
+The 435M v2 retained the dimensions of v1. Its changes included fixing optimizer ownership after resume, training a tokenizer on filtered Python, stripping repository metadata, revising the order of sources and tracking a single packed stream. The 66/100 generation review applies to v2. The failed v1 checkpoint was diagnosed separately.
 
-353M's still-decent generation with its own loose tokenizer shows that the tokenizer mismatch was a supporting factor rather than the primary culprit. The frozen-training bug is the primary one.
+The optimizer error was reproduced independently. The full rebuild changed several other factors at once.
 
-### Loss orders models but does not measure them
+### What the loss figures measure
 
-val loss ordered every model correctly (1.97 → 1.27 → 1.21), but within-model claims such as "is 16B better than 8B?" were invisible or *inverted* in loss (0.91 best vs 1.21 final) while human review showed an unambiguous regression. The three loss numbers are not measured the same way: 1.97 and 1.27 are training-log val for the two 435M attempts at the 31B mark, 1.21 is the 353M's final under a cosine schedule, and the 435M's merged checkpoint measures 1.2363 (§7.1). For small models, loss is a coarse instrument.
+The 353M final training loss, the two v1 validation plateaus and the v2 merged-model evaluation came from different measurements. For the 8B versus 16B comparison, the August rubric and the 14-seed recursive-structure check provide direct observations of generation behavior.
 
 ### The v1 failure produced the v2 design
 
@@ -243,12 +241,13 @@ Every design decision in this report maps to a specific v1 failure, and the v1 p
 
 ---
 
-## 10. Future work
+## 10. Follow-up work on the 435M baseline
 
-1. **The no-filter run at 31B.** The 18B comparison is done and reported in [`ablation/ABLATION_REPORT.md`](ablation/ABLATION_REPORT.md): filtering wins, but the val-loss gap narrows from −0.13/−0.14 mid-training to −0.067 in the last window and −0.021 at the 18B mark. Whether it closes or inverts once the no-filter arm sees 31B unique tokens is still open.
+1. **A 31B weak-filter run.** In the completed 18B comparison the gap in validation loss narrowed to 0.021 at the matched endpoint. Evaluating fresh, composition-matched data would help separate filtering from the replayed 5.97B tokens. [18B comparison](ablation/ABLATION_REPORT.md)
 2. **Tokenizer and context-length ablations.** Closed by design at this scale rather than skipped (see [`ablation/README.md`](ablation/README.md)); worth revisiting only with a budget of tens of billions of tokens per arm.
 3. **Schedule ablation** (WSM+merge vs full cosine), not run.
-4. **Fine-tuning on the clean baseline**: done (about 30 runs; see [`post-training/POST_TRAINING.md`](post-training/POST_TRAINING.md)). The open question is the one that report ends on: whether execution-feedback preference learning beats further data/recipe tuning.
+4. **Fine-tuning.** The [September study](post-training/POST_TRAINING.md) covered about 30 runs. The later execution-feedback trial used a 1B model, so it leaves the corresponding comparison at 435M open.
+
 **Public release (done).** The checkpoints are on Hugging Face Hub — [`TightX/code-llm-435m-base`](https://huggingface.co/TightX/code-llm-435m-base) (merged pretraining weights) and [`TightX/code-llm-435m-sft`](https://huggingface.co/TightX/code-llm-435m-sft) (instruction-tuned) — and this repo carries the complete ablation tables and reports. Both Hub repositories are public.
 
 ---
@@ -258,24 +257,40 @@ Every design decision in this report maps to a specific v1 failure, and the v1 p
 - **Silent bugs are the expensive ones.** The optimizer-referencing-a-dead-model bug ran for days, producing healthy-looking logs and no learning. Every resume path now gets an object-identity audit.
 - **Distribution match is the deepest recurring theme**: tokenizer↔data, fine-tune-data↔eval-task, filter-rule↔corpus. Three different bugs, one principle.
 - **Windows is a real training platform, with real footguns**: commit-memory OOM masquerading as VRAM OOM, GBK default encodings, CUDA-graph slowdowns on sm_120. All documented in CHALLENGES.md.
-- **Evaluation is a research problem**: the project had to build, and then partially dismantle, an execution-based harness before concluding that human-graded generation with fixed prompts is the honest metric at this scale.
+- **Inspect generated code.** Reviewing the output showed where the execution tests rewarded shortcut implementations and where a useful partial implementation scored zero under a strict test.
 - **Write the post-mortem while it hurts.** The v1 failure log is the reason v2 could be trained once, cleanly, in one pass.
 
 ---
 
-## 12. Scaling to 1.1B: what survives
+## 12. Scaling to 1.1B
 
-The 435M was rebuilt at 1.1B (20 layers, d_model 2048, 16 heads, d_ff 5120, 32K vocab; 1,096M parameters) on the same pipeline, the same tokenizer and the same WSM schedule: 630,120 steps, 30.98B tokens, best validation loss 1.1609, final model merged from the last 21 checkpoints. The second model exists to test which conclusions survive a change of scale, not to win a benchmark.
+The 1,095,845,888-parameter model has 20 layers, width 2,048, 16 heads and feed-forward width 5,120. It reused the 435M v2 tokenizer and packed Python corpus for a new FP8 pretraining run. The 1B export is an equal average of the last 21 checkpoints. Its source metadata records step 630,000 and 30,977,679,360 tokens. The training log recorded validation loss 1.160929 at that step. [1B training log](results/1b-training-log.csv)
 
-**The evaluation.** 11 tasks × 5 seeds, every sample graded 0/1/2 by hand — 110 points per column per checkpoint. Script pass rates are reported alongside but never used as the metric; on one arm they under-scored 41 of 66 correct answers, and on a base-model shard they failed 79 of 165 answers that a human credited.
+**The evaluation.** Each column contains 11 tasks at five generation seeds, scored 0, 1 or 2 per output. The review was AI-assisted. For example, the mix42 instruction report names a Hermes subagent as reviewer. The separately recorded `script_passed` field measures execution. [Review protocol and samples](results/post-training-audit/README.md)
 
-**What survived.** First, SFT is a net gain at both scales. On the instruction column every fine-tuned arm is at or above its own base on all five seeds (6/6 arms × 5/5 seeds non-negative); on the 435M's signature column all six arms are non-negative on 5/5 seeds. Second, *the choice of base checkpoint stops mattering once you fine-tune it*. Before SFT the 435M's three checkpoints are 39 points apart on the signature column (57 / 40 / 18); after SFT its six arms fit inside 9 points (79–88). On the 1B the per-seed ordering flips outright — `merged > final > best_val` holds on 2 of 5 seeds, and one seed has `merged` last with five tasks at zero. Third, the base ranking is column-sensitive: `final` trails the other two on the 435M's instruction column by 28 points, while `best_val` is last on both models' signature columns.
+The 435M base checkpoints span 39 rubric points on signatures (57, 40 and 18). Their six G9 fine-tuned variants span 9 points (79–88). The relative ranking of base checkpoints varied with the task format and generation seed.
 
-**What did not survive.** Confidence attached to single-seed numbers. Each of the 435M's recipe choices was originally made on one seed per cell; re-running the same recipes with five seeds leaves the direction intact but shows that the per-seed spread is the same size as several of the differences being ranked. The rule that came out of this (§8.3) is blunt: if the gap is smaller than the per-seed spread, the honest statement is that this amount of data cannot separate the arms.
+On the 1B audit, the merged base scored 61/110 on signatures and 83/110 on instructions. The released mix42 SFT scored 91/110 and 97/110. These figures are the two prompt columns of the October review.
 
-**The signature-column fix carries over.** The 5:1 mix lifts the 1B's signature column from 65/67 to **85/91** of 110 with the instruction column unchanged (95/97 → 98/97), and the equal-token control in §7.4 attributes that gain to composition rather than to the extra 47% of data. The best single 1B checkpoint by combined score is the mix arm on the `merged` base at selection point `best_val`: 91 + 97 = 188 of 220.
+The 1B full training pool contained 62.476M verified instruction tokens followed by 29.398M signature tokens (2.125:1). At the best validation save, 6,248 of 67,200 consumed chunks came from the signature pool. The log puts that save at step 2,100, while the saved step field still read 2,000. The source weights and BF16 export matched on all 143 tensors. The September 435M release used the reverse source order and a 4.902:1 full-pool ratio. [Training order and checkpoint selection](results/post-training-audit/README.md#training-order-and-checkpoint-selection)
 
-The weights are published as [`TightX/code-llm-1b-base`](https://huggingface.co/TightX/code-llm-1b-base) and [`TightX/code-llm-1b-sft`](https://huggingface.co/TightX/code-llm-1b-sft); each repository carries the weights, the tokenizer, the config and a model card with the architecture table. Raw per-item scores for both models: [`results/post-training-audit/`](results/post-training-audit/).
+The base and SFT exports contain weights, a tokenizer, configuration and a model card. [1B base](https://huggingface.co/TightX/code-llm-1b-base) · [1B SFT](https://huggingface.co/TightX/code-llm-1b-sft) · [Checkpoint benchmark table](results/benchmark/README.md)
+
+## 13. Post-training and intervention tests
+
+The December runs kept the 1B architecture, tokenizer and pretrained base fixed. Different experiments selected checkpoints using different evaluation sets.
+
+| Measurement | Selection or control | Main result |
+| --- | --- | --- |
+| Prompt ending | Append four spaces to the same 164 HumanEval prompts | Released mix42 went from 0 to 22 passes. The original 0 remains its benchmark score. |
+| Paired requirements | Require both programs under a shared signature to pass | AQ reached 113/396 development pairs. On a fresh 20-family comparison Q passed 17/360 and AQ passed 3/360. |
+| Execution feedback | Continue AQ for 80 updates using scored samples | CN reached 66/219 on the project and HumanEval suites. On a separate 20-family panel CN and AQ each passed 4/360 pairs. |
+| Example format | Keep the same marked questions and sampling seeds | Replacing `>>>` with `...` or `---` left all three totals at 78/228. |
+| Activation swaps | Exchange one module output at one generation position | Block 18's feed-forward output affected the opening. Its attention output affected the later arithmetic and comparison operators in the tested tasks. |
+
+The static edit selected for `voice` changed one row of the output projection. It raised greedy passes from 10 to 17 out of 96 on held-out compute-and-filter combinations. A larger change to block 20 of `anchored` reduced its project score across two prompt formats from 77/110 to 66/110. Both edits used frozen model activations and separate calibration and selection sets.
+
+[Paired requirements](results/benchmark/1b-specification.md) · [Execution feedback](results/benchmark/1b-31b-followup.md) · [Wording controls](results/benchmark/1b-31b-rule-transfer.md) · [Intervention protocol](results/benchmark/1b-causal-edit.md)
 
 ## References
 
@@ -291,4 +306,4 @@ The weights are published as [`TightX/code-llm-1b-base`](https://huggingface.co/
 
 ---
 
-*Trained on a single NVIDIA RTX 5090, August 2026.*
+*The 435M v2 pretraining ran in August 2026. The 1B records extend through December 21, 2026.*

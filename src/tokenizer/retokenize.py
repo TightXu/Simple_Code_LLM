@@ -3,10 +3,11 @@
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pretrain_data_stream import pre_tokenize_streaming, load_tokenizer
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "src" / "data"))
+from prepare_stream import pre_tokenize_streaming, load_tokenizer
 
-DATA = Path(__file__).resolve().parent / "data"
+DATA = REPO_ROOT / "data"
 # Smallest first to see progress early
 DATASETS = ["codeparrot_clean", "star_coder_data", "the_stack_v1"]
 

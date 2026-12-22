@@ -1,0 +1,732 @@
+{
+  "locked": "ede0553918eac915ab289fb91f4617f911d31fdcee8daae11853a9d2edfcb1b0",
+  "primary_lock": "09942f3819f8706d83ac6c498a8a64bef31a13528d31bbd6479fd511fe2ea082",
+  "cohort": "ce5b9e73ea6a6e75ac082cc353eb1d7873911b66a755d3925c6f37e4c06bc774",
+  "method": "044c4a44ab41ddf9ac7144c2ba6e1504503ee586e3481ee806f4423adfdb97cb",
+  "scope": "Secondary, independently sealed panel chosen to confirm the individual development score of CT. No new candidate selection. Never pool results across panels.",
+  "metrics": {
+    "AQ_24": {
+      "single": 35,
+      "paired": 1,
+      "coverage": 1,
+      "preferred": 67,
+      "family": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "Q_384": {
+      "single": 39,
+      "paired": 2,
+      "coverage": 1,
+      "preferred": 69,
+      "family": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "mix42": {
+      "single": 3,
+      "paired": 0,
+      "coverage": 0,
+      "preferred": 50,
+      "family": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "CS_97": {
+      "single": 28,
+      "paired": 2,
+      "coverage": 1,
+      "preferred": 74,
+      "family": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "CT_97": {
+      "single": 26,
+      "paired": 2,
+      "coverage": 1,
+      "preferred": 74,
+      "family": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "CN_80": {
+      "single": 32,
+      "paired": 0,
+      "coverage": 0,
+      "preferred": 66,
+      "family": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "comparisons": {
+    "AQ_24": {
+      "AQ_24": {
+        "single": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 0
+        },
+        "paired": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 0
+        },
+        "covered": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 0
+        }
+      },
+      "Q_384": {
+        "single": {
+          "net": 4,
+          "difference_pp": 0.555556,
+          "lower": -1.8055555555555556,
+          "upper": 3.194444444444444,
+          "higher_families": 3,
+          "lower_families": 2
+        },
+        "paired": {
+          "net": 1,
+          "difference_pp": 0.277778,
+          "lower": 0.0,
+          "upper": 0.8333333333333334,
+          "higher_families": 1,
+          "lower_families": 0
+        },
+        "covered": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 0
+        }
+      },
+      "mix42": {
+        "single": {
+          "net": -32,
+          "difference_pp": -4.444444,
+          "lower": -10.416666666666666,
+          "upper": -0.2777777777777778,
+          "higher_families": 1,
+          "lower_families": 4
+        },
+        "paired": {
+          "net": -1,
+          "difference_pp": -0.277778,
+          "lower": -0.8333333333333334,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 1
+        },
+        "covered": {
+          "net": -1,
+          "difference_pp": -5.0,
+          "lower": -15.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 1
+        }
+      },
+      "CS_97": {
+        "single": {
+          "net": -7,
+          "difference_pp": -0.972222,
+          "lower": -3.888888888888889,
+          "upper": 1.6666666666666667,
+          "higher_families": 2,
+          "lower_families": 2
+        },
+        "paired": {
+          "net": 1,
+          "difference_pp": 0.277778,
+          "lower": -0.8333333333333334,
+          "upper": 1.6666666666666667,
+          "higher_families": 1,
+          "lower_families": 1
+        },
+        "covered": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": -15.0,
+          "upper": 15.0,
+          "higher_families": 1,
+          "lower_families": 1
+        }
+      },
+      "CT_97": {
+        "single": {
+          "net": -9,
+          "difference_pp": -1.25,
+          "lower": -4.305555555555555,
+          "upper": 1.25,
+          "higher_families": 2,
+          "lower_families": 2
+        },
+        "paired": {
+          "net": 1,
+          "difference_pp": 0.277778,
+          "lower": -0.8333333333333334,
+          "upper": 1.6666666666666667,
+          "higher_families": 1,
+          "lower_families": 1
+        },
+        "covered": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": -15.0,
+          "upper": 15.0,
+          "higher_families": 1,
+          "lower_families": 1
+        }
+      },
+      "CN_80": {
+        "single": {
+          "net": -3,
+          "difference_pp": -0.416667,
+          "lower": -1.3888888888888888,
+          "upper": 0.5555555555555556,
+          "higher_families": 1,
+          "lower_families": 3
+        },
+        "paired": {
+          "net": -1,
+          "difference_pp": -0.277778,
+          "lower": -0.8333333333333334,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 1
+        },
+        "covered": {
+          "net": -1,
+          "difference_pp": -5.0,
+          "lower": -15.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 1
+        }
+      }
+    },
+    "CS_97": {
+      "CT_97": {
+        "single": {
+          "net": -2,
+          "difference_pp": -0.277778,
+          "lower": -0.8333333333333334,
+          "upper": 0.2777777777777778,
+          "higher_families": 1,
+          "lower_families": 3
+        },
+        "paired": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 0
+        },
+        "covered": {
+          "net": 0,
+          "difference_pp": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "higher_families": 0,
+          "lower_families": 0
+        }
+      }
+    }
+  },
+  "paired_draws": 24000,
+  "rechecked": {
+    "samples": 4320,
+    "unique": 2493,
+    "correctness_changes": {},
+    "status_changes": {}
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "locked": "09942f3819f8706d83ac6c498a8a64bef31a13528d31bbd6479fd511fe2ea082",
+  "comparison": {
+    "CN_80": {
+      "AQ_24": {
+        "project": {
+          "common_pass": 32,
+          "gained": 3,
+          "lost": 0,
+          "common_failure": 20,
+          "delta": 3,
+          "better_tasks": 2,
+          "worse_tasks": 0
+        },
+        "instruction": {
+          "common_pass": 39,
+          "gained": 2,
+          "lost": 0,
+          "common_failure": 14,
+          "delta": 2,
+          "better_tasks": 1,
+          "worse_tasks": 0
+        },
+        "humaneval": {
+          "common_pass": 28,
+          "gained": 3,
+          "lost": 0,
+          "common_failure": 133,
+          "delta": 3,
+          "better_tasks": 3,
+          "worse_tasks": 0,
+          "two_sided_exact_mcnemar": 0.25
+        },
+        "four_spaces": {
+          "common_pass": 31,
+          "gained": 3,
+          "lost": 1,
+          "common_failure": 129,
+          "delta": 2,
+          "better_tasks": 3,
+          "worse_tasks": 1,
+          "two_sided_exact_mcnemar": 0.625
+        }
+      },
+      "Q_384": {
+        "project": {
+          "common_pass": 34,
+          "gained": 1,
+          "lost": 2,
+          "common_failure": 18,
+          "delta": -1,
+          "better_tasks": 1,
+          "worse_tasks": 1
+        },
+        "instruction": {
+          "common_pass": 37,
+          "gained": 4,
+          "lost": 4,
+          "common_failure": 10,
+          "delta": 0,
+          "better_tasks": 3,
+          "worse_tasks": 3
+        },
+        "humaneval": {
+          "common_pass": 26,
+          "gained": 5,
+          "lost": 1,
+          "common_failure": 132,
+          "delta": 4,
+          "better_tasks": 5,
+          "worse_tasks": 1,
+          "two_sided_exact_mcnemar": 0.21875
+        },
+        "four_spaces": {
+          "common_pass": 25,
+          "gained": 9,
+          "lost": 0,
+          "common_failure": 130,
+          "delta": 9,
+          "better_tasks": 9,
+          "worse_tasks": 0,
+          "two_sided_exact_mcnemar": 0.00390625
+        }
+      }
+    },
+    "CD_64": {
+      "AQ_24": {
+        "project": {
+          "common_pass": 30,
+          "gained": 5,
+          "lost": 2,
+          "common_failure": 18,
+          "delta": 3,
+          "better_tasks": 3,
+          "worse_tasks": 1
+        },
+        "instruction": {
+          "common_pass": 33,
+          "gained": 4,
+          "lost": 6,
+          "common_failure": 12,
+          "delta": -2,
+          "better_tasks": 3,
+          "worse_tasks": 2
+        },
+        "humaneval": {
+          "common_pass": 25,
+          "gained": 3,
+          "lost": 3,
+          "common_failure": 133,
+          "delta": 0,
+          "better_tasks": 3,
+          "worse_tasks": 3,
+          "two_sided_exact_mcnemar": 1.0
+        },
+        "four_spaces": {
+          "common_pass": 25,
+          "gained": 1,
+          "lost": 7,
+          "common_failure": 131,
+          "delta": -6,
+          "better_tasks": 1,
+          "worse_tasks": 7,
+          "two_sided_exact_mcnemar": 0.0703125
+        }
+      },
+      "Q_384": {
+        "project": {
+          "common_pass": 35,
+          "gained": 0,
+          "lost": 1,
+          "common_failure": 19,
+          "delta": -1,
+          "better_tasks": 0,
+          "worse_tasks": 1
+        },
+        "instruction": {
+          "common_pass": 36,
+          "gained": 1,
+          "lost": 5,
+          "common_failure": 13,
+          "delta": -4,
+          "better_tasks": 0,
+          "worse_tasks": 3
+        },
+        "humaneval": {
+          "common_pass": 26,
+          "gained": 2,
+          "lost": 1,
+          "common_failure": 135,
+          "delta": 1,
+          "better_tasks": 2,
+          "worse_tasks": 1,
+          "two_sided_exact_mcnemar": 1.0
+        },
+        "four_spaces": {
+          "common_pass": 24,
+          "gained": 2,
+          "lost": 1,
+          "common_failure": 137,
+          "delta": 1,
+          "better_tasks": 2,
+          "worse_tasks": 1,
+          "two_sided_exact_mcnemar": 1.0
+        }
+      }
+    }
+  },
+  "method": "The paired counts use the same entry, prompt and random seed. Each project function has five attempts. The exact matched test uses discordant HumanEval tasks per indentation. Exploratory only. Do not infer a population improvement from a short benchmark or from a large set of trials.",
+  "verified_summaries": {
+    "AQ_24_dev": "3ee99ffbc58338bf9403fbbe2f47a4b20ae664f0fa26b1342a4c0feb0ade133a",
+    "AQ_24_followup_public": "782eec8ab72d4a3ed21989d7fc604de10591a3ec97da84bc1a524e532fcd4aa5",
+    "Q_384_dev": "ed13a555646da4d928e74fe071f1104d468703a0da80d7e2d6710ef8a6e24461",
+    "Q_384_followup_public": "cfc1cee39528eb030b6b1be224878e8108994d4f65e1c3c2a8c7241d3363a68a",
+    "CN_80_dev": "24ca9e680c9a2066745ed93f5a1e3da0388d12ef1e575b1f7623505b5c831d04",
+    "CN_80_followup_public": "8723bf633357abda90fd02fe605b35f4e06126f2149b1d89aa3a07dcafe7ee67",
+    "CD_64_dev": "66f04c23c814b0695a4bb61df93d3a7753188c475fb631aad7baef7bbece88f3",
+    "CD_64_followup_public": "e51dfe3b5fc29ad2cf0d887d22613e17de520b261442214d6e37d97ac7a46ef2"
+  }
+}

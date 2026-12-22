@@ -1,15 +1,10 @@
 #!/usr/bin/env python3
 """
-══════════════════════════════════════════════════════════════════════
-CodeLM-435M — 干净预训练 (WSM 调度器: warmup+stable 无衰减, 训练后跑 merge_checkpoints.py 融合)
-══════════════════════════════════════════════════════════════════════
+Pretrain the 1B Python model with warmup, a stable rate and a final cooldown.
 
-用法:
-  python clean_pretrain/pretrain_train.py --mode offline --bin-data data/train.bin
-  python clean_pretrain/pretrain_train.py --mode online --data-dir code_data
-  python clean_pretrain/pretrain_train.py --mode offline --auto-resume
-  python clean_pretrain/pretrain_train.py --mode offline --auto-resume --lr-override 3e-4
-══════════════════════════════════════════════════════════════════════
+Run from the repository root. See src/README.md for data and merge instructions.
+  python src/train_wsm.py --mode offline --bin-data data/all/train.bin --val-bin data/all/val.bin --fp8
+  python src/train_wsm.py --mode offline --ckpt-dir checkpoints_wsm_1b --auto-resume
 """
 
 import os, sys, json, math, time, random, argparse, glob
@@ -271,9 +266,10 @@ class CodeLLM(nn.Module):
 # ═══════════════════ Tokenizer ═══════════════════
 
 def load_tokenizer():
-    """加载 tokenizer: 优先本项目, 回退旧版"""
+    """Load the 1B vocabulary shared with 435M, or a standalone training copy."""
     from tokenizers import Tokenizer
     candidates = [
+        str(CLEAN_PRETRAIN_DIR.parent / "tokenizer" / "tokenizer_435m.json"),
         str(CLEAN_PRETRAIN_DIR / "tokenizer" / "tokenizer.json"),
     ]
     for i, tok_path in enumerate(candidates):
@@ -1312,7 +1308,7 @@ def run_training(args):
 
                 # Save checkpoint — two-tier strategy
                 #  MILESTONE: every --save-every steps (e.g. 5000), kept forever
-                #  TEMP:      every --temp-every steps (e.g. 500), deleted at next milestone
+                #  TEMP:      every --temp-every steps, kept for the last two milestone intervals
                 MILESTONE_EVERY = args.save_every
                 TEMP_EVERY = getattr(args, 'temp_every', 500)
                 is_milestone = (step % MILESTONE_EVERY == 0)

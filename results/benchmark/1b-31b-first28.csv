@@ -1,0 +1,29 @@
+checkpoint,method,parent,updates,peak_lr,paired_396,families_22,individual_792,signature_55,instruction_55,local_noncommercial_branch,native_checkpoint_sha256
+BM_96,OpenCoder education from Q,Q_384,96,2e-06,94,7,274,31,42,false,0bec54f1c7580ed18118654e0cd802f99cb4a1cefae28e2ae0abab944df609ff
+BN_96,OpenCoder education from AH,AH_32,96,2e-06,93,8,275,31,43,false,22de4e8fb81c61bc9b029938f9c1db2c549acb9f4946fc238522d3fc6883edab
+BO_64,KodCode functions,Q_384,64,2e-06,84,7,265,31,39,true,e87515647497a65be1f51c8d74dbad013a5d3c38d218899941c8ba920ed5c12c
+BS_64,APPS and OpenCodeInstruct,Q_384,64,2e-06,88,6,264,36,41,false,597be9ba11ace599ed8df41515b2fa82bcc99f8a9383166b72571c662eb90aa5
+BT_64,Low-rank adaptation on the BS stream,Q_384,64,8e-05,83,6,253,35,41,false,ce2dbc7f6d77e3d2cac3f1060b0ef8a329cf5924e0d618f99a3a9e29c15383a0
+BP_80,Binary execution reward,Q_384,80,6e-07,102,8,297,36,40,false,f5519eae35efd7bd0e9f6658bbf16fd731560803781b1113194525447429c257
+BQ_32,Accepted solutions with rehearsal,Q_384,32,1.3e-06,84,7,264,34,42,false,a65c4d44dd473d5d70e16276d4f742a0a41d4e9138d5bcae58632ea713d07b8c
+BR_32,BQ plus reference-relative preference loss,Q_384,32,1.3e-06,84,7,264,34,39,false,56b3ab3ec34eb0342f420df901569d671756c3388c9f72377e91517baa9f2d04
+CN_80,Binary execution reward from AQ,AQ_24,80,6e-07,111,9,289,35,41,false,01b83fd466e8d57fcb9bb01a0acae9e79f887ef12c63ac44ffeb1a1c3cf3de82
+CM_80,BP at four times the peak learning rate,Q_384,80,2.4e-06,94,7,279,35,43,false,758a63d82699cde44b57fec2842764b98f41fa6cac7609ddf959403ae6a020d1
+CC_80,Partial execution credit,Q_384,80,6e-07,104,7,296,36,39,false,259c2b9f075198c0dd858a67cc4a0caf68439a45850ec736b3b334d92c86816d
+CD_64,Partial credit on KodCode,Q_384,64,6e-07,102,7,297,35,37,true,79d70124c6dcbad86c258fec73f669b3f5be7426d5255e3e507e0c0e7a6e5ea2
+CE_48,Uniform supervision on TinyPython pairs,Q_384,48,2e-06,103,8,291,34,41,false,a33de24d6387dd2fdf532abaa31429eed7d088a5b306a6ad56cd5fd1164a7d50
+CF_48,TinyPython changed token emphasis,Q_384,48,2e-06,100,7,293,34,42,false,e248c7e6c188135fae0f1d52e9f9be28f07604b49d877c01a4890dd93e0d852d
+CI_64,BS new labels only,Q_384,64,2e-06,83,5,231,35,42,false,b85be52a8ca350b178c645d2e025c043342af7a0438274084a551d590bc5d576
+CJ_64,BS rehearsal only,Q_384,64,2e-06,88,8,264,35,42,false,ca2218b4be62312bcf7b69bed80cf43eac36be4469fe58cae307aa62d37a925f
+CQ_64,New labels plus distribution retention,Q_384,64,2e-06,90,6,278,33,41,false,6490008a41dbd0c9f5315b96e3873aab8300c5ab06e22e678e85adc47ceab623
+CR_80,Partial execution credit from AQ,AQ_24,80,6e-07,111,8,289,35,41,false,502cd297d84bae5617727d5af29d1dabf572f520c60630559f40fc2c5042537d
+BX_158,Public mixture only,AQ_24,158,1.3e-06,86,7,226,34,42,false,fec9e33b5d1c6155f8a0660f4905294bf0b70a1b00513b090534a6f67dbed5c8
+BY_158,Public mixture with rehearsal,AQ_24,158,1.3e-06,92,7,246,35,43,false,3f25e235843b9fca005831bdb5d7ddcce7ab7d5d26e9d0989f1bc5b3033d6ac3
+BZ_96,KodCode and CodeFuse,AQ_24,96,1.3e-06,79,8,248,33,45,true,0ac3a0fd8d22e4e47fa2a32a9a3a287449b2a437e2a2c8edea1093a3f496eaa2
+CK_649,Full-corpus screening then SFT from Base,Base,649,1.7e-05,34,5,130,33,26,false,e7c4c73a536fd4650a875521db52d0c21aa7e136c99d038272ebda3342323c48
+CL_649,Full-corpus screening then SFT from Q,Q_384,649,2e-06,82,6,247,33,42,false,fbb144fc10c18a6d2f8bb49fd29cb5423e51e7b1fcf621f8903c04b391855b68
+CA_1118,Three stages in order,Base,1118,2e-05,73,6,248,32,42,false,d28a3e29566da927e9719c3e135588f3eec94d24a3476e321bb510ed05454f78
+CB_1118,Same updates permuted,Base,1118,2e-05,93,6,273,34,42,false,8bc486212fe51585123aa6d2419e0c80aed1aa21f2cf854e4cfc1ec0b2b76658
+BU_59,Source solutions,Q_384,59,2e-06,92,8,270,31,42,false,bc45f6e709689683c3b856af5be0a004878e935b8a2b11bb7f4d493eadbfa7ae
+BV_59,Verified teacher solutions,Q_384,59,2e-06,94,8,280,35,42,false,a6c144da9fcfef5cc9b15a7a243432cea31cd6f62482f863a9e2b4c21b222880
+BW_59,Teacher solutions with one short comment,Q_384,59,2e-06,86,8,272,33,46,false,f93209016930e726e2d6298f4aead2dbcd98ea1ff9c877d4d54f8d9359926b44

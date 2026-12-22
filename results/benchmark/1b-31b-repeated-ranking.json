@@ -1,0 +1,95 @@
+{
+  "protocol": "732a3db14baf8885966519808fd1cc5030670fdf1fb0473cd921d9aa1d023fc6",
+  "cohort": "ce5b9e73ea6a6e75ac082cc353eb1d7873911b66a755d3925c6f37e4c06bc774",
+  "scores": {
+    "AQ_24": {
+      "greedy": {
+        "single": 12,
+        "both": 1,
+        "families": 1,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "first_sample": {
+        "single": 10,
+        "both": 0,
+        "families": 0,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "likelihood": {
+        "single": 18,
+        "both": 1,
+        "families": 1,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "learned": {
+        "single": 19,
+        "both": 2,
+        "families": 1,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "behavior_vote": {
+        "single": 19,
+        "both": 4,
+        "families": 2,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "unavailable_oracle": {
+        "single": 33,
+        "both": 6,
+        "families": 2,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      }
+    },
+    "CN_80": {
+      "greedy": {
+        "single": 12,
+        "both": 1,
+        "families": 1,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "first_sample": {
+        "single": 10,
+        "both": 0,
+        "families": 0,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "likelihood": {
+        "single": 16,
+        "both": 2,
+        "families": 1,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "learned": {
+        "single": 17,
+        "both": 2,
+        "families": 1,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "behavior_vote": {
+        "single": 15,
+        "both": 2,
+        "families": 2,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      },
+      "unavailable_oracle": {
+        "single": 34,
+        "both": 7,
+        "families": 2,
+        "single_out_of": 240,
+        "paired_out_of": 120
+      }
+    }
+  },
+  "detail": "All ranking rules are unchanged across the two supplemental samples. This one is a check registered after the first panel, using a disjoint group of 20 families. Extra computation, 8 replies per request. The oracle is unavailable without labels."
+}

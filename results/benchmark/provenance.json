@@ -1,0 +1,114 @@
+{
+  "archived_generations_sha256": {
+    "435M-v2/ablation/_bak_cross/eval_cross_generations.jsonl": "05a8ab4449ff8ef7c0680ce4456e439e4952efa9ce5ad0e5610ae2d9b3be8e0c",
+    "435M-v2/fine-tuning/eval/eval_cross_generations.jsonl": "9c91dccaa736957f12615b571e5d1fdc190bc3d9319162a3ae49b4cdcfa6b276",
+    "1B WSM/fine-tuning/eval/_bak-20261011-presft/eval_sft_generations.jsonl": "253bc53e348fb05ab182a9414e41d41430974a762b24c3697aaf8b9049214f59"
+  },
+  "inputs": {
+    "353m-8b": {
+      "archived_generations": "435M-v2/ablation/_bak_cross/eval_cross_generations.jsonl",
+      "label": "353M-8B"
+    },
+    "353m-16b": {
+      "archived_generations": "435M-v2/ablation/_bak_cross/eval_cross_generations.jsonl",
+      "label": "353M-16B"
+    },
+    "435m-v1": {
+      "new_generations_sha256": "1499204a7823017ab91d84057ecada4a23ab66ddbaaf6fb5ada9e8906760455f"
+    },
+    "435m-18b-filtered": {
+      "new_generations_sha256": "7f718ed39fe88569b09cbf75f0ec9f9f08e2cd866526504b6829b40ef95bac34"
+    },
+    "435m-18b-weak": {
+      "new_generations_sha256": "d38ae1aa3f24da7595e52e0624602255cd4e9c61cb6a95451f78ffb92be6ce7f"
+    },
+    "435m-best_val": {
+      "archived_generations": "435M-v2/fine-tuning/eval/eval_cross_generations.jsonl",
+      "label": "BASE-best_val"
+    },
+    "435m-final": {
+      "archived_generations": "435M-v2/fine-tuning/eval/eval_cross_generations.jsonl",
+      "label": "BASE-final"
+    },
+    "435m-merged": {
+      "archived_generations": "435M-v2/fine-tuning/eval/eval_cross_generations.jsonl",
+      "label": "BASE-merged"
+    },
+    "435m-sft": {
+      "new_generations_sha256": "606c117bc6b662a9cc1f5322353bd1e18af323cc8482a4781e0101b14c8d93e2"
+    },
+    "1b-best_val": {
+      "archived_generations": "1B WSM/fine-tuning/eval/_bak-20261011-presft/eval_sft_generations.jsonl",
+      "label": "BASE1B-best_val"
+    },
+    "1b-final": {
+      "archived_generations": "1B WSM/fine-tuning/eval/_bak-20261011-presft/eval_sft_generations.jsonl",
+      "label": "BASE1B-final"
+    },
+    "1b-merged": {
+      "archived_generations": "1B WSM/fine-tuning/eval/_bak-20261011-presft/eval_sft_generations.jsonl",
+      "label": "BASE1B-merged"
+    },
+    "1b-sft": {
+      "new_generations_sha256": "11d1820c0ab8ae4f63c644c6ed82853ea85b45f9b721d9208eba0789a350cb85"
+    },
+    "1b-sft-edit": {
+      "new_generations_sha256": "a19576de0500c901c9be9051a9a6c1b0c32604caede2387da891677335d4aabc"
+    }
+  },
+  "new_run_weights": {
+    "435m-v1": {
+      "source": "clean_pretrain-435M-v1/checkpoints/final/checkpoint.pt",
+      "sha256": "582f4243c68916863a6cae5483ee58ddc57270fb2e347abcbc4cdd9bb8d9fe1f",
+      "tokenizer_sha256": "2f266c8212e4b6677dd0b852353102086d20ac9500a280a67ef1a6e2775e697a"
+    },
+    "435m-18b-filtered": {
+      "source": "435M-v2-pretrain-20261101/checkpoints_wsm_v2_18b/checkpoint.pt",
+      "sha256": "045006847836aa1bc8b12a90e052f3236770584e3a5b852b024820a22b070157",
+      "tokenizer_sha256": "c26dfebc981909454b9ac19dcc80d63bdefa68b9315d3074f3ec5c620ba729a1"
+    },
+    "435m-18b-weak": {
+      "source": "435M-v2-pretrain-20261101/checkpoints_wsm_nofilter_full/step_380000/checkpoint.pt",
+      "sha256": "8211fa780aedeba4f8d00808c0a56cbfb5dc8eb7e4f55e0cd7a2d12f26270c1a",
+      "tokenizer_sha256": "c26dfebc981909454b9ac19dcc80d63bdefa68b9315d3074f3ec5c620ba729a1"
+    },
+    "435m-sft": {
+      "source": "435M-v2/hf-release-435M/sft/model.safetensors",
+      "sha256": "d34eeb0ada7fb98b55a3d410ada830ff314859b79a6e1da223afbf53fa797d1e",
+      "tokenizer_sha256": "c26dfebc981909454b9ac19dcc80d63bdefa68b9315d3074f3ec5c620ba729a1"
+    },
+    "1b-sft": {
+      "source": "1B WSM/hf-release-1B/sft/model.safetensors",
+      "sha256": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f",
+      "tokenizer_sha256": "c26dfebc981909454b9ac19dcc80d63bdefa68b9315d3074f3ec5c620ba729a1"
+    },
+    "1b-sft-edit": {
+      "source": "outputs/WSM-1B/sft-native/model.safetensors",
+      "sha256": "47837607629ff2334a5e236b953d3382799180a3e61134a522975f9f1f944d57",
+      "tokenizer_sha256": "c26dfebc981909454b9ac19dcc80d63bdefa68b9315d3074f3ec5c620ba729a1"
+    }
+  },
+  "format_control_exports": {
+    "435m-sft": {
+      "source": "435M-v2/hf-release-435M/sft/model.safetensors",
+      "sha256": "d34eeb0ada7fb98b55a3d410ada830ff314859b79a6e1da223afbf53fa797d1e"
+    },
+    "1b-sft": {
+      "source": "1B WSM/hf-release-1B/sft/model.safetensors",
+      "sha256": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f"
+    },
+    "1b-sft-edit": {
+      "source": "outputs/WSM-1B/sft-native/model.safetensors",
+      "sha256": "47837607629ff2334a5e236b953d3382799180a3e61134a522975f9f1f944d57"
+    },
+    "435m-merged": {
+      "source": "435M-v2/hf-release-435M/base/model.safetensors",
+      "sha256": "d2c030b0fbd8c9a6a227b96e704a8c538c3754f468b2ebd2d9970f880b8c7b0d"
+    },
+    "1b-merged": {
+      "source": "1B WSM/hf-release-1B/base/model.safetensors",
+      "sha256": "6b89f4eebe5bb79bd3f98c5dfaae303d80661c8a3498336ae2dcbf2920184081"
+    }
+  },
+  "humaneval_jsonl_sha256": "1d49078ba3e2b196b9344535bef34a43021f038fad9561d6ee7c53450609a6a2"
+}

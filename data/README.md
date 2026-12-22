@@ -1,6 +1,8 @@
 # Training Data
 
-The clean rebuild tokenizes three public permissively-licensed Python code sources from HuggingFace Hub, filters them, and merges them into one continuous stream for training. The pipeline steps: download → filter → tokenize → merge → `.bin`.
+The 435M rebuild filtered Python from three collections and combined the tokenized files into a continuous stream. The 1B run reused that stream. The links below identify related upstream collections. The original records do not pin every source shard to a specific Hub revision.
+
+The project's license covers its own contributions. Training data and any reproduced code remain subject to the terms of the original sources. This repository does not redistribute the pretraining corpus. See the [BigCode terms](https://huggingface.co/datasets/bigcode/the-stack-dedup#terms-of-use-for-the-stack) and [HumanEval notice](../ablation/LICENSE-HumanEval.txt).
 
 ## Sources
 
@@ -11,6 +13,12 @@ The clean rebuild tokenizes three public permissively-licensed Python code sourc
 | star_coder_data (Python) | 8.37 B | Third, different provenance, metadata stripped | [bigcode/starcoderdata](https://huggingface.co/datasets/bigcode/starcoderdata) |
 
 > 435M (clean rebuild) total = **31.01 B tokens** merged into one continuous stream (`data/all/train.bin`). The 353M first version used codeparrot Python only (~10.6 B unique). Both are explained in the README.
+
+## Post-training sources for preserve
+
+The [preserve release](https://huggingface.co/TightX/code-llm-1b-preserve) follows the 1B branch through AQ and CN. It includes training on original paired rules and selected material derived from NVIDIA's [OpenCodeInstruct](https://huggingface.co/datasets/nvidia/OpenCodeInstruct/tree/8f3ba5bafe4d6e8db46082cf7ae6741bc370604d) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Preparation included filtering, testing, reformatting examples and constructing paired requests. CN used educational tasks from the OpenCoder team's [opc-sft-stage2](https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2/tree/7d28f40d579edd7c24402d17d0c7639f991e6f8d), listed under MIT, for execution feedback.
+
+The [development table](../results/benchmark/1b-31b-development.csv) flags separate noncommercial runs. BO, BZ and CD are outside the ancestry of preserve. This repo reports their scores without distributing their weights or datasets.
 
 ## Filtering pipeline (clean rebuild, `src/data/filter.py`)
 
@@ -28,25 +36,14 @@ Each layer addresses a flaw found in the project's earlier attempts:
 | Copyright | license headers (2nd pass) | first pass left residue |
 | Metadata | `<gh_stars>`/`<filename>`/`<reponame>` prefixes | **20% of star_coder samples** |
 
-## Reproducing
+## Preparing data locally
 
-```bash
-# 1. filter + strip metadata + retokenize (see src/data/, src/tokenizer/)
-py -3.12 src/data/filter.py                       # strict filter + copyright
-py -3.12 src/tokenizer/strip_metadata.py          # star_coder metadata
-py -3.12 src/tokenizer/train_tokenizer.py         # train 32K BPE (pure-Python)
-py -3.12 src/tokenizer/retokenize.py              # → .bin per dataset
+The repository includes the 32K tokenizer and data-processing code. The source Parquet, intermediate JSONL and packed training files are outside this repository. For a local Parquet source with `content` and `path` or `max_stars_repo_path` columns, the streaming entry point filters files, writes its train/validation split and packs it using the supplied tokenizer. For example, after placing CodeParrot shards in `raw/codeparrot`, run this command from the repository root. [Streaming preparation](../src/data/prepare_stream.py) · [Filter rules](../src/data/filter.py) · [Released tokenizer](../tokenizer/tokenizer_435m.json)
 
-# 2. merge into one stream
-#    (codeparrot → the_stack → star_coder, consistent with training order)
-
-# 3. train (single continuous run, no per-dataset resets)
-py -3.12 src/train.py --mode offline --bin-data data/all/train.bin \
-    --val-bin data/all/val.bin --max-tokens 31013881856 \
-    --lr-schedule wsm --wsd-decay-fraction 0.0 \
-    --final-lr-steps 30000 --final-lr 1e-4 --compile-mode default
+```powershell
+py -3.12 src/data/prepare_stream.py --data-dir raw/codeparrot --output-dir data/codeparrot_clean
 ```
 
-> The raw `.bin` files (62 GB) and source JSONL are **not** in git, so regenerate them with the pipeline above. The `data/` dir in this repo holds only this README.
+The historical rebuild also stripped metadata prefixes from StarCoderData, then retokenized the cleaned JSONL. The metadata cleanup and tokenizer-training scripts retain their original script-relative paths. The retokenization entry reads `data/<source>/train.jsonl` and `val.jsonl` from the repository and emits a pair of `.bin` files for each available source. [StarCoderData cleanup](../src/tokenizer/strip_metadata.py) · [Tokenizer training](../src/tokenizer/train_tokenizer.py) · [Retokenization](../src/tokenizer/retokenize.py)
 
-> `filter.py` also carries a `CODE_LLM_PROJECT` constant that points at the **353M first version's** sibling checkout (`<parent>/code-llm-project-353M/`). It is only used when filtering that older corpus, and the rebuild above never touches it. See `ablation/README.md` for the one script that does need the sibling directory.
+For each split, concatenate the packed binary files in the order CodeParrot, The Stack, StarCoderData. The trainers read `data/all/train.bin` and `data/all/val.bin`. [Training commands](../src/README.md#training-commands)

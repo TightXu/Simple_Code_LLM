@@ -1,8 +1,10 @@
 # Post-training (supervised fine-tuning)
 
-The model in `../DESIGN.md` is a code **completion** model: it continues whatever it is given, and it does not read instructions. This directory is the second half of the project: about 30 supervised fine-tuning runs on that baseline, plus the measurement work needed to tell whether any of them actually helped.
+This directory records the September 2026 work on the 435M v2 base. About 30 supervised fine-tuning runs compared signature completion and instruction following. Later reviews measured both 435M and 1B checkpoints. [September experiments](POST_TRAINING.md) · [October review](../results/post-training-audit/README.md)
 
-**Start here:** [`POST_TRAINING.md`](POST_TRAINING.md): what was tried, what worked and what did not, and the two results that had to be withdrawn.
+The 435M release was selected using strict execution on 12 additional tasks. The tuning-set leader passed 134/240 attempts and G9 seed 46 passed 155/240. [Per-task counts](results/tables/heldout_results.json)
+
+The December 1B work is recorded separately. The [December 4 experiment](../results/post-training-audit/1B-SFT-WEIGHT-EDIT-summary.md) edited the `import` row in a copy of mix42. Later runs tested [paired requirements](../results/benchmark/1b-specification.md), [execution feedback](../results/benchmark/1b-31b-followup.md) and [wording](../results/benchmark/1b-31b-rule-transfer.md). The [December 20–21 interventions](../results/benchmark/1b-causal-edit.md) started from two of those later variants.
 
 ## Layout
 
@@ -18,37 +20,39 @@ The model in `../DESIGN.md` is a code **completion** model: it continues whateve
 
 1. Signature corpus (`scripts/build_sft_data.py`): `def f(...)` → body pairs drawn from the pretraining corpus, minus a leak blacklist of the evaluation tasks.
 2. Instruction data (`scripts/build_instr_data.py`): public instruction datasets (OpenCodeInstruct shards, self-oss-instruct) converted to the same contract, optionally keeping only examples whose reference solution passes its own unit tests (the "gold standard" corpus).
-3. Mixing (`scripts/mix_bins.py`): signature and instruction bins interleaved at a chosen ratio into one training file.
+3. Data assembly (`scripts/mix_bins.py`) preserved the source order in the two released models’ training files. The 435M G9 pool placed signatures before verified instructions (4.902 instruction tokens per signature token). The 1B mix42 pool used the reverse order (2.125:1). Both runs loaded chunks sequentially. [Source counts and selection points](../results/post-training-audit/README.md#training-order-and-checkpoint-selection)
 4. Contract check (`scripts/verify_instr_contract.py`): uint16 token ids + uint8 loss mask, chunk 1025, loss only on the solution segment.
 5. Training (`scripts/sft_train.py`): 1 epoch, LR 2e-5 cosine → 10%, warmup 50, 8 × 4 accumulation = 32k tokens/step, seed parameterized.
 6. Evaluation: two prompt styles, repeated over seeds, every attempt kept:
    - `scripts/eval_sft.py`, signature prompts (`def f(...):` + indent)
    - `scripts/eval_nl.py`, natural-language requests (`### Task … ### Code`)
 7. Judging correction (`scripts/rejudge_lenient.py`): re-derives the lenient column on CPU only (it allows in-place mutation conventions, which the strict metric marks wrong).
-8. Held-out validation (`scripts/eval_heldout.py`): scores candidates on 12 tasks that were never used for any selection decision.
+8. Held-out validation (`scripts/eval_heldout.py`) scored seven candidates on 12 new tasks after the candidate list had been fixed. Those results informed the 435M release choice.
 9. Weight averaging: `scripts/soup_models.py` (builds interpolations, with an exact-average self-check before writing anything) and `scripts/soup_sweep.py`.
 
 Orchestration examples live in `scripts/` too: `chain_g_ext.sh` (gold-standard ratio sweep), `chain_night_quality.sh` (seed-noise quantification), `chain_recipe_soup.sh`, `chain_seed_20seeds.sh`, `chain_g9_soup_final.sh` (20-seed precision runs and weight soups). They call the tools above in sequence and log to `logs/`; everything ran serially on a single GPU.
 
-## Reproducing a number
+## Check a recorded score
 
-```bash
-# find where a model's raw outputs live
-grep -n 'g9s46_sig' results/RAW-INDEX.md          # → file + line range
+From the repository root, count the recorded strict passes for G9 seed 46 on the 11 tuning functions, each sampled 20 times. This reads the JSONL without executing any completions. It prints `130 220`.
 
-# read them (one JSON record per attempt)
-sed -n '1,220p' results/generations/generations_noise20_g9s46_sig.jsonl
+```python
+import json
+from pathlib import Path
 
-# re-derive the lenient column (CPU only, seconds, no GPU)
-py -3.12 scripts/rejudge_lenient.py
+path = Path("post-training/results/generations/generations_noise20_g9s46_sig.jsonl")
+rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+print(sum(row["passed"] for row in rows), len(rows))
 ```
+
+For other runs, see the [generation index](results/RAW-INDEX.md) and [lenient scores](results/tables/lenient_results.json). The historical rejudging script expects the original local directory layout and executes candidate code.
 
 ## Caveats worth knowing before trusting a number
 
-- **Seed variance is ±6 points** for the same data, the same hyperparameters and a different random seed. Single-run comparisons are not evidence, and this is the finding that reshaped the whole project.
-- **Validation loss does not select models.** Demonstrated three times here, twice in controlled comparisons where the better loss belonged to the worse model.
+- In the September seed sweep, changing only the training seed moved a model’s tuning-set score by roughly six points on the reported scale.
+- In the reported comparisons, a checkpoint with better validation loss sometimes scored lower on the code tasks. The release choice used the held-out generations.
 - **The strict metric under-counts.** A correct implementation that sorts a list in place and returns `None`, or appends a usage example after the function, is marked wrong, which is why both columns are reported.
 - **5-seed and 20-seed numbers are different protocols** (different seed sets), so they must not be compared with each other.
-- **The held-out set was used once.** With 12 tasks it rules out the failure it was built to catch; it does not prove generalisation.
+- The 12 held-out tasks were used for the final choice among the seven candidates. Their individual pass counts support the comparison on that set.
 - **Checkpoint paths in the shipped tables are historical.** They read `fine-tuning/ckpt_g9_s46/best_val`, the directory layout of the machine that trained them; this repo ships the directory as `post-training/` and no checkpoints, so those paths do not resolve here.
 - The scripts are the working versions from the experiments (paths parameterized, comments in English). The checkpoints they produced are not in the repo; the evidence in `results/` is.

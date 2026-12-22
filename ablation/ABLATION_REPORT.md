@@ -10,7 +10,7 @@
 
 ## 1. Summary
 
-The same 435M architecture was trained twice on equal token budgets (18B) with two data pipelines that differ in exactly one dimension, quality filtering, and both runs were evaluated on val loss, a five-algorithm generative suite (10 seeds each), and HumanEval (163 of the 164 problems in the task set × 10 seeds = 1,630 generations per model).
+This dated comparison evaluates two 435M checkpoints at 18B cumulative training tokens. They share the architecture and validation set. Data sources, filtering and replay history differ. The five-algorithm suite used ten seeds per task. HumanEval covered 163 of 164 problems at ten seeds each, or 1,630 generations per model. Sections 5.3 and 5.5 describe the corpus and the 5.97B-token repeat.
 
 | Metric | no-filter @18B | filtered v2 @18B | Winner |
 |---|---|---|---|
@@ -23,8 +23,8 @@ The same 435M architecture was trained twice on equal token budgets (18B) with t
 
 **Conclusions**
 
-1. **Filtering still wins at 18B, but the val-loss gap narrows**: from ~1B pilot (Δ −0.20) to ~−0.12 average across matched points, and −0.02 at the exact 18B mark. The gap is real and consistently in the same direction, but it is shrinking, not holding.
-2. **Neither model has learned to implement basic algorithms at 18B**: 0/50 on the five-algorithm suite for both. The same filtered pipeline reaches 66/100 at 31B. **The 18B→31B jump, not 8B→18B, is where implementation ability appears.**
+1. The filtered run recorded lower validation loss at 72 of 73 token-aligned points. The mean difference was 0.118 across those points and 0.021 at 18B.
+2. Both 18B checkpoints scored 0/50 on the five-algorithm suite. The 31B merged checkpoint separately scored 66/100 on the ten-task August rubric.
 3. **The qualitative failure modes differ sharply**: the filtered model writes GitHub-style code (docstrings, edge-case guards) and resorts to builtins (`arr.sort()`, caught by the anti-cheat check in 13/50 cases); the no-filter model never cheats, always attempts a real algorithm, and fails by misunderstanding the problem or producing structurally wrong code.
 4. **The only correct HumanEval implementation in the entire 3,260-generation HumanEval run came from the filtered model** (`get_positive`, solved correctly across 4 seeds). The no-filter model produced comment walls / import dumps in all 1,630 attempts.
 
@@ -94,7 +94,7 @@ Selected matched points:
 
 The filtered run is lower at 72 of 73 matched points. The one inversion (−0.013, at 18.25B) is within single-eval noise.
 
-Trend: the gap is large and stable through mid-training (−0.13 to −0.14) and **narrows in the final window** (−0.067), consistent with the no-filter run slowly catching up as it consumes more unique tokens. At the 18B mark itself the two runs are within 0.021 of each other. In plain terms: filtering still helps at 18B, but the advantage compresses as the no-filter run sees more data.
+The mid-training windows have mean differences of 0.13–0.14. The mean falls to 0.067 in the final window and the difference at 18B is 0.021. The loss series alone cannot distinguish an effect of filtering from corpus order or replay.
 
 > Data-quality note. Val losses above come from the training logs (same val set, eval every 5K steps, one shared evaluation path). The `best_val_loss` field stored inside each checkpoint records a run-level running minimum and does not match the log for the filtered run (1.2842 vs. the log's window minimum of 1.3173); the log values are used throughout this report because they are the reproducible, matched comparison.
 
@@ -128,27 +128,27 @@ Standard HumanEval prompts (docstring + signature), docstring prompt style, same
 | no-filter @18B | 0/1,630 | 0/163 | all outputs are comment walls / import dumps, so the model never engages with the task |
 | filtered v2 @18B | **4/1,630 (0.2%)** | 1/163 | verified correct: `HumanEval/30 get_positive` implemented as `[i for i in l if i > 0]`, reproduced across seeds 999, 2024, 12, 55 |
 
-The four passing generations were audited by hand: the extracted function body is a correct, complete implementation of `get_positive`, and the reference asserts execute cleanly against it. This is the **first non-zero HumanEval pass in the project's history**: previous checkpoints (353M @8B/16B, 435M v1, 435M v2 @31B under standard prompts) passed no problem at all (0/164 problems).
+All four passing generations implement `get_positive` and pass the reference assertions. They cover a single HumanEval problem and four distinct seeds. Cross-checkpoint results under other protocols are indexed separately. [Benchmark table](../results/benchmark/README.md)
 
 It is still one easy problem out of the 163 scored. This is a direction signal, not a capability claim.
 
 ### 3.4 What the evaluations agree on
 
 - The filtered model writes code that looks like code (docstrings, guards, idiomatic constructs). The no-filter model writes code that looks like a *model of code* (misread problems, broken structure, no idiom).
-- The filtered model knows shortcuts (`arr.sort()`) that the no-filter model has never seen. Its corpus contained the idiom; the no-filter corpus apparently did not surface it as a pattern. This is a double-edged result: a cheat detector *and* evidence of exposure to real-world Python.
-- At 18B neither can implement; at 31B the filtered model can (66/100 human-graded). **Implementation ability arrives with scale, and only the filtered pipeline has ever shown it.**
+- Built-in sorting occurred in 13 of the filtered checkpoint’s 50 samples and in zero of the other checkpoint’s samples.
+- The 0/50 execution totals at 18B and the 66/100 rubric result at 31B used different task sets and units.
 
 ---
 
 ## 4. Analysis
 
-### 4.1 Why the val gap narrows
+### 4.1 The validation gap over training
 
-The no-filter run's first 9B tokens are codeparrot (raw), against the filtered run's 4.13B deduplicated codeparrot + 13.9B the_stack at the same point. Early on, the filtered run's data is denser and cleaner per token, hence the ~0.13–0.14 gap. As training proceeds the no-filter run keeps consuming *unique* tokens from its star_coder half (which is language-filtered and metadata-clean), so its loss catches up. **Quality filtering buys its advantage mostly in the low-token regime; at 18B with unique data the penalty for skipping it is small in loss terms.**
+The filtered run began with 4.13B CodeParrot tokens and continued into The Stack. The weak-filter corpus combined CodeParrot and StarCoderData, and its first 5.97B tokens were consumed twice after a restart. These differences affect the interpretation of the narrowing gap (§5.3 and §5.5).
 
-### 4.2 Why the loss gap is the wrong headline anyway
+### 4.2 What the generated code adds
 
-Loss says 0.02–0.12. Generation says: **one model can be taught to read a docstring and produce a correct implementation, the other cannot produce anything but noise**: 4/1,630 vs 0/1,630, with the passing generations human-verified. The loss number cannot express this difference; the failure-mode table (misread problems, missing `mid`, no idiom) can. This matches the project's standing methodology: **loss orders models coarsely; human review of generations decides.**
+The filtered checkpoint solved one HumanEval task on four seeds. Reviewing the generations also distinguishes broken implementations from calls to disallowed library functions in the five-algorithm suite.
 
 ### 4.3 The scale story
 
@@ -156,10 +156,10 @@ Loss says 0.02–0.12. Generation says: **one model can be taught to read a docs
 |---|---|---|---|
 | filtered val (training log) | 1.71 | 1.41 | 1.27 at the 31B mark; merged checkpoint measures 1.2363 |
 | no-filter val | 1.91 | 1.43 | — |
-| filtered, algorithm suite | — | 0/50 | 66/100 |
+| filtered, algorithm suite | — | 0/50 strict executions on five tasks | 66/100 rubric points on ten tasks |
 | filtered, HumanEval (standard prompts) | 0/164 problems | 4/1,630 generations (1 problem) | 0/164 problems |
 
-Recursion on fibonacci emerges between 10B and 31B (0/5 → 2/5 → 5/5 across the scaling suite); full algorithm implementation appears only at 31B. **18B is an intermediate checkpoint on the way to capability, not a capability threshold**, which is exactly why the 18B comparison is interesting: it isolates the data-quality effect *before* the scale effect dominates.
+The filtered scaling snapshots contained recursive Fibonacci structure on 0/5 samples at 5B, 2/5 at 10B and 5/5 at 31B. Sampling five completions per checkpoint gives a limited picture of when the pattern first appeared.
 
 ---
 
@@ -171,7 +171,7 @@ The judge used here is not the judge used in older runs in this repo:
 
 - `judge_reference` now extracts the **function body** (`extract_function_body`) from `prompt + generation` before executing, so a model that writes a docstring first and garbage afterwards is judged on what it actually implemented; previously it was judged on the raw continuation (all-zero false negatives).
 - The implementation check now runs on `prompt + gen` (the `def` line lives in the prompt).
-- Both 18B models were judged with the **same** updated judge, so the comparison between them is fair; comparisons to *older numbers in this repo* (e.g. the 353M 6/100) use a different judge and should be read as approximate.
+- Both 18B models used the same execution judge. The August 353M result of 6/100 at 8B used rubric points on ten tasks. A December review of the saved 8B samples corrected six grades and scored the omitted eleventh task, giving 14/110. [Historical scoring comparison](README.md#cross-model-comparison-the-headline)
 
 Verification performed on the updated judge: no false positives (all AST-unparseable generations still fail; no empty-body passes); v2 @31B moved 0/50 → 7/50 with every passing sample hand-checked.
 
@@ -181,7 +181,7 @@ The filtered pipeline injects `<eos>` (id 4) at sample boundaries; the no-filter
 
 ### 5.3 Data recipes are not identical (§2.2)
 
-The comparison isolates *filtering* but not *dataset composition*: the filtered run's 18B includes 13.9B of the_stack, which the no-filter run does not contain at all, and the two runs' codeparrot components are filtered vs raw at different sizes (4.13B deduplicated vs 9B raw). I constrained the no-filter run (codeparrot/star_coder 50:50, no the_stack) to keep it tractable and language-clean. Results should be read as "filtered pipeline as designed" vs "the no-filter alternative as constrained", not as a single-variable causal claim at 18B.
+The filtered run’s first 18B tokens include about 13.9B from The Stack. The weak-filter corpus excludes that source and uses a 50/50 CodeParrot/StarCoderData pool. Its data replay is documented in §5.5. Both factors confound the individual effect of filtering.
 
 ### 5.4 Single-problem HumanEval signal
 
@@ -276,11 +276,11 @@ Artifacts from this run:
 
 ## 8. Conclusions
 
-1. **Data filtering remains beneficial at 18B, with a narrowing margin in loss** (−0.12 average across matched points; −0.02 at the exact 18B mark; 72/73 points favouring the filtered run).
-2. **Neither 18B model can implement the five reference algorithms** (0/50 each). The filtered pipeline reaches 66/100 at 31B: **implementation ability is a scale phenomenon that the filtered pipeline reaches and, so far, only that pipeline has reached.**
+1. The filtered pipeline had lower validation loss at 72 of the 73 matched points, with a mean gap of about 0.12 and a gap of 0.021 at 18B.
+2. Both 18B checkpoints scored 0/50 in this five-algorithm grid. The 31B result of 66/100 used the ten-task rubric in the separate August review.
 3. **Failure modes differ qualitatively**: the filtered model mis-implements but writes idiomatic, docstring-bearing, edge-case-guarded code (and resorts to builtin sorting in 13 of the 50 five-algorithm generations, 26%); the no-filter model mis-reads problems and produces structurally broken code, but never cheats.
 4. **The only correct HumanEval implementation across the 3,260 HumanEval generations belongs to the filtered model** (1 problem, 4 seeds, hand-verified), a direction signal rather than a capability result.
-5. **Practical implication for this project**: with filtering, budget should go to *more tokens* (18B → 31B is where capability appears), not to further filter refinement at fixed scale. Without filtering, no amount of the 18B-scale training produced a working implementation.
+5. A matched comparison using the same source proportions, data positions and budget would be needed to estimate filtering’s independent effect.
 
 ---
 

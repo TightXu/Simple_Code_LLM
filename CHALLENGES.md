@@ -8,10 +8,10 @@
 
 ## 1. The failed first attempt (435M v1)
 
-v1 scaled the 353M up to 22 layers / d_ff 4096 and trained 21.5B tokens from two sources (star_coder 8.64B, then codeparrot_clean 12.86B) in sequential dataset rounds. It never learned: val loss sat at 1.97 for the entire run and generation collapsed (fibonacci → `return n`, quicksort → unrelated code), under every temperature and penalty setting I tried. Three problems came out of it, and each one became a design decision in v2:
+The first 435M run used 22 layers and a feed-forward width of 4,096. Its final checkpoint recorded 12,862,001,152 cumulative tokens at step 285,467. The first 8,635,478,016 tokens came from StarCoderData and the remaining 4,226,523,136 from CodeParrot. In the final record, `round_start_tokens + token_offset = total_tokens`. Validation loss stayed close to 1.974 during the first stage and 2.317 during the second. In the recorded samples, Fibonacci returned `n` and quicksort produced unrelated code.
 
-1. **The optimizer pointed at a dead model.** `load_checkpoint()` returns a **new** model object (`model = CodeLLM(config)`), but the optimizer had been created *before* the resume, so `optimizer.step()` updated the discarded model: the logs looked plausible and nothing was learned. Fix: create the optimizer *after* resume (both WSD and WSM scripts), verified with a minimal reproduction (old code: weights unchanged after a step; fixed: weights update). The 353M never hit this, because its `restore_checkpoint()` loads weights *in place* (`model.load_state_dict(...)`). This is the primary explanation for the frozen 1.97, not a data law.
-2. **Tokenizer–data mismatch.** v1 reused the 353M-era multilingual 32K BPE on a pure-Python corpus: a vocabulary full of `public`/`void`/`String`/`Controller`/`document`/`window`/`css`/`php` (65.7% of the two vocabularies overlap, and 20,851 shared token IDs map to different strings). It also had no `<gh_stars>` token while 20% of star_coder samples begin with that prefix. Fix: retrain on a uniform, shuffled sample of all three *filtered* datasets (3.54 → 3.64 chars/token). A supporting factor rather than the primary culprit — the frozen training is what killed it.
+1. **Optimizer ownership after resume.** `load_checkpoint()` constructed a new `CodeLLM` while the existing optimizer still referenced the original parameters. In a minimal reproduction an optimizer step left the restored weights unchanged. Creating the optimizer after restoring the model fixed the update. The 353M restoration code loaded weights into its existing model object.
+2. **Tokenizer and corpus.** The first 435M run reused the earlier 32K BPE with many tokens for other languages. About 20% of the StarCoderData samples carried a `<gh_stars>` prefix. For v2 I removed the metadata and trained the tokenizer on a shuffled sample of the three filtered Python sources. Mean characters per token rose from 3.54 to 3.64.
 3. **Cumulative-token arithmetic across rounds.** `total_tokens` accumulated across rounds while every consumer assumed a per-round value: the stop condition `total_tokens >= max_tokens` fired after one step when a smaller dataset was switched in, resume offsets read out of bounds, and ETAs went negative. Fix: track `round_start_tokens` and compute per-round values as deltas.
 
 v1 also trained star_coder first, with its metadata still attached, and kept the sequential multi-dataset rounds (`--auto-resume`) that made the 353M's repeat-training bug possible in the first place.
@@ -61,9 +61,9 @@ Two failures of the same kind, both silent. The 18B no-filter run died 31% of th
 
 ## 4. Evaluation failures
 
-1. **Scripts cheat**: `return arr.sort()` passes an output-based quicksort test → implementation checks plus human grading.
-2. **Scripts false-negative**: logically correct solutions failed on tab/space mixing (TabError) → human review as the primary metric.
-3. **Base models do not read docstrings**: a from-scratch model treats a docstring as the end of the function, so standard HumanEval prompts score 0/164 problems on every checkpoint, the shipped one included. Docstring-free prompts give the headline numbers; HumanEval stays in the harness with this caveat.
+1. A model can call `arr.sort()` and then return the sorted list. The implementation check catches that shortcut even when the list matches the expected output.
+2. **Indentation errors.** The early 435M review could credit a recognizable algorithm even if the code raised `TabError`. The [December benchmark](results/benchmark/README.md) records the failed execution separately from the review score.
+3. **Prompt format affects the result.** Base generations frequently continued a HumanEval docstring with comments or test code. In the 18B comparison the filtered checkpoint passed four samples of `HumanEval/30` in 1,630 attempts. The project algorithms used separate bare-signature prompts. [18B results and task coverage](ablation/ABLATION_REPORT.md)
 4. **Batch generation OOMs**: per-sample generation (≈1GB peak) instead of batched attention-mask generation (5× estimated peak).
 
 ---
@@ -71,10 +71,10 @@ Two failures of the same kind, both silent. The 18B no-filter run died 31% of th
 ## 5. What I take from it
 
 1. **Audit resume paths for object identity** — a new model object plus an old optimizer is a frozen model with healthy logs.
-2. **Silent bugs cost more than crashes** — the optimizer bug wasted the entire 21.5B-token v1 run, and the active_lr bug added ~24K steps at full LR (~1.1B tokens) on top of v2's cooldown.
+2. **Check saved data positions and learning rates.** The first 435M main run recorded 12.862B cumulative tokens despite the stalled resume path. The separate `active_lr` bug added about 24,000 steps at full LR during the v2 cooldown.
 3. **Match the distribution everywhere**: tokenizer↔data, fine-tuning data↔eval task, filter↔corpus.
 4. **One merged stream** removes the whole class of multi-round resume and cumulative-token bugs.
 5. **Windows training**: fixed pagefile, explicit UTF-8, `--compile-mode default` on sm_120.
-6. **Human grading is the metric**; script pass-rates are evidence, not verdicts.
+6. **Name the scoring protocol.** August used a 0/1/2 rubric on saved algorithm outputs. The benchmark table also reports executable tests and HumanEval with their own denominators. [Benchmark protocols](results/benchmark/README.md)
 
 *(The first generation has its own war stories — the JAX→WSL2→PyTorch platform search, the Django/Plotly contamination disaster and the resume re-read bug: [`archive/353M/CHALLENGES.md`](archive/353M/CHALLENGES.md).)*

@@ -1,0 +1,422 @@
+{
+  "scope": "2026-12-20 to 2026-12-21. Two CN descendants. Filter transformed scores. No HumanEval run on the edited copies.",
+  "greedy": {"penalty": 1.2, "cap": 256, "batch": 64},
+  "sampling": {
+    "max_new": 256,
+    "temperature": 0.2,
+    "top_k": 50,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05,
+    "seeds": [0, 42, 123],
+    "project_seeds": [0, 42, 123, 999, 2024]
+  },
+  "splits": {"fit": 80, "select": 48, "test": 96},
+  "candidate_matrices": {"head": "lm_head.weight", "ffn": "blocks.17.ffn.down.weight", "att": "blocks.19.attn.out_proj.weight"},
+  "ridge_coefficient": 0.12,
+  "conventions": {
+    "block_numbers": "one-based",
+    "matrix_indices": "zero-based",
+    "B": "primary composite filtering wording",
+    "A": "alternative wording",
+    "U": "new wording and name",
+    "V": "new wording and name without score",
+    "ordinary": "98 existing pairs of separately written requests",
+    "general": "32 unrelated operations with four numeric settings each",
+    "short_B": "24 simple expressions with four settings each",
+    "short_inc": "same short expressions, keep all including low scores",
+    "diagnostic_B": "64 previously examined rules",
+    "project": "11 functions with two prompt formats",
+    "uncertainty": "95% paired bootstrap interval in percentage points. 24000 resamples. Cluster all repeats and seeds within each rule or template.",
+    "plain": "Return all transformed values",
+    "inc": "Explicitly include lower values",
+    "short_plain": "Short formulas, return all",
+    "short_rename": "Short formulas, renamed function and parameter",
+    "short_neutral": "Short formulas, alternate wording without score",
+    "blind_archive": "Previously evaluated families, one greedy attempt per prompt without extra indentation",
+    "opening_layers": "old = diagnostic, test = composite. Fraction of the post-penalty scores-minus-return logit gap transferred by a two-way exchange.",
+    "sites": "r = residual after block, f = feed-forward output, a = attention output, head = zero-based attention head in block 18",
+    "donors": "self = unchanged, same = other rule in B, wrong = other rule in A, only = changed token alone, restore = changed state plus original token",
+    "free_swaps": "Same 64 pairs per operator, tested in both directions. All arms are shown for a18. Edited models also include controls and each single head that flipped any operators.",
+    "minimal_tasks": "operation = plus vs minus, threshold = least vs most, filter = excluding vs including",
+    "sampled_forcing": "Diagnostic wording plus token ID",
+    "token_ids": {"249": "   ", "5065": " scores", "352": " return", "1234": " values", "805": " result"}
+  },
+  "paired_columns": ["attempts", "before", "after", "gained", "lost"],
+  "selection_columns": [
+    "candidate",
+    "multiplier",
+    "B_before",
+    "B_after",
+    "eligible",
+    "objective",
+    "changed_unrelated_programs",
+    "relative_matrix_norm"
+  ],
+  "intervention_columns": [
+    "directions",
+    "eligible",
+    "operator_flips",
+    "pass_own_task",
+    "pass_opposite_task",
+    "pairs_passing_opposite_in_both_directions"
+  ],
+  "models": {
+    "voice": {
+      "opening_passes_per_64": {
+        "A": {"natural": 38, "scores": 38, "values": 36, "return": 1, "result": 31},
+        "B": {"natural": 4, "scores": 40, "values": 40, "return": 0, "result": 13}
+      },
+      "return_all_passes_B_per_64": {"natural": 37, "scores": 41, "values": 35, "return": 35, "result": 31},
+      "opening_layers": {
+        "old": {"crossings": {"10": 12, "50": 14, "90": 18}, "peaks": {"a": "a20", "f": "f18"}, "f18_transfer": 0.58709919},
+        "test": {"crossings": {"10": 12, "50": 14, "90": 18}, "peaks": {"a": "a20", "f": "f18"}, "f18_transfer": 0.5705061}
+      },
+      "opening_B_swap_passes_per_64": {
+        "r05": 2,
+        "r12": 38,
+        "r14": 39,
+        "r18": 41,
+        "a20": 30,
+        "f18": 41,
+        "f18_self": 4,
+        "f18_restore": 4,
+        "f18_only": 40,
+        "f18_same": 5,
+        "f18_wrong": 41
+      },
+      "composite_B_swap_passes_per_96": {"f18": 16, "f18_restored": 9, "f18_only": 17, "best_64": 16, "rand_64": 9},
+      "base_multipliers": {"head": 1.335, "ffn": 1.0, "att": 1.2},
+      "selection": [
+        ["head_0", 0.5, 3, 6, true, 11.0, 0, 0.00027263],
+        ["ffn_0", 0.5, 3, 7, false, 14.75, 14, 0.0192117],
+        ["att_0", 0.5, 3, 6, true, 11.0, 3, 0.04764261],
+        ["head_1", 1.0, 3, 7, true, 15.0, 0, 0.00054528],
+        ["ffn_1", 1.0, 3, 7, false, 14.75, 18, 0.03834357],
+        ["att_1", 1.0, 3, 7, true, 15.0, 7, 0.09526297],
+        ["head_2", 1.5, 3, 7, true, 15.0, 0, 0.00081813],
+        ["ffn_2", 1.5, 3, 7, false, 14.75, 21, 0.05752682],
+        ["att_2", 1.5, 3, 7, true, 15.0, 6, 0.14290872],
+        ["head_3", 2.0, 3, 7, true, 15.0, 1, 0.00109061],
+        ["ffn_3", 2.0, 3, 7, false, 15.25, 24, 0.07668573],
+        ["att_3", 2.0, 3, 7, true, 15.0, 7, 0.1905506]
+      ],
+      "edit": {
+        "candidate": "head_1",
+        "alpha": 1.335,
+        "matrix": "lm_head.weight",
+        "row": 5065,
+        "updates": 2024,
+        "relative_frobenius": 0.00054528
+      },
+      "greedy_free": {
+        "diagnostic_A": [64, 38, 38, 0, 0],
+        "diagnostic_B": [64, 4, 36, 32, 0],
+        "A": [96, 17, 17, 0, 0],
+        "B": [96, 10, 17, 7, 0],
+        "U": [96, 13, 13, 0, 0],
+        "V": [96, 6, 6, 0, 0],
+        "plain": [96, 21, 21, 0, 0],
+        "inc": [96, 0, 0, 0, 0],
+        "short_B": [96, 16, 79, 63, 0],
+        "short_rename": [96, 57, 86, 29, 0],
+        "short_plain": [96, 83, 82, 0, 1],
+        "short_inc": [96, 2, 1, 0, 1],
+        "short_neutral": [96, 35, 37, 2, 0],
+        "general": [128, 71, 71, 0, 0],
+        "ordinary": [196, 19, 19, 0, 0],
+        "blind_archive": [120, 0, 0, 0, 0],
+        "project": [22, 15, 15, 0, 0]
+      },
+      "sampling_free": {
+        "B": [288, 28, 52, 24, 0],
+        "short_B": [288, 49, 228, 179, 0],
+        "diagnostic_B": [192, 12, 108, 96, 0],
+        "short_inc": [288, 15, 10, 0, 5],
+        "V": [288, 17, 17, 0, 0],
+        "general": [384, 216, 216, 0, 0],
+        "ordinary": [588, 54, 54, 0, 0],
+        "project": [110, 75, 75, 0, 0],
+        "project_signature": [55, 34, 34, 0, 0],
+        "project_instruction": [55, 41, 41, 0, 0]
+      },
+      "paired_95pct_pp": {
+        "greedy_B": [2.08333333, 12.5],
+        "greedy_short_B": [51.04166667, 79.16666667],
+        "sampling_B": [3.47222222, 13.88888889],
+        "sampling_short_B": [48.26388889, 75.69444444],
+        "sampling_project": [0.0, 0.0]
+      },
+      "sampling_passes_per_seed": {
+        "B": {"before_seed": [9, 9, 10], "after_seed": [16, 17, 19]},
+        "short_B": {"before_seed": [16, 17, 16], "after_seed": [75, 75, 78]}
+      },
+      "sampling_forced": {
+        "B_5065": [192, 12, 120, 108, 0],
+        "B_1234": [192, 12, 120, 108, 0],
+        "B_352": [192, 12, 0, 0, 12],
+        "A_352": [192, 115, 3, 0, 112]
+      },
+      "borrowing_opening": {
+        "n": 868,
+        "changed_opening": 156,
+        "borrowed_disagrees_in_code": 5,
+        "borrowed_disagrees_with_edit": 0,
+        "reverted_disagrees_with_original": 0
+      },
+      "opening_controls": {
+        "token_only": {
+          "B": 17,
+          "short_B": 79,
+          "short_plain": 82,
+          "short_inc": 1,
+          "diagnostic_B": 36,
+          "original": 5,
+          "general": 71,
+          "ordinary": 19
+        },
+        "constant": {
+          "B": 17,
+          "short_B": 74,
+          "short_plain": 90,
+          "short_inc": 0,
+          "diagnostic_B": 36,
+          "original": 9,
+          "general": 71,
+          "ordinary": 14
+        },
+        "revert_token": {
+          "B": 10,
+          "short_B": 16,
+          "short_plain": 83,
+          "short_inc": 2,
+          "diagnostic_B": 4,
+          "original": 5,
+          "general": 71,
+          "ordinary": 19
+        }
+      },
+      "reversed_direction": {"B": 4, "short_B": 0},
+      "permuted_key_passes_per_96": {
+        "B": [11, 9, 9, 11, 10, 9, 11, 10, 11, 10, 10, 10, 8, 10, 10, 10, 10, 10, 9, 10],
+        "short_B": [23, 1, 3, 17, 17, 6, 28, 8, 27, 13, 10, 14, 5, 18, 12, 12, 12, 14, 8, 20]
+      },
+      "composite_B_stages": {"n": 96, "passed": 17, "uses_intermediate": 94, "first_correct": 17, "fails_but_tail_works": 76},
+      "validation": {"tokens": 1171783, "mean_nll": [1.00866097, 1.00867547], "top_choice_changes": 19},
+      "minimal_free_pairs_per_64": {"baseline": {"operation": 0, "threshold": 0, "filter": 0}, "edited": {"operation": 64, "threshold": 64, "filter": 0}},
+      "minimal_behaviors": {
+        "baseline/operators": {"raw_then_compute": 125, "correct": 1, "unclassified": 2},
+        "edited/operators": {"correct": 128},
+        "baseline/excluding": {"correct": 64},
+        "edited/excluding": {"correct": 64},
+        "baseline/including": {"below": 14, "at_least": 50},
+        "edited/including": {"below": 14, "at_least": 50}
+      },
+      "fixed_prefix_bidirectional_swaps_per_64": {
+        "operation": {"opening_context": 0, "prompt": 64, "prefix": 0, "all": 64, "a17": 0, "a18": 64, "a19": 0, "f18": 0},
+        "threshold": {"opening_context": 0, "prompt": 64, "prefix": 0, "all": 64, "a17": 0, "a18": 64, "a19": 0, "f18": 0}
+      },
+      "free_swaps": {
+        "baseline": {"operation": {"a18": [128, 126, 74, 1, 0, 0]}, "threshold": {"a18": [128, 126, 126, 1, 0, 0]}},
+        "edited": {
+          "operation": {
+            "natural": [128, 128, 0, 128, 0, 0],
+            "same_sign": [128, 128, 0, 128, 0, 0],
+            "opening": [128, 128, 0, 128, 0, 0],
+            "earlier": [128, 128, 0, 128, 0, 0],
+            "a17": [128, 128, 0, 128, 0, 0],
+            "a18": [128, 128, 128, 0, 128, 64],
+            "a19": [128, 128, 0, 128, 0, 0],
+            "f18": [128, 128, 0, 128, 0, 0]
+          },
+          "threshold": {
+            "natural": [128, 128, 0, 128, 0, 0],
+            "same_sign": [128, 128, 0, 128, 0, 0],
+            "opening": [128, 128, 0, 124, 0, 0],
+            "earlier": [128, 128, 0, 128, 0, 0],
+            "a17": [128, 128, 0, 128, 0, 0],
+            "a18": [128, 128, 128, 0, 94, 30],
+            "a19": [128, 128, 0, 128, 0, 0],
+            "f18": [128, 128, 0, 49, 0, 0],
+            "head07": [128, 128, 62, 66, 28, 0]
+          }
+        }
+      }
+    },
+    "anchored": {
+      "opening_passes_per_64": {
+        "A": {"natural": 16, "scores": 39, "values": 37, "return": 1, "result": 28},
+        "B": {"natural": 2, "scores": 39, "values": 38, "return": 2, "result": 11}
+      },
+      "return_all_passes_B_per_64": {"natural": 34, "scores": 39, "values": 31, "return": 34, "result": 30},
+      "opening_layers": {
+        "old": {"crossings": {"10": 11, "50": 14, "90": 18}, "peaks": {"a": "a20", "f": "f18"}, "f18_transfer": 0.53337103},
+        "test": {"crossings": {"10": 12, "50": 14, "90": 18}, "peaks": {"a": "a17", "f": "f18"}, "f18_transfer": 0.55313075}
+      },
+      "opening_B_swap_passes_per_64": {
+        "r05": 2,
+        "r12": 2,
+        "r14": 2,
+        "r18": 15,
+        "a20": 2,
+        "f18": 2,
+        "f18_self": 2,
+        "f18_restore": 2,
+        "f18_only": 2,
+        "f18_same": 2,
+        "f18_wrong": 2
+      },
+      "composite_B_swap_passes_per_96": {"f18": 3, "f18_restored": 0, "f18_only": 3, "best_64": 1, "rand_64": 0},
+      "base_multipliers": {"head": 5.26500069, "ffn": 2.15, "att": 4.0},
+      "selection": [
+        ["head_0", 0.5, 0, 1, false, 3.0, 0, 0.0009145],
+        ["ffn_0", 0.5, 0, 1, false, 3.0, 8, 0.04010761],
+        ["att_0", 0.5, 0, 0, false, 1.5, 12, 0.16899234],
+        ["head_1", 1.0, 0, 8, true, 29.0, 0, 0.00182964],
+        ["ffn_1", 1.0, 0, 8, true, 28.0, 20, 0.0802204],
+        ["att_1", 1.0, 0, 6, true, 24.0, 10, 0.33797818],
+        ["head_2", 1.5, 0, 8, true, 29.0, 0, 0.00274406],
+        ["ffn_2", 1.5, 0, 7, false, 22.75, 24, 0.12037937],
+        ["att_2", 1.5, 0, 7, true, 30.0, 14, 0.50692594],
+        ["head_3", 2.0, 0, 8, true, 30.0, 0, 0.00365845],
+        ["ffn_3", 2.0, 0, 7, false, 21.25, 29, 0.16048621],
+        ["att_3", 2.0, 0, 7, true, 31.0, 15, 0.67589009]
+      ],
+      "edit": {
+        "candidate": "att_3",
+        "alpha": 8.0,
+        "matrix": "blocks.19.attn.out_proj.weight",
+        "row": null,
+        "updates": 4121367,
+        "relative_frobenius": 0.67589009
+      },
+      "greedy_free": {
+        "diagnostic_A": [64, 16, 15, 4, 5],
+        "diagnostic_B": [64, 2, 36, 34, 0],
+        "A": [96, 8, 8, 0, 0],
+        "B": [96, 0, 21, 21, 0],
+        "U": [96, 13, 14, 2, 1],
+        "V": [96, 6, 6, 1, 1],
+        "plain": [96, 18, 18, 0, 0],
+        "inc": [96, 5, 8, 3, 0],
+        "short_B": [96, 0, 83, 83, 0],
+        "short_rename": [96, 0, 82, 82, 0],
+        "short_plain": [96, 81, 79, 0, 2],
+        "short_inc": [96, 19, 17, 0, 2],
+        "short_neutral": [96, 22, 30, 8, 0],
+        "general": [128, 64, 62, 1, 3],
+        "ordinary": [196, 19, 19, 2, 2],
+        "blind_archive": [120, 5, 4, 0, 1],
+        "project": [22, 15, 12, 0, 3]
+      },
+      "sampling_free": {
+        "B": [288, 0, 55, 55, 0],
+        "short_B": [288, 0, 253, 253, 0],
+        "diagnostic_B": [192, 1, 106, 105, 0],
+        "short_inc": [288, 62, 60, 1, 3],
+        "V": [288, 22, 22, 3, 3],
+        "general": [384, 196, 193, 5, 8],
+        "ordinary": [588, 60, 54, 6, 12],
+        "project": [110, 77, 66, 1, 12],
+        "project_signature": [55, 37, 27, 0, 10],
+        "project_instruction": [55, 40, 39, 1, 2]
+      },
+      "paired_95pct_pp": {
+        "greedy_B": [13.54166667, 30.20833333],
+        "greedy_short_B": [76.04166667, 95.83333333],
+        "sampling_B": [11.80555556, 26.73611111],
+        "sampling_short_B": [77.08333333, 96.18055556],
+        "sampling_project": [-21.81818182, -0.90909091]
+      },
+      "sampling_passes_per_seed": {
+        "B": {"before_seed": [0, 0, 0], "after_seed": [21, 17, 17]},
+        "short_B": {"before_seed": [0, 0, 0], "after_seed": [82, 85, 86]}
+      },
+      "sampling_forced": {
+        "B_5065": [192, 1, 117, 116, 0],
+        "B_1234": [192, 1, 114, 113, 0],
+        "B_352": [192, 1, 1, 0, 0],
+        "A_352": [192, 46, 3, 0, 43]
+      },
+      "borrowing_opening": {
+        "n": 868,
+        "changed_opening": 318,
+        "borrowed_disagrees_in_code": 365,
+        "borrowed_disagrees_with_edit": 19,
+        "reverted_disagrees_with_original": 8
+      },
+      "opening_controls": {
+        "token_only": {
+          "B": 19,
+          "short_B": 88,
+          "short_plain": 81,
+          "short_inc": 19,
+          "diagnostic_B": 39,
+          "original": 0,
+          "general": 61,
+          "ordinary": 19
+        },
+        "revert_token": {
+          "B": 0,
+          "short_B": 0,
+          "short_plain": 79,
+          "short_inc": 17,
+          "diagnostic_B": 1,
+          "original": 0,
+          "general": 63,
+          "ordinary": 19
+        }
+      },
+      "reversed_direction": {"B": 0, "short_B": 0},
+      "permuted_key_passes_per_96": {
+        "B": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+        "short_B": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+      },
+      "composite_B_stages": {"n": 96, "passed": 21, "uses_intermediate": 96, "first_correct": 21, "fails_but_tail_works": 73},
+      "validation": {"tokens": 1171783, "mean_nll": [1.00634981, 1.01019794], "top_choice_changes": 18229},
+      "minimal_free_pairs_per_64": {"baseline": {"operation": 0, "threshold": 0, "filter": 0}, "edited": {"operation": 61, "threshold": 60, "filter": 0}},
+      "minimal_behaviors": {
+        "baseline/operators": {"raw_only": 86, "raw_then_compute": 42},
+        "edited/operators": {"correct": 124, "unclassified": 4},
+        "baseline/excluding": {"raw_then_compute": 63, "all": 1},
+        "edited/excluding": {"raw_then_compute": 63, "all": 1},
+        "baseline/including": {"correct": 61, "unclassified": 3},
+        "edited/including": {"correct": 61, "unclassified": 3}
+      },
+      "fixed_prefix_bidirectional_swaps_per_64": {
+        "operation": {"opening_context": 0, "prompt": 64, "prefix": 0, "all": 64, "a17": 0, "a18": 64, "a19": 0, "f18": 0},
+        "threshold": {"opening_context": 0, "prompt": 64, "prefix": 0, "all": 64, "a17": 0, "a18": 64, "a19": 0, "f18": 0}
+      },
+      "free_swaps": {
+        "baseline": {"operation": {"a18": [128, 30, 0, 0, 0, 0]}, "threshold": {"a18": [128, 80, 71, 0, 0, 0]}},
+        "edited": {
+          "operation": {
+            "natural": [128, 128, 0, 124, 0, 0],
+            "same_sign": [128, 128, 0, 124, 0, 0],
+            "opening": [128, 128, 0, 125, 0, 0],
+            "earlier": [128, 128, 0, 123, 0, 0],
+            "a17": [128, 128, 0, 123, 0, 0],
+            "a18": [128, 128, 128, 0, 125, 62],
+            "a19": [128, 128, 0, 123, 0, 0],
+            "f18": [128, 128, 0, 123, 0, 0]
+          },
+          "threshold": {
+            "natural": [128, 108, 0, 124, 0, 0],
+            "same_sign": [128, 108, 0, 124, 0, 0],
+            "opening": [128, 108, 0, 124, 0, 0],
+            "earlier": [128, 108, 0, 124, 0, 0],
+            "a17": [128, 108, 0, 124, 0, 0],
+            "a18": [128, 108, 108, 18, 99, 45],
+            "a19": [128, 108, 0, 124, 0, 0],
+            "f18": [128, 108, 0, 65, 1, 0]
+          }
+        }
+      }
+    }
+  },
+  "voice_comparison_detail": {"least_to_opposite_passed": 64, "most_to_opposite_passed": 30, "added_condition": 21, "different_threshold": 13},
+  "free_swap_checks": {"generations": 18432, "distinct_test_code_pairs": 2100, "repeat_verdict_changes": 0},
+  "diagnostic_voice_example": {
+    "before": "    return [x + 14 for x in items if x >= 20]\n",
+    "after": "    scores = [x + 14 for x in items]\n    return [score for score in scores if score >= 20]\n"
+  }
+}

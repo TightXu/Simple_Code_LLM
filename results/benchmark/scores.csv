@@ -1,0 +1,15 @@
+model,checkpoint,algorithm_points_110,humaneval_points_328,combined_points_438,algorithm_passed_55,humaneval_passed_164,humaneval_pass_at_1_pct,combined_passed_219
+353m-8b,"353M · step 140,000 (~8B)",14,22,36,1,1,0.61,2
+353m-16b,"353M · step 280,591 (16.09B)",6,11,17,1,0,0.0,1
+435m-v1,435M v1 · final (12.862B),0,1,1,0,0,0.0,0
+435m-18b-filtered,435M v2 · filtered (~18B),17,9,26,8,1,0.61,9
+435m-18b-weak,435M control · weak filtering (~18B),7,7,14,0,0,0.0,0
+435m-best_val,435M v2 · best validation,18,2,20,6,0,0.0,6
+435m-final,435M v2 · final,40,12,52,5,2,1.22,7
+435m-merged,435M v2 · merged base,57,19,76,4,0,0.0,4
+435m-sft,"435M SFT · G9, seed 46",89,1,90,35,0,0.0,35
+1b-best_val,1B · best validation,41,17,58,1,1,0.61,2
+1b-final,1B · final,42,25,67,3,3,1.829,6
+1b-merged,1B · merged base,51,23,74,9,3,1.829,12
+1b-sft,"1B SFT · mix42, best validation",91,0,91,31,0,0.0,31
+1b-sft-edit,1B SFT · edited copy,93,0,93,33,0,0.0,33

@@ -1,0 +1,7715 @@
+{
+  "study": "Post-training only. No gradient updates on this assessment and no HumanEval model selection.",
+  "protocol": "3fbefb25e1638042e48edc98cb193be7390831ffcaac2602e1a869981fb43234",
+  "decision": "09942f3819f8706d83ac6c498a8a64bef31a13528d31bbd6479fd511fe2ea082",
+  "ranking": [
+    "both_pass",
+    "covered",
+    "single_pass",
+    "regression_pass"
+  ],
+  "winner": "AQ_24",
+  "leaders": {
+    "research": "CN_80",
+    "noncommercial": "CD_64"
+  },
+  "parameter_count": 1095845888,
+  "base_pretraining_tokens": 30977679360,
+  "settings": {
+    "max_new": 256,
+    "temperature": 0.2,
+    "top_k": 50,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05
+  },
+  "all_development": {
+    "BM_96": {
+      "parent": "Q_384",
+      "sha256": "0bec54f1c7580ed18118654e0cd802f99cb4a1cefae28e2ae0abab944df609ff",
+      "registration": "dd3066868fe12cd33e34836a50cd590d38eea190783f655746a8fdf91c65368b",
+      "summary": "8c5aaf76118250e4655187c282b88d11ec33e118332878c7749884918411424c",
+      "method": "OpenCoder education from Q",
+      "development": {
+        "paired": 94,
+        "coverage": 7,
+        "single": 274,
+        "signature": 31,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 2,
+          "single_pass": 15
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 11,
+          "single_pass": 25
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 378,
+        "single_gained": 14,
+        "single_lost": 37,
+        "pair_gained": 6,
+        "pair_lost": 14,
+        "gained_families": 2,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -5.555555555555555,
+          0.7575757575757575
+        ]
+      },
+      "physical_slots": 3145728
+    },
+    "BN_96": {
+      "parent": "AH_32",
+      "sha256": "22de4e8fb81c61bc9b029938f9c1db2c549acb9f4946fc238522d3fc6883edab",
+      "registration": "142522d708ac0a812f4bece25bf70162209f38a9f17af5c6ba155e919849bf2b",
+      "summary": "7c8ac4f3bfb2a9f3212fd2b08cde31ff08c74141cdaab3b7efab28ee010e7815",
+      "method": "OpenCoder education from AH",
+      "development": {
+        "paired": 93,
+        "coverage": 8,
+        "single": 275,
+        "signature": 31,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "totals_by_code": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "bookends": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 27
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "AH_32",
+        "different_completions": 369,
+        "single_gained": 28,
+        "single_lost": 41,
+        "pair_gained": 5,
+        "pair_lost": 14,
+        "gained_families": 2,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -5.808080808080808,
+          0.25252525252525254
+        ]
+      },
+      "physical_slots": 3145728
+    },
+    "BO_64": {
+      "parent": "Q_384",
+      "sha256": "e87515647497a65be1f51c8d74dbad013a5d3c38d218899941c8ba920ed5c12c",
+      "registration": "dc53c7b5838d8409f226a58c2ea03565e8df8cf1dd6cfaa98948269743295140",
+      "summary": "af10cb6771432cfadc71cf2e1f6e9daadbe170679721cb58589eddb1607a33f1",
+      "method": "KodCode functions",
+      "development": {
+        "paired": 84,
+        "coverage": 7,
+        "single": 265,
+        "signature": 31,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 5,
+          "single_pass": 22
+        },
+        "bookends": {
+          "both_pass": 10,
+          "single_pass": 25
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 14,
+          "single_pass": 31
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 362,
+        "single_gained": 13,
+        "single_lost": 45,
+        "pair_gained": 3,
+        "pair_lost": 21,
+        "gained_families": 1,
+        "lost_families": 4,
+        "paired_change_pp_interval": [
+          -10.85858585858586,
+          0.0
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "BS_64": {
+      "parent": "Q_384",
+      "sha256": "597be9ba11ace599ed8df41515b2fa82bcc99f8a9383166b72571c662eb90aa5",
+      "registration": "73343e9da46ea7ce25ed5b0d269abe0c739f238d093be21ace1bc3ed67188fc6",
+      "summary": "5d41d7474262b64067f3e9c7af4499a011294fbb688668b2846e50c29168673e",
+      "method": "APPS and OpenCodeInstruct",
+      "development": {
+        "paired": 88,
+        "coverage": 6,
+        "single": 264,
+        "signature": 36,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 2,
+          "single_pass": 20
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 352,
+        "single_gained": 17,
+        "single_lost": 50,
+        "pair_gained": 5,
+        "pair_lost": 19,
+        "gained_families": 2,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -12.12121212121212,
+          1.515151515151515
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "BT_64": {
+      "parent": "Q_384",
+      "sha256": "ce2dbc7f6d77e3d2cac3f1060b0ef8a329cf5924e0d618f99a3a9e29c15383a0",
+      "registration": "3add6ec47482dcd3a1ec72e78f668f4c9aede10fdf7b326ccb9e88d4c9763085",
+      "summary": "a97338b9b5f7032afe1d1a221ca053e1bc7000092208cdd4465103fdf14a6e28",
+      "method": "Low-rank adaptation on the BS stream",
+      "development": {
+        "paired": 83,
+        "coverage": 6,
+        "single": 253,
+        "signature": 35,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 12
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 414,
+        "single_gained": 18,
+        "single_lost": 62,
+        "pair_gained": 3,
+        "pair_lost": 22,
+        "gained_families": 0,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -13.131313131313131,
+          0.0
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "BP_80": {
+      "parent": "Q_384",
+      "sha256": "f5519eae35efd7bd0e9f6658bbf16fd731560803781b1113194525447429c257",
+      "registration": "056f79fb18a6a2afdff396e7e0369dca1a31429f1a84eac86c2b6f8f2b9c3d3e",
+      "summary": "d3da4931ee08196696eec13e030401ea674a8b285e46b4bf7800e08add80a046",
+      "method": "Binary execution reward",
+      "development": {
+        "paired": 102,
+        "coverage": 8,
+        "single": 297,
+        "signature": 36,
+        "instruction": 40
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 141,
+        "single_gained": 5,
+        "single_lost": 5,
+        "pair_gained": 3,
+        "pair_lost": 3,
+        "gained_families": 1,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -1.7676767676767675,
+          2.0202020202020203
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "BQ_32": {
+      "parent": "Q_384",
+      "sha256": "a65c4d44dd473d5d70e16276d4f742a0a41d4e9138d5bcae58632ea713d07b8c",
+      "registration": "b893ef05f3da3efdf4da77d089329e36311f868e9d8f2402563fa918791ca329",
+      "summary": "808004eef4d65f2a711f826b4d143fb55c305c82c4d9344d2c961fdca911349f",
+      "method": "Accepted solutions with rehearsal",
+      "development": {
+        "paired": 84,
+        "coverage": 7,
+        "single": 264,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 6,
+          "single_pass": 23
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 30
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 347,
+        "single_gained": 19,
+        "single_lost": 52,
+        "pair_gained": 2,
+        "pair_lost": 20,
+        "gained_families": 1,
+        "lost_families": 6,
+        "paired_change_pp_interval": [
+          -9.854797979797976,
+          -0.5050505050505051
+        ]
+      },
+      "physical_slots": 1048576
+    },
+    "BR_32": {
+      "parent": "Q_384",
+      "sha256": "56b3ab3ec34eb0342f420df901569d671756c3388c9f72377e91517baa9f2d04",
+      "registration": "2ba2c7762d6719accb1d67cad1087284b8f13d8cce12795fd801e9bcc9e6d3f2",
+      "summary": "4e93db142b974700d08a8519119327773f9eeb295c691bf370f5b0e414a492f5",
+      "method": "BQ plus reference-relative preference loss",
+      "development": {
+        "paired": 84,
+        "coverage": 7,
+        "single": 264,
+        "signature": 34,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 6,
+          "single_pass": 20
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 3,
+          "single_pass": 20
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 351,
+        "single_gained": 20,
+        "single_lost": 53,
+        "pair_gained": 6,
+        "pair_lost": 24,
+        "gained_families": 1,
+        "lost_families": 6,
+        "paired_change_pp_interval": [
+          -12.373737373737374,
+          2.0202020202020203
+        ]
+      },
+      "physical_slots": 1048576
+    },
+    "CN_80": {
+      "parent": "AQ_24",
+      "sha256": "01b83fd466e8d57fcb9bb01a0acae9e79f887ef12c63ac44ffeb1a1c3cf3de82",
+      "registration": "79392472f22f66478298c2824798eaeec3df6e13ad289cbdc899c44109c92818",
+      "summary": "24ca9e680c9a2066745ed93f5a1e3da0388d12ef1e575b1f7623505b5c831d04",
+      "method": "Binary execution reward from AQ",
+      "development": {
+        "paired": 111,
+        "coverage": 9,
+        "single": 289,
+        "signature": 35,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 8,
+          "single_pass": 25
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 156,
+        "single_gained": 7,
+        "single_lost": 13,
+        "pair_gained": 3,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.525252525252525,
+          1.0101010101010102
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "CM_80": {
+      "parent": "Q_384",
+      "sha256": "758a63d82699cde44b57fec2842764b98f41fa6cac7609ddf959403ae6a020d1",
+      "registration": "aeca0338be3f5a17f0cc7f756133d7d0142a2d8a6621dd57c299abbd30a57965",
+      "summary": "b77ed1bcd3ba6caf88567398b8d603ebdc98ca57db7b6bcdc1009461cb6c0e63",
+      "method": "BP at four times the peak learning rate",
+      "development": {
+        "paired": 94,
+        "coverage": 7,
+        "single": 279,
+        "signature": 35,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 33
+        },
+        "bookends": {
+          "both_pass": 9,
+          "single_pass": 22
+        },
+        "extract_costs": {
+          "both_pass": 6,
+          "single_pass": 23
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 9,
+          "single_pass": 21
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 284,
+        "single_gained": 16,
+        "single_lost": 34,
+        "pair_gained": 7,
+        "pair_lost": 15,
+        "gained_families": 2,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -7.828282828282828,
+          3.282828282828283
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "CC_80": {
+      "parent": "Q_384",
+      "sha256": "259c2b9f075198c0dd858a67cc4a0caf68439a45850ec736b3b334d92c86816d",
+      "registration": "06feb11bac9f3a02efcd6e12b9ef0e4f97eaae86bf3e21de36192b07f4bf998e",
+      "summary": "aa5f589256bd2dccaee0a3894216702b01fd1b7cd86d59489b707329529ec3a8",
+      "method": "Partial execution credit",
+      "development": {
+        "paired": 104,
+        "coverage": 7,
+        "single": 296,
+        "signature": 36,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 5,
+          "single_pass": 19
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 153,
+        "single_gained": 8,
+        "single_lost": 9,
+        "pair_gained": 7,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.272727272727273,
+          3.787878787878787
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "CD_64": {
+      "parent": "Q_384",
+      "sha256": "79d70124c6dcbad86c258fec73f669b3f5be7426d5255e3e507e0c0e7a6e5ea2",
+      "registration": "fccfdb3d8c5b46ca52c59bdbe78092d8415313b8a96ec0c210e07d4700eb799c",
+      "summary": "66f04c23c814b0695a4bb61df93d3a7753188c475fb631aad7baef7bbece88f3",
+      "method": "Partial credit on KodCode",
+      "development": {
+        "paired": 102,
+        "coverage": 7,
+        "single": 297,
+        "signature": 35,
+        "instruction": 37
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 135,
+        "single_gained": 9,
+        "single_lost": 9,
+        "pair_gained": 5,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -2.525252525252525,
+          2.525252525252525
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CE_48": {
+      "parent": "Q_384",
+      "sha256": "a33de24d6387dd2fdf532abaa31429eed7d088a5b306a6ad56cd5fd1164a7d50",
+      "registration": "55fa01c20a4649800b67743350195d6d8caaa40b91525abeb79d37275fd53fd2",
+      "summary": "a59f56dab052b31a898c36db4527b8afd660989f52ccfe0d381488d61f69d440",
+      "method": "Uniform supervision on TinyPython pairs",
+      "development": {
+        "paired": 103,
+        "coverage": 8,
+        "single": 291,
+        "signature": 34,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 3,
+          "single_pass": 12
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 13,
+          "single_pass": 30
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 361,
+        "single_gained": 23,
+        "single_lost": 29,
+        "pair_gained": 9,
+        "pair_lost": 8,
+        "gained_families": 4,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.7777777777777777,
+          2.7777777777777777
+        ]
+      },
+      "physical_slots": 1572864
+    },
+    "CF_48": {
+      "parent": "Q_384",
+      "sha256": "e248c7e6c188135fae0f1d52e9f9be28f07604b49d877c01a4890dd93e0d852d",
+      "registration": "b84ffc4340ea86c8226954bfd9d4da8e7e5ce04838ec20a1bc862b940beb809a",
+      "summary": "8dd8d2c0c41135b77b177c3fba759ebab6e18c0f88ecc575748f6e640a51b04a",
+      "method": "TinyPython changed token emphasis",
+      "development": {
+        "paired": 100,
+        "coverage": 7,
+        "single": 293,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "residues": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 12,
+          "single_pass": 29
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 351,
+        "single_gained": 23,
+        "single_lost": 27,
+        "pair_gained": 6,
+        "pair_lost": 8,
+        "gained_families": 3,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -3.282828282828283,
+          2.0202020202020203
+        ]
+      },
+      "physical_slots": 1572864
+    },
+    "CI_64": {
+      "parent": "Q_384",
+      "sha256": "b85be52a8ca350b178c645d2e025c043342af7a0438274084a551d590bc5d576",
+      "registration": "f22bd0a3df8664cd8bfe7b793aeb2af4efbcc15ba540d5a33204844c8b87d0c5",
+      "summary": "96f1fa29afb888a35fde5a62605b7dc66a758b52b418ddee4c2ff9a5050cdd52",
+      "method": "BS new labels only",
+      "development": {
+        "paired": 83,
+        "coverage": 5,
+        "single": 231,
+        "signature": 35,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 29
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 498,
+        "single_gained": 10,
+        "single_lost": 76,
+        "pair_gained": 2,
+        "pair_lost": 21,
+        "gained_families": 0,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -13.131313131313131,
+          0.0
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CJ_64": {
+      "parent": "Q_384",
+      "sha256": "ca2218b4be62312bcf7b69bed80cf43eac36be4469fe58cae307aa62d37a925f",
+      "registration": "667fc622cfa177d8e9873f92ebd44df0d3a496565e21ab4295ff0deeb1077ae3",
+      "summary": "cb8d0acba037fcf9693631dfac06b0ce216c3e08e75cbdd0c88ba0c8b011a270",
+      "method": "BS rehearsal only",
+      "development": {
+        "paired": 88,
+        "coverage": 8,
+        "single": 264,
+        "signature": 35,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 18
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 7,
+          "single_pass": 15
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "safety_stock": {
+          "both_pass": 13,
+          "single_pass": 31
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 329,
+        "single_gained": 11,
+        "single_lost": 44,
+        "pair_gained": 4,
+        "pair_lost": 18,
+        "gained_families": 1,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -9.343434343434344,
+          0.7575757575757575
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CQ_64": {
+      "parent": "Q_384",
+      "sha256": "6490008a41dbd0c9f5315b96e3873aab8300c5ab06e22e678e85adc47ceab623",
+      "registration": "f8b28be9d6eebeceec2708637a671180034c87b091ee049eafb45e55126f4979",
+      "summary": "87a28dec2d1357e61144586404f7a85d0d0382d4b8c1d98c07975fc9324ad021",
+      "method": "New labels plus distribution retention",
+      "development": {
+        "paired": 90,
+        "coverage": 6,
+        "single": 278,
+        "signature": 33,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "totals_by_code": {
+          "both_pass": 4,
+          "single_pass": 21
+        },
+        "bookends": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 212,
+        "single_gained": 9,
+        "single_lost": 28,
+        "pair_gained": 2,
+        "pair_lost": 14,
+        "gained_families": 1,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -9.090909090909092,
+          0.25252525252525254
+        ]
+      },
+      "physical_slots": 2097152
+    },
+    "CR_80": {
+      "parent": "AQ_24",
+      "sha256": "502cd297d84bae5617727d5af29d1dabf572f520c60630559f40fc2c5042537d",
+      "registration": "8e036756907c3a484e7e035a124a4cd11f843228ffa6728575ab7fe86dcd6229",
+      "summary": "2e8b9b96fca159adeff352ea67549961132c64fe40fe62bfffa99819c110cec9",
+      "method": "Partial execution credit from AQ",
+      "development": {
+        "paired": 111,
+        "coverage": 8,
+        "single": 289,
+        "signature": 35,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 12
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "extract_costs": {
+          "both_pass": 8,
+          "single_pass": 24
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 157,
+        "single_gained": 8,
+        "single_lost": 14,
+        "pair_gained": 3,
+        "pair_lost": 5,
+        "gained_families": 2,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -2.525252525252525,
+          1.0101010101010102
+        ]
+      },
+      "physical_slots": 2621440
+    },
+    "BX_158": {
+      "parent": "AQ_24",
+      "sha256": "fec9e33b5d1c6155f8a0660f4905294bf0b70a1b00513b090534a6f67dbed5c8",
+      "registration": "508799b8685a98a9ec76ba821150dbdcbc3fc352d7a487c81ee7861841c290a6",
+      "summary": "3b5186c4b23283b4aaa0a638785fe330361376821603a5e45d4ac07fa0fde656",
+      "method": "Public mixture only",
+      "development": {
+        "paired": 86,
+        "coverage": 7,
+        "single": 226,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 2,
+          "single_pass": 14
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 4
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 25
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 466,
+        "single_gained": 27,
+        "single_lost": 96,
+        "pair_gained": 6,
+        "pair_lost": 33,
+        "gained_families": 3,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -16.666666666666668,
+          0.5050505050505051
+        ]
+      },
+      "physical_slots": 5177344
+    },
+    "BY_158": {
+      "parent": "AQ_24",
+      "sha256": "3f25e235843b9fca005831bdb5d7ddcce7ab7d5d26e9d0989f1bc5b3033d6ac3",
+      "registration": "f7860c39f12755313f14aabf356654b908a21459b8125d39d36931f32032f59e",
+      "summary": "dad0046b2da7f185fc59c2c22cc5172d1f9780d6759943ecf883a32cf68341ea",
+      "method": "Public mixture with rehearsal",
+      "development": {
+        "paired": 92,
+        "coverage": 7,
+        "single": 246,
+        "signature": 35,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 3,
+          "single_pass": 12
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 14
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 401,
+        "single_gained": 24,
+        "single_lost": 73,
+        "pair_gained": 6,
+        "pair_lost": 27,
+        "gained_families": 3,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -15.151515151515149,
+          1.515151515151515
+        ]
+      },
+      "physical_slots": 5177344
+    },
+    "BZ_96": {
+      "parent": "AQ_24",
+      "sha256": "0ac3a0fd8d22e4e47fa2a32a9a3a287449b2a437e2a2c8edea1093a3f496eaa2",
+      "registration": "823c6ac77c1c9066c9ce291784d98306f6ed829c6c10232c1168883fdaaa0d0c",
+      "summary": "154bce10ba86c4d666d805ca8b1375f4c0059c5d806067771c3d7a6ca64e9e5e",
+      "method": "KodCode and CodeFuse",
+      "development": {
+        "paired": 79,
+        "coverage": 8,
+        "single": 248,
+        "signature": 33,
+        "instruction": 45
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 1,
+          "single_pass": 18
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 9,
+          "single_pass": 24
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 374,
+        "single_gained": 24,
+        "single_lost": 71,
+        "pair_gained": 4,
+        "pair_lost": 38,
+        "gained_families": 2,
+        "lost_families": 6,
+        "paired_change_pp_interval": [
+          -18.181818181818183,
+          -1.0101010101010102
+        ]
+      },
+      "physical_slots": 3145728
+    },
+    "CK_649": {
+      "parent": "Base",
+      "sha256": "e7c4c73a536fd4650a875521db52d0c21aa7e136c99d038272ebda3342323c48",
+      "registration": "8bc4fc3b03397beeb60c828d46ef9e659747003ced9535378935b5bf7b43a488",
+      "summary": "be4b1a909a2990dc20956070de296e8b17aee12353c4ad7577c4a4fa3245f9a4",
+      "method": "Full-corpus screening then SFT from Base",
+      "development": {
+        "paired": 34,
+        "coverage": 5,
+        "single": 130,
+        "signature": 33,
+        "instruction": 26
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "residues": {
+          "both_pass": 12,
+          "single_pass": 27
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "stations": {
+          "both_pass": 2,
+          "single_pass": 12
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 3,
+          "single_pass": 12
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "bookends": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 10,
+          "single_pass": 28
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "safety_stock": {
+          "both_pass": 7,
+          "single_pass": 24
+        }
+      },
+      "change": {
+        "versus": "Base",
+        "different_completions": 792,
+        "single_gained": 123,
+        "single_lost": 18,
+        "pair_gained": 32,
+        "pair_lost": 2,
+        "gained_families": 4,
+        "lost_families": 1,
+        "paired_change_pp_interval": [
+          0.49873737373737953,
+          16.161616161616163
+        ]
+      },
+      "physical_slots": 21266432
+    },
+    "CL_649": {
+      "parent": "Q_384",
+      "sha256": "fbb144fc10c18a6d2f8bb49fd29cb5423e51e7b1fcf621f8903c04b391855b68",
+      "registration": "c256774211fc98c34aa95807bc4be167fbf84acc70757f7c27ed23dd59f9fe30",
+      "summary": "a84ea4c2b48cd9aef6b80f0bcc26f0f6c4259eac787b1388c24031d1c309e640",
+      "method": "Full-corpus screening then SFT from Q",
+      "development": {
+        "paired": 82,
+        "coverage": 6,
+        "single": 247,
+        "signature": 33,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 16
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "bookends": {
+          "both_pass": 13,
+          "single_pass": 30
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 31
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 498,
+        "single_gained": 40,
+        "single_lost": 90,
+        "pair_gained": 3,
+        "pair_lost": 23,
+        "gained_families": 0,
+        "lost_families": 4,
+        "paired_change_pp_interval": [
+          -13.131313131313131,
+          -0.25252525252525254
+        ]
+      },
+      "physical_slots": 21266432
+    },
+    "CA_1118": {
+      "parent": "Base",
+      "sha256": "d28a3e29566da927e9719c3e135588f3eec94d24a3476e321bb510ed05454f78",
+      "registration": "d048a8aa9789147c0ee1b5cb834964d69ee8e28e55ca8a80ac96ec43ebd3ca3b",
+      "summary": "638c6ee94cbb7e5b32e99fdc131edb0d6a9e454a74786e50d67e3871f7ed6549",
+      "method": "Three stages in order",
+      "development": {
+        "paired": 73,
+        "coverage": 6,
+        "single": 248,
+        "signature": 32,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 13,
+          "single_pass": 31
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "totals_by_code": {
+          "both_pass": 8,
+          "single_pass": 24
+        },
+        "bookends": {
+          "both_pass": 14,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 19
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Base",
+        "different_completions": 792,
+        "single_gained": 235,
+        "single_lost": 12,
+        "pair_gained": 70,
+        "pair_lost": 1,
+        "gained_families": 6,
+        "lost_families": 0,
+        "paired_change_pp_interval": [
+          5.05050505050505,
+          31.81818181818182
+        ]
+      },
+      "physical_slots": 36634624
+    },
+    "CB_1118": {
+      "parent": "Base",
+      "sha256": "8bc486212fe51585123aa6d2419e0c80aed1aa21f2cf854e4cfc1ec0b2b76658",
+      "registration": "847a4d0f7647e831ce12219146796f60e5460b6226aff45dd421f06770456f9b",
+      "summary": "90c4c9f1080401546cd6cd3d0b33522510824ae0258c2283f1ef023ce81c8507",
+      "method": "Same updates permuted",
+      "development": {
+        "paired": 93,
+        "coverage": 6,
+        "single": 273,
+        "signature": 34,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 14
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "totals_by_code": {
+          "both_pass": 12,
+          "single_pass": 27
+        },
+        "bookends": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "extract_costs": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 9,
+          "single_pass": 18
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Base",
+        "different_completions": 792,
+        "single_gained": 259,
+        "single_lost": 11,
+        "pair_gained": 89,
+        "pair_lost": 0,
+        "gained_families": 6,
+        "lost_families": 0,
+        "paired_change_pp_interval": [
+          7.575757575757574,
+          39.147727272726726
+        ]
+      },
+      "physical_slots": 36634624
+    },
+    "BU_59": {
+      "parent": "Q_384",
+      "sha256": "bc45f6e709689683c3b856af5be0a004878e935b8a2b11bb7f4d493eadbfa7ae",
+      "registration": "ae9685fff1849437cb0da97e57741f7633dfbf7b4158f812fc7f4e9106c5f6c0",
+      "summary": "cef711c5574cc84991280b9ecbba1ef092917c672a9ea4a33ee417291d5e3489",
+      "method": "Source solutions",
+      "development": {
+        "paired": 92,
+        "coverage": 8,
+        "single": 270,
+        "signature": 31,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "shortlist": {
+          "both_pass": 2,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 6,
+          "single_pass": 24
+        },
+        "bookends": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "extract_costs": {
+          "both_pass": 1,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 33
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 373,
+        "single_gained": 18,
+        "single_lost": 45,
+        "pair_gained": 8,
+        "pair_lost": 18,
+        "gained_families": 2,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -7.828282828282828,
+          1.0101010101010102
+        ]
+      },
+      "physical_slots": 1933312
+    },
+    "BV_59": {
+      "parent": "Q_384",
+      "sha256": "a6c144da9fcfef5cc9b15a7a243432cea31cd6f62482f863a9e2b4c21b222880",
+      "registration": "63cfca7f40468eb1669185c8f1fa778db66fb7e04f8a0c88be30a171e0ce55f0",
+      "summary": "eb96cddf4430e8a6952f57c89c098fa4603b33ea5edb2f25f9c3117fcfc177e8",
+      "method": "Verified teacher solutions",
+      "development": {
+        "paired": 94,
+        "coverage": 8,
+        "single": 280,
+        "signature": 35,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 9
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "totals_by_code": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "bookends": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 18
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 10,
+          "single_pass": 24
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 351,
+        "single_gained": 16,
+        "single_lost": 33,
+        "pair_gained": 7,
+        "pair_lost": 15,
+        "gained_families": 1,
+        "lost_families": 2,
+        "paired_change_pp_interval": [
+          -6.565656565656566,
+          1.515151515151515
+        ]
+      },
+      "physical_slots": 1933312
+    },
+    "BW_59": {
+      "parent": "Q_384",
+      "sha256": "f93209016930e726e2d6298f4aead2dbcd98ea1ff9c877d4d54f8d9359926b44",
+      "registration": "c95bf01453850638bfd81e04e693542686037980e8a9986f81942993e5b85d3b",
+      "summary": "b00291d2dd92826e1242b61bd92d76ab845a1327819da6da852dc82d64ac9a85",
+      "method": "Teacher solutions with one short comment",
+      "development": {
+        "paired": 86,
+        "coverage": 8,
+        "single": 272,
+        "signature": 33,
+        "instruction": 46
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 10,
+          "single_pass": 27
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 10
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 8,
+          "single_pass": 26
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 15
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 12,
+          "single_pass": 29
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 17
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Q_384",
+        "different_completions": 440,
+        "single_gained": 32,
+        "single_lost": 57,
+        "pair_gained": 5,
+        "pair_lost": 21,
+        "gained_families": 3,
+        "lost_families": 4,
+        "paired_change_pp_interval": [
+          -10.1010101010101,
+          0.7575757575757575
+        ]
+      },
+      "physical_slots": 1933312
+    },
+    "CG_256": {
+      "parent": "AQ_24",
+      "sha256": "194e6ae8715cbfa983e65e37a4ba0e57baa4ca24e264ce4fd169849245dc7d51",
+      "registration": "162aa0bed6b8c7abfb3ef10ae2a2a1f271dde60caa44248db605947af69c08a7",
+      "summary": "7aa8e025bfe6cad18a4099796f2b19e7699f35f0ce2142d9041af3387129cd44",
+      "method": "Original verified implementations in both passes",
+      "development": {
+        "paired": 78,
+        "coverage": 9,
+        "single": 237,
+        "signature": 32,
+        "instruction": 41
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 5
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 7,
+          "single_pass": 23
+        },
+        "bookends": {
+          "both_pass": 2,
+          "single_pass": 7
+        },
+        "extract_costs": {
+          "both_pass": 4,
+          "single_pass": 19
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 14,
+          "single_pass": 31
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 14,
+          "single_pass": 31
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 544,
+        "single_gained": 33,
+        "single_lost": 91,
+        "pair_gained": 8,
+        "pair_lost": 43,
+        "gained_families": 2,
+        "lost_families": 7,
+        "paired_change_pp_interval": [
+          -18.434343434343432,
+          -1.7676767676767675
+        ]
+      },
+      "physical_slots": 8388608
+    },
+    "CH_256": {
+      "parent": "AQ_24",
+      "sha256": "1cbaef711d82107ab54527786306e22bd9a31efb7449547040f86b1950bf76bd",
+      "registration": "d5a86b360c533d435b8415252f30a990c69bde16baca87dd0661a56e1075a41a",
+      "summary": "1d77910daee4e618c27b87c76040a0386b8f40428554c01dacda62d4000d8d61",
+      "method": "Alternative verified implementations in pass two",
+      "development": {
+        "paired": 74,
+        "coverage": 9,
+        "single": 234,
+        "signature": 33,
+        "instruction": 42
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 2,
+          "single_pass": 16
+        },
+        "shortlist": {
+          "both_pass": 2,
+          "single_pass": 9
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 5,
+          "single_pass": 18
+        },
+        "bookends": {
+          "both_pass": 3,
+          "single_pass": 13
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 16
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 15,
+          "single_pass": 31
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 10,
+          "single_pass": 21
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 590,
+        "single_gained": 46,
+        "single_lost": 107,
+        "pair_gained": 9,
+        "pair_lost": 48,
+        "gained_families": 2,
+        "lost_families": 7,
+        "paired_change_pp_interval": [
+          -19.949494949494948,
+          -1.515151515151515
+        ]
+      },
+      "physical_slots": 8388608
+    },
+    "CO_144": {
+      "parent": "AQ_24",
+      "sha256": "b7fc03b0b8ad79383a31cce1b9c482202fef315d41a7afdbd67f26667a344773",
+      "registration": "05d85bdabf43f6f84430ffbf2aa295ab6479157f72b8762d3838e57652090ac9",
+      "summary": "18b7a3a3fc6a4f43d266fd1422f7496016f793a82333c634786c406909cd735e",
+      "method": "Execution reward for each requirement",
+      "development": {
+        "paired": 111,
+        "coverage": 8,
+        "single": 295,
+        "signature": 32,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 10
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "extract_costs": {
+          "both_pass": 7,
+          "single_pass": 24
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 17
+        },
+        "safety_stock": {
+          "both_pass": 16,
+          "single_pass": 34
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 260,
+        "single_gained": 17,
+        "single_lost": 17,
+        "pair_gained": 2,
+        "pair_lost": 4,
+        "gained_families": 1,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -1.515151515151515,
+          0.5050505050505051
+        ]
+      },
+      "physical_slots": 4718592
+    },
+    "CP_144": {
+      "parent": "AQ_24",
+      "sha256": "6370a7e6f720eb53fdc982dede352e7b35b0b6db55eb5b0bb7cbfeb462a5aa6b",
+      "registration": "6b4bbfc8fe5cf377ffe614ee2a72cdd18b48664d3e67f21a02b401b8c798176b",
+      "summary": "ea1065633123a9781b55070a4e2d9441f3b613e7c8c590b76096210dcfa1c990",
+      "method": "Execution reward for separating inputs and both requirements",
+      "development": {
+        "paired": 110,
+        "coverage": 9,
+        "single": 294,
+        "signature": 33,
+        "instruction": 40
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 13
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "totals_by_code": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "bookends": {
+          "both_pass": 15,
+          "single_pass": 32
+        },
+        "extract_costs": {
+          "both_pass": 7,
+          "single_pass": 24
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 237,
+        "single_gained": 17,
+        "single_lost": 18,
+        "pair_gained": 3,
+        "pair_lost": 6,
+        "gained_families": 1,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -2.0202020202020203,
+          0.25252525252525254
+        ]
+      },
+      "physical_slots": 4718592
+    },
+    "CS_97": {
+      "parent": "AQ_24",
+      "sha256": "f5ab9721bbe141e7918928a3ebb3636a64820270f8bce7a9ff90483b1cc7d34f",
+      "registration": "e0322f0e1310c2f174a1acdf402242dab6372311387767c6c93f487a31913c13",
+      "summary": "8b0cfb44446b332a2b59923ce91c84e04faac8f41cf3df788b4665fa901c056d",
+      "method": "Two numbers per program with standard supervision",
+      "development": {
+        "paired": 93,
+        "coverage": 10,
+        "single": 298,
+        "signature": 32,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "overflow": {
+          "both_pass": 2,
+          "single_pass": 16
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 15
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 6,
+          "single_pass": 24
+        },
+        "bookends": {
+          "both_pass": 11,
+          "single_pass": 29
+        },
+        "extract_costs": {
+          "both_pass": 5,
+          "single_pass": 19
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 15,
+          "single_pass": 33
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 518,
+        "single_gained": 65,
+        "single_lost": 62,
+        "pair_gained": 7,
+        "pair_lost": 27,
+        "gained_families": 3,
+        "lost_families": 7,
+        "paired_change_pp_interval": [
+          -11.616161616161616,
+          0.0
+        ]
+      },
+      "physical_slots": 3178496
+    },
+    "CT_97": {
+      "parent": "AQ_24",
+      "sha256": "1707e6343bcb147246800b70798d76af81a0603c821636c9c911840e8aff6219",
+      "registration": "d967b4a8749d829857b042293442f14f9e7232b58f7339373823048eec25d724",
+      "summary": "4a4f4d69484241cd9014ae8355d9928a3bea4a02699999b68979e8f0fd680a6d",
+      "method": "CS and a margin on the distinguishing number",
+      "development": {
+        "paired": 94,
+        "coverage": 10,
+        "single": 300,
+        "signature": 33,
+        "instruction": 43
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 16,
+          "single_pass": 34
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 9
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "overflow": {
+          "both_pass": 2,
+          "single_pass": 16
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 1,
+          "single_pass": 15
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 5,
+          "single_pass": 23
+        },
+        "bookends": {
+          "both_pass": 11,
+          "single_pass": 29
+        },
+        "extract_costs": {
+          "both_pass": 7,
+          "single_pass": 21
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 15,
+          "single_pass": 33
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 515,
+        "single_gained": 67,
+        "single_lost": 62,
+        "pair_gained": 9,
+        "pair_lost": 28,
+        "gained_families": 3,
+        "lost_families": 7,
+        "paired_change_pp_interval": [
+          -11.868686868686869,
+          0.25252525252525254
+        ]
+      },
+      "physical_slots": 3178496
+    },
+    "CU_1118": {
+      "parent": "Base",
+      "sha256": "341c35c11b4472e501300f49d3a5518536b64d88469d02433535d43eb6c48c75",
+      "registration": "450ad552fedcdeb31723bc4b3bface8502755a8415ae566124306d4aacbbd344",
+      "summary": "9b434bb4299bd8d45eef7e4c03e5cea59374501c65aaab1a2eae9751bd5b88e9",
+      "method": "Paired teaching from Base with the CB update permutation",
+      "development": {
+        "paired": 81,
+        "coverage": 8,
+        "single": 254,
+        "signature": 30,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 15
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "shortlist": {
+          "both_pass": 4,
+          "single_pass": 13
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "totals_by_code": {
+          "both_pass": 1,
+          "single_pass": 19
+        },
+        "bookends": {
+          "both_pass": 11,
+          "single_pass": 26
+        },
+        "extract_costs": {
+          "both_pass": 2,
+          "single_pass": 17
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 10,
+          "single_pass": 25
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 18
+        },
+        "safety_stock": {
+          "both_pass": 18,
+          "single_pass": 36
+        }
+      },
+      "change": {
+        "versus": "Base",
+        "different_completions": 792,
+        "single_gained": 240,
+        "single_lost": 11,
+        "pair_gained": 77,
+        "pair_lost": 0,
+        "gained_families": 8,
+        "lost_families": 0,
+        "paired_change_pp_interval": [
+          6.818181818181818,
+          34.34343434343434
+        ]
+      },
+      "physical_slots": 36634624
+    },
+    "CV_32": {
+      "parent": "AQ_24",
+      "sha256": "5fdabe29371cf52a63dff255c8c1c95177b8fc0e6db9136fbb524cb053b83234",
+      "registration": "dc23e719f0d96269b893d9bc25bba14a0dcc9a31d40ea60e7fce4a316424be53",
+      "summary": "486e6701e55791a7101d48cda2017259e039004703c19289df122f2b72bedb12",
+      "method": "Complete answer supervision on tasks with a high-scoring wrong token",
+      "development": {
+        "paired": 91,
+        "coverage": 9,
+        "single": 255,
+        "signature": 33,
+        "instruction": 40
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 2,
+          "single_pass": 13
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 2
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 3
+        },
+        "totals_by_code": {
+          "both_pass": 7,
+          "single_pass": 25
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 3,
+          "single_pass": 18
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 9,
+          "single_pass": 22
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 19
+        },
+        "safety_stock": {
+          "both_pass": 16,
+          "single_pass": 34
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 418,
+        "single_gained": 27,
+        "single_lost": 67,
+        "pair_gained": 10,
+        "pair_lost": 32,
+        "gained_families": 2,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -12.626262626262626,
+          0.25252525252525254
+        ]
+      },
+      "physical_slots": 1048576
+    },
+    "CW_32": {
+      "parent": "AQ_24",
+      "sha256": "0f4d82eddedde1b8e5d7afc6f9a2a00bd16f55d349c5275e5b03e5adf658fc2f",
+      "registration": "be77f9ad5488174f46455e13cc14830250e81d2441db978adaa6957256bd8095",
+      "summary": "532a00d7e8b86fbad062496a5c89fdc7753a5c1c5b48ef916260fcd663418417",
+      "method": "CV with extra emphasis on the one consequential token",
+      "development": {
+        "paired": 100,
+        "coverage": 9,
+        "single": 273,
+        "signature": 30,
+        "instruction": 39
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 8
+        },
+        "shortlist": {
+          "both_pass": 1,
+          "single_pass": 9
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "totals_by_code": {
+          "both_pass": 3,
+          "single_pass": 19
+        },
+        "bookends": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "extract_costs": {
+          "both_pass": 8,
+          "single_pass": 24
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "cuts": {
+          "both_pass": 1,
+          "single_pass": 17
+        },
+        "safety_stock": {
+          "both_pass": 16,
+          "single_pass": 34
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 292,
+        "single_gained": 21,
+        "single_lost": 43,
+        "pair_gained": 4,
+        "pair_lost": 17,
+        "gained_families": 2,
+        "lost_families": 3,
+        "paired_change_pp_interval": [
+          -10.353535353535353,
+          0.7575757575757575
+        ]
+      },
+      "physical_slots": 1048576
+    },
+    "CY_32": {
+      "parent": "AQ_24",
+      "sha256": "233e4ce5fd05f9f1c9da33467e9dbf1db50e6cab36f29bfb5cc0d7a23e38bffb",
+      "registration": "c1c5fcce7d93f975c40e2f5971103a3c8f98fcf7cd47987ca7d34f31ade1bbbb",
+      "summary": "ca2064d1f72bb3dc7387cbe2187a3f43b480ef75f6c2f50327793ccb842a9f70",
+      "method": "On-policy distillation only on prompts solved by the designated teacher",
+      "development": {
+        "paired": 89,
+        "coverage": 7,
+        "single": 252,
+        "signature": 34,
+        "instruction": 40
+      },
+      "by_family": {
+        "spikes": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "residues": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "catalog": {
+          "both_pass": 0,
+          "single_pass": 1
+        },
+        "recount": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "roster": {
+          "both_pass": 0,
+          "single_pass": 5
+        },
+        "stations": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "overflow": {
+          "both_pass": 0,
+          "single_pass": 6
+        },
+        "vacancy": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "firsthit": {
+          "both_pass": 18,
+          "single_pass": 36
+        },
+        "stamps": {
+          "both_pass": 0,
+          "single_pass": 11
+        },
+        "shortlist": {
+          "both_pass": 0,
+          "single_pass": 7
+        },
+        "reverse_fees": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "sentinels": {
+          "both_pass": 0,
+          "single_pass": 4
+        },
+        "totals_by_code": {
+          "both_pass": 6,
+          "single_pass": 22
+        },
+        "bookends": {
+          "both_pass": 17,
+          "single_pass": 35
+        },
+        "extract_costs": {
+          "both_pass": 5,
+          "single_pass": 20
+        },
+        "direction": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "checksum": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "ranges_by_label": {
+          "both_pass": 0,
+          "single_pass": 0
+        },
+        "coincidences": {
+          "both_pass": 8,
+          "single_pass": 18
+        },
+        "cuts": {
+          "both_pass": 0,
+          "single_pass": 16
+        },
+        "safety_stock": {
+          "both_pass": 17,
+          "single_pass": 35
+        }
+      },
+      "change": {
+        "versus": "AQ_24",
+        "different_completions": 374,
+        "single_gained": 23,
+        "single_lost": 66,
+        "pair_gained": 4,
+        "pair_lost": 28,
+        "gained_families": 1,
+        "lost_families": 5,
+        "paired_change_pp_interval": [
+          -13.636363636363637,
+          -0.25252525252525254
+        ]
+      },
+      "physical_slots": 1048576
+    }
+  },
+  "public_counts": [
+    {
+      "checkpoint": "Base",
+      "signature_55": 9,
+      "instruction_55": 32,
+      "humaneval_164": 3,
+      "four_space_164": 2,
+      "sum_219": 12,
+      "dev_both_396": 4,
+      "dev_coverage_22": 1,
+      "dev_individual_792": 25,
+      "sha256": "328b973f0ba2d3acd7d2419650532c46dc52c0efe052c566a74c24eac17388e0",
+      "development_evidence": "5e783b68221a0327e689a493b437eb0875565ec38fcfcc284cb5e1f301026325",
+      "benchmark_evidence": "0c0feea31db6f08c8c01d5ef453385704826f14b0d18494e33bd82bd3bb63960",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "mix42",
+      "signature_55": 31,
+      "instruction_55": 42,
+      "humaneval_164": 0,
+      "four_space_164": 22,
+      "sum_219": 31,
+      "dev_both_396": 1,
+      "dev_coverage_22": 1,
+      "dev_individual_792": 12,
+      "sha256": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f",
+      "development_evidence": "9135bf25a2eb7191708e122e6928a90c3b84f1de2b95f393babe83c5426ca32a",
+      "benchmark_evidence": "11fcaa8223359e540c3e68c79202d70cfa98ab37b96e6e423385ab4c2d90de2c",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "A",
+      "signature_55": 35,
+      "instruction_55": 40,
+      "humaneval_164": 26,
+      "four_space_164": 23,
+      "sum_219": 61,
+      "dev_both_396": 30,
+      "dev_coverage_22": 4,
+      "dev_individual_792": 125,
+      "sha256": "2e4be529b4940c8ec306b8dce4c308988b241bd8796ff4d1faf60fb7f7e10fc0",
+      "development_evidence": "6b1593592f66d355e3ccd7fba60d06be535cbbe423faaf6aeca4020a8fa09fae",
+      "benchmark_evidence": "0a547c131a99674e9e3f53dd450a7df893209907af6d9afb25b89364768de731",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "B",
+      "signature_55": 35,
+      "instruction_55": 42,
+      "humaneval_164": 27,
+      "four_space_164": 26,
+      "sum_219": 62,
+      "dev_both_396": 28,
+      "dev_coverage_22": 3,
+      "dev_individual_792": 124,
+      "sha256": "68f4ee196b903b295855794092a642626f22ec213ef05960c62c1984127e3ba7",
+      "development_evidence": "a8368ca3e3144f106519dbffda703dc06142fa98e9169263d1af315589078388",
+      "benchmark_evidence": "1fcc38f0fb5a6ef4f9ad2bd54974128f20ebc131a25e084cd57aa5b026cd9e02",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "I_576",
+      "signature_55": 26,
+      "instruction_55": 42,
+      "humaneval_164": 25,
+      "four_space_164": 20,
+      "sum_219": 51,
+      "dev_both_396": 97,
+      "dev_coverage_22": 8,
+      "dev_individual_792": 266,
+      "sha256": "32f7cb86d0539e051024222c0b6d2d8427bfbad1d22650cf8a8ad874da79cfa1",
+      "development_evidence": "4e4f326d3191881ef9d02a3761d28cf98fe510b9c7b5b2f080c3524a0348faf6",
+      "benchmark_evidence": "004a809b1168da93ab26c54071a80305d1c991a9d4ae049c7761cc40e3dbf194",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "Q_384",
+      "signature_55": 36,
+      "instruction_55": 41,
+      "humaneval_164": 27,
+      "four_space_164": 25,
+      "sum_219": 63,
+      "dev_both_396": 102,
+      "dev_coverage_22": 7,
+      "dev_individual_792": 297,
+      "sha256": "45507ba2839394397353a42ff7bf76f45c93056f43030ffcb635dbb71aac0ce2",
+      "development_evidence": "ed13a555646da4d928e74fe071f1104d468703a0da80d7e2d6710ef8a6e24461",
+      "benchmark_evidence": "cfc1cee39528eb030b6b1be224878e8108994d4f65e1c3c2a8c7241d3363a68a",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "AH_32",
+      "signature_55": 30,
+      "instruction_55": 41,
+      "humaneval_164": 26,
+      "four_space_164": 27,
+      "sum_219": 56,
+      "dev_both_396": 102,
+      "dev_coverage_22": 8,
+      "dev_individual_792": 288,
+      "sha256": "9b5b9901cc7d7c286e078e5439ba6e65806f960c04d93453fbe9f32ec79a3a71",
+      "development_evidence": "01c49761fc7b3f355ea8628fc6deb4be8d17f3de755c60b3d4e5ebd1df83cbc8",
+      "benchmark_evidence": "148634120ad15e2f41e1c398094f82bbe68eed87060a090590e915d35961facd",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "AO_72",
+      "signature_55": 33,
+      "instruction_55": 42,
+      "humaneval_164": 28,
+      "four_space_164": 32,
+      "sum_219": 61,
+      "dev_both_396": 104,
+      "dev_coverage_22": 8,
+      "dev_individual_792": 282,
+      "sha256": "a0e66be0f9bc717037ed91df149132f085acdd8b7686348be3a5a1ddab639a1a",
+      "development_evidence": "75d5aa156e776fb7d432395a9ef899e410e0f7adbfdc39d6c289a40b69a339b2",
+      "benchmark_evidence": "8c14647943946bdef2630fd229035b72110397709f6b4947df049e1bc453869b",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "AQ_24",
+      "signature_55": 32,
+      "instruction_55": 39,
+      "humaneval_164": 28,
+      "four_space_164": 32,
+      "sum_219": 60,
+      "dev_both_396": 113,
+      "dev_coverage_22": 9,
+      "dev_individual_792": 295,
+      "sha256": "9ca64c7d1ead6c7147876e6dc1f4c545153e740d02e43d49cb01c5a045ce5aa5",
+      "development_evidence": "3ee99ffbc58338bf9403fbbe2f47a4b20ae664f0fa26b1342a4c0feb0ade133a",
+      "benchmark_evidence": "782eec8ab72d4a3ed21989d7fc604de10591a3ec97da84bc1a524e532fcd4aa5",
+      "branch": "historical"
+    },
+    {
+      "checkpoint": "CN_80",
+      "signature_55": 35,
+      "instruction_55": 41,
+      "humaneval_164": 31,
+      "four_space_164": 34,
+      "sum_219": 66,
+      "dev_both_396": 111,
+      "dev_coverage_22": 9,
+      "dev_individual_792": 289,
+      "sha256": "01b83fd466e8d57fcb9bb01a0acae9e79f887ef12c63ac44ffeb1a1c3cf3de82",
+      "development_evidence": "24ca9e680c9a2066745ed93f5a1e3da0388d12ef1e575b1f7623505b5c831d04",
+      "benchmark_evidence": "8723bf633357abda90fd02fe605b35f4e06126f2149b1d89aa3a07dcafe7ee67",
+      "branch": "research"
+    },
+    {
+      "checkpoint": "CD_64",
+      "signature_55": 35,
+      "instruction_55": 37,
+      "humaneval_164": 28,
+      "four_space_164": 26,
+      "sum_219": 63,
+      "dev_both_396": 102,
+      "dev_coverage_22": 7,
+      "dev_individual_792": 297,
+      "sha256": "79d70124c6dcbad86c258fec73f669b3f5be7426d5255e3e507e0c0e7a6e5ea2",
+      "development_evidence": "66f04c23c814b0695a4bb61df93d3a7753188c475fb631aad7baef7bbece88f3",
+      "benchmark_evidence": "e51dfe3b5fc29ad2cf0d887d22613e17de520b261442214d6e37d97ac7a46ef2",
+      "branch": "noncommercial"
+    }
+  ],
+  "assessment": {
+    "seal": "cb51ce6bd1b193b12eb231f7fc2ca01c1bc725b0a90d8b782323b54f1512010a",
+    "analysis": {
+      "stage": "frontier_private",
+      "reference": "AQ_24",
+      "families": 20,
+      "pairs_per_family": 18,
+      "bootstrap_resamples": 24000,
+      "models": {
+        "AQ_24": {
+          "both": 4,
+          "covered": 2,
+          "single": 43,
+          "preference": 86,
+          "delta_pairs": 0,
+          "gained_families": 0,
+          "lost_families": 0,
+          "difference_pp_interval": [
+            0.0,
+            0.0
+          ],
+          "hash": "d4061c6397f5ef28af483b059266695f3ccfbbda71379a37df2f9105719245f1"
+        },
+        "Q_384": {
+          "both": 0,
+          "covered": 0,
+          "single": 20,
+          "preference": 83,
+          "delta_pairs": -4,
+          "gained_families": 0,
+          "lost_families": 2,
+          "difference_pp_interval": [
+            -3.055555555555556,
+            0.0
+          ],
+          "hash": "a5e7d43c320b0147849cd2ae72e61c909453209c4b889a4307ad1198c7732bd3"
+        },
+        "AH_32": {
+          "both": 3,
+          "covered": 1,
+          "single": 29,
+          "preference": 84,
+          "delta_pairs": -1,
+          "gained_families": 1,
+          "lost_families": 1,
+          "difference_pp_interval": [
+            -2.5,
+            1.6666666666666667
+          ],
+          "hash": "c17d672c7faa04846e7c3bedc7895728954f6b526c73d9837cade5d3d50cd330"
+        },
+        "mix42": {
+          "both": 0,
+          "covered": 0,
+          "single": 7,
+          "preference": 86,
+          "delta_pairs": -4,
+          "gained_families": 0,
+          "lost_families": 2,
+          "difference_pp_interval": [
+            -3.055555555555556,
+            0.0
+          ],
+          "hash": "e2b86acadf8ed7f1fe222beab13d2835a5ba87e9dd58a70e664182fa17dc0d45"
+        },
+        "CN_80": {
+          "both": 4,
+          "covered": 2,
+          "single": 36,
+          "preference": 86,
+          "delta_pairs": 0,
+          "gained_families": 1,
+          "lost_families": 1,
+          "difference_pp_interval": [
+            -0.8333333333333334,
+            0.8333333333333334
+          ],
+          "hash": "156a803ddde39ea245449a402c38e7f4c9800cb46a15424dfe7de320ab6dd75b"
+        },
+        "CD_64": {
+          "both": 0,
+          "covered": 0,
+          "single": 22,
+          "preference": 84,
+          "delta_pairs": -4,
+          "gained_families": 0,
+          "lost_families": 2,
+          "difference_pp_interval": [
+            -3.055555555555556,
+            0.0
+          ],
+          "hash": "193de67d7ae0626577a36534aa7c332ce1bb115106f78029c6b568d0caee0881"
+        }
+      },
+      "lock": "09942f3819f8706d83ac6c498a8a64bef31a13528d31bbd6479fd511fe2ea082",
+      "cohort": "cb51ce6bd1b193b12eb231f7fc2ca01c1bc725b0a90d8b782323b54f1512010a",
+      "recorded": "2026-12-16T16:29:58.493587+08:00"
+    },
+    "anonymous_families": {
+      "AQ_24": [
+        {
+          "both": 0,
+          "single": 5
+        },
+        {
+          "both": 0,
+          "single": 1
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 1
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 1,
+          "single": 15
+        },
+        {
+          "both": 3,
+          "single": 18
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 3
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        }
+      ],
+      "Q_384": [
+        {
+          "both": 0,
+          "single": 1
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 10
+        },
+        {
+          "both": 0,
+          "single": 9
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        }
+      ],
+      "AH_32": [
+        {
+          "both": 0,
+          "single": 1
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 3,
+          "single": 16
+        },
+        {
+          "both": 0,
+          "single": 9
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 3
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        }
+      ],
+      "mix42": [
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 3
+        },
+        {
+          "both": 0,
+          "single": 4
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        }
+      ],
+      "CN_80": [
+        {
+          "both": 0,
+          "single": 4
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 1
+        },
+        {
+          "both": 2,
+          "single": 15
+        },
+        {
+          "both": 2,
+          "single": 14
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 2
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        }
+      ],
+      "CD_64": [
+        {
+          "both": 0,
+          "single": 1
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 11
+        },
+        {
+          "both": 0,
+          "single": 9
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 1
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        },
+        {
+          "both": 0,
+          "single": 0
+        }
+      ]
+    },
+    "changes": {
+      "AQ_24": {
+        "pairs_gained": 0,
+        "pairs_lost": 0
+      },
+      "Q_384": {
+        "pairs_gained": 0,
+        "pairs_lost": 4
+      },
+      "AH_32": {
+        "pairs_gained": 3,
+        "pairs_lost": 4
+      },
+      "mix42": {
+        "pairs_gained": 0,
+        "pairs_lost": 4
+      },
+      "CN_80": {
+        "pairs_gained": 2,
+        "pairs_lost": 2
+      },
+      "CD_64": {
+        "pairs_gained": 0,
+        "pairs_lost": 4
+      }
+    },
+    "bootstrapping": "24,000 paired resamples of whole families. Intervals refer to the paired pass-rate difference in percentage points from AQ step 24."
+  },
+  "sanity_check": {
+    "total": 4976,
+    "unique": 2785,
+    "status_changes": {},
+    "pass_changes": {}
+  },
+  "observed_solutions": {
+    "before_including_base": {
+      "recorded": {
+        "checkpoints": 59,
+        "one": 517,
+        "same": 174,
+        "cross": 203,
+        "covered_same": 13,
+        "covered_cross": 14,
+        "max_single_checkpoint": 113,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          5,
+          6,
+          14,
+          17,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          6,
+          15,
+          17,
+          17,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "rechecked": {
+        "checkpoints": 59,
+        "one": 517,
+        "same": 174,
+        "cross": 203,
+        "covered_same": 13,
+        "covered_cross": 14,
+        "max_single_checkpoint": 113,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          5,
+          6,
+          14,
+          17,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          6,
+          15,
+          17,
+          17,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    "first_28": {
+      "recorded": {
+        "checkpoints": 28,
+        "one": 415,
+        "same": 140,
+        "cross": 157,
+        "covered_same": 11,
+        "covered_cross": 12,
+        "max_single_checkpoint": 111,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          6,
+          11,
+          12,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          5,
+          13,
+          14,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "rechecked": {
+        "checkpoints": 28,
+        "one": 415,
+        "same": 140,
+        "cross": 157,
+        "covered_same": 11,
+        "covered_cross": 12,
+        "max_single_checkpoint": 111,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          6,
+          11,
+          12,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          5,
+          13,
+          14,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    "AQ_and_first_28": {
+      "recorded": {
+        "checkpoints": 29,
+        "one": 418,
+        "same": 142,
+        "cross": 160,
+        "covered_same": 12,
+        "covered_cross": 13,
+        "max_single_checkpoint": 113,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          6,
+          11,
+          12,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          5,
+          13,
+          14,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "rechecked": {
+        "checkpoints": 29,
+        "one": 418,
+        "same": 142,
+        "cross": 160,
+        "covered_same": 12,
+        "covered_cross": 13,
+        "max_single_checkpoint": 113,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          6,
+          11,
+          12,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          5,
+          13,
+          14,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    "all_new": {
+      "recorded": {
+        "checkpoints": 38,
+        "one": 452,
+        "same": 152,
+        "cross": 173,
+        "covered_same": 12,
+        "covered_cross": 13,
+        "max_single_checkpoint": 111,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          4,
+          8,
+          14,
+          14,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          4,
+          10,
+          15,
+          15,
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "rechecked": {
+        "checkpoints": 38,
+        "one": 452,
+        "same": 152,
+        "cross": 173,
+        "covered_same": 12,
+        "covered_cross": 13,
+        "max_single_checkpoint": 111,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          4,
+          8,
+          14,
+          14,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          4,
+          10,
+          15,
+          15,
+          16,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    "full": {
+      "recorded": {
+        "checkpoints": 97,
+        "one": 549,
+        "same": 183,
+        "cross": 216,
+        "covered_same": 14,
+        "covered_cross": 15,
+        "max_single_checkpoint": 113,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          3,
+          7,
+          8,
+          17,
+          17,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          6,
+          10,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      },
+      "rechecked": {
+        "checkpoints": 97,
+        "one": 549,
+        "same": 183,
+        "cross": 216,
+        "covered_same": 14,
+        "covered_cross": 15,
+        "max_single_checkpoint": 113,
+        "by_family_same": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          3,
+          7,
+          8,
+          17,
+          17,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "by_family_cross": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          6,
+          10,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    }
+  },
+  "matched_experiments": {
+    "CH_256": {
+      "versus": "CG_256",
+      "different_completions": 386,
+      "single_gained": 41,
+      "single_lost": 44,
+      "pair_gained": 8,
+      "pair_lost": 12,
+      "gained_families": 4,
+      "lost_families": 3,
+      "paired_change_pp_interval": [
+        -3.787878787878787,
+        1.2626262626262625
+      ]
+    },
+    "CP_144": {
+      "versus": "CO_144",
+      "different_completions": 170,
+      "single_gained": 11,
+      "single_lost": 12,
+      "pair_gained": 2,
+      "pair_lost": 3,
+      "gained_families": 2,
+      "lost_families": 1,
+      "paired_change_pp_interval": [
+        -2.026515151515146,
+        1.0101010101010102
+      ]
+    },
+    "CT_97": {
+      "versus": "CS_97",
+      "different_completions": 72,
+      "single_gained": 4,
+      "single_lost": 2,
+      "pair_gained": 2,
+      "pair_lost": 1,
+      "gained_families": 1,
+      "lost_families": 1,
+      "paired_change_pp_interval": [
+        -0.7575757575757575,
+        1.515151515151515
+      ]
+    },
+    "CU_1118": {
+      "versus": "CB_1118",
+      "different_completions": 535,
+      "single_gained": 51,
+      "single_lost": 70,
+      "pair_gained": 12,
+      "pair_lost": 24,
+      "gained_families": 3,
+      "lost_families": 3,
+      "paired_change_pp_interval": [
+        -10.606060606060606,
+        2.7777777777777777
+      ]
+    },
+    "CW_32": {
+      "versus": "CV_32",
+      "different_completions": 368,
+      "single_gained": 52,
+      "single_lost": 34,
+      "pair_gained": 20,
+      "pair_lost": 11,
+      "gained_families": 4,
+      "lost_families": 3,
+      "paired_change_pp_interval": [
+        -2.525252525252525,
+        8.333333333333334
+      ]
+    }
+  },
+  "feedback": {
+    "CO": {
+      "source": "bbf827ab87778a45bcda2f5da198851a554a7a18d638bdcfcdf24e6d41db7795",
+      "steps": 144,
+      "draws": 18432,
+      "pair_attempts": 9216,
+      "groups": 2304,
+      "totals": {
+        "passed": 2598,
+        "joint": 514,
+        "mixed": 1883,
+        "nonzero": 9216
+      },
+      "maximum_kl": 0.005010949686493266
+    },
+    "CP": {
+      "source": "5af5133699a57d5e9c0dda13ea849c5c436464e26f1d13eec1d839ecace74363",
+      "steps": 144,
+      "draws": 18432,
+      "pair_attempts": 9216,
+      "groups": 2304,
+      "totals": {
+        "passed": 2616,
+        "joint": 520,
+        "mixed": 1924,
+        "nonzero": 9181
+      },
+      "maximum_kl": 0.004126986174494061
+    }
+  },
+  "reference_diagnostics": {
+    "dev": {
+      "Base": {
+        "summary": "5e783b68221a0327e689a493b437eb0875565ec38fcfcc284cb5e1f301026325",
+        "n": 132,
+        "independent": 29,
+        "assigned": 113,
+        "ties": 0,
+        "margin_median": 0.0624203085899353,
+        "all_assignments_correct_families": 16,
+        "generated": {
+          "both": 4,
+          "single": 25,
+          "families": 1,
+          "same_text": 17,
+          "assignments_groups": {
+            "wrong_or_tie": 57,
+            "assignment_only": 252,
+            "independent": 87
+          },
+          "both_by_assignment": {
+            "wrong_or_tie": 0,
+            "assignment_only": 0,
+            "independent": 4
+          },
+          "failures": 767,
+          "assertions": 682
+        }
+      },
+      "A": {
+        "summary": "6b1593592f66d355e3ccd7fba60d06be535cbbe423faaf6aeca4020a8fa09fae",
+        "n": 132,
+        "independent": 47,
+        "assigned": 128,
+        "ties": 0,
+        "margin_median": 0.15252050757408142,
+        "all_assignments_correct_families": 19,
+        "generated": {
+          "both": 30,
+          "single": 125,
+          "families": 4,
+          "same_text": 91,
+          "assignments_groups": {
+            "assignment_only": 243,
+            "independent": 141,
+            "wrong_or_tie": 12
+          },
+          "both_by_assignment": {
+            "assignment_only": 0,
+            "independent": 30,
+            "wrong_or_tie": 0
+          },
+          "failures": 667,
+          "assertions": 589
+        }
+      },
+      "I_576": {
+        "summary": "4e4f326d3191881ef9d02a3761d28cf98fe510b9c7b5b2f080c3524a0348faf6",
+        "n": 132,
+        "independent": 60,
+        "assigned": 120,
+        "ties": 0,
+        "margin_median": 0.19766941666603088,
+        "all_assignments_correct_families": 19,
+        "generated": {
+          "both": 97,
+          "single": 266,
+          "families": 8,
+          "same_text": 37,
+          "assignments_groups": {
+            "assignment_only": 180,
+            "independent": 180,
+            "wrong_or_tie": 36
+          },
+          "both_by_assignment": {
+            "assignment_only": 6,
+            "independent": 91,
+            "wrong_or_tie": 0
+          },
+          "failures": 526,
+          "assertions": 464
+        }
+      },
+      "AQ_24": {
+        "summary": "3ee99ffbc58338bf9403fbbe2f47a4b20ae664f0fa26b1342a4c0feb0ade133a",
+        "n": 132,
+        "independent": 44,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.2093416303396225,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 113,
+          "single": 295,
+          "families": 9,
+          "same_text": 43,
+          "assignments_groups": {
+            "assignment_only": 246,
+            "independent": 132,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 10,
+            "independent": 103,
+            "wrong_or_tie": 0
+          },
+          "failures": 497,
+          "assertions": 428
+        }
+      },
+      "Q_384": {
+        "summary": "ed13a555646da4d928e74fe071f1104d468703a0da80d7e2d6710ef8a6e24461",
+        "n": 132,
+        "independent": 50,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21983307600021362,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 102,
+          "single": 297,
+          "families": 7,
+          "same_text": 49,
+          "assignments_groups": {
+            "assignment_only": 228,
+            "independent": 150,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 1,
+            "independent": 101,
+            "wrong_or_tie": 0
+          },
+          "failures": 495,
+          "assertions": 424
+        }
+      },
+      "AH_32": {
+        "summary": "01c49761fc7b3f355ea8628fc6deb4be8d17f3de755c60b3d4e5ebd1df83cbc8",
+        "n": 132,
+        "independent": 47,
+        "assigned": 125,
+        "ties": 0,
+        "margin_median": 0.21302369236946106,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 102,
+          "single": 288,
+          "families": 8,
+          "same_text": 42,
+          "assignments_groups": {
+            "assignment_only": 234,
+            "independent": 141,
+            "wrong_or_tie": 21
+          },
+          "both_by_assignment": {
+            "assignment_only": 1,
+            "independent": 100,
+            "wrong_or_tie": 1
+          },
+          "failures": 504,
+          "assertions": 433
+        }
+      },
+      "mix42": {
+        "summary": "9135bf25a2eb7191708e122e6928a90c3b84f1de2b95f393babe83c5426ca32a",
+        "n": 132,
+        "independent": 37,
+        "assigned": 117,
+        "ties": 0,
+        "margin_median": 0.10045886039733887,
+        "all_assignments_correct_families": 18,
+        "generated": {
+          "both": 1,
+          "single": 12,
+          "families": 1,
+          "same_text": 213,
+          "assignments_groups": {
+            "assignment_only": 240,
+            "wrong_or_tie": 45,
+            "independent": 111
+          },
+          "both_by_assignment": {
+            "assignment_only": 0,
+            "wrong_or_tie": 0,
+            "independent": 1
+          },
+          "failures": 780,
+          "assertions": 702
+        }
+      },
+      "BM_96": {
+        "summary": "8c5aaf76118250e4655187c282b88d11ec33e118332878c7749884918411424c",
+        "n": 132,
+        "independent": 45,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.22070671617984772,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 94,
+          "single": 274,
+          "families": 7,
+          "same_text": 39,
+          "assignments_groups": {
+            "assignment_only": 243,
+            "independent": 135,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 2,
+            "independent": 92,
+            "wrong_or_tie": 0
+          },
+          "failures": 518,
+          "assertions": 431
+        }
+      },
+      "BN_96": {
+        "summary": "7c8ac4f3bfb2a9f3212fd2b08cde31ff08c74141cdaab3b7efab28ee010e7815",
+        "n": 132,
+        "independent": 43,
+        "assigned": 125,
+        "ties": 0,
+        "margin_median": 0.2176705300807953,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 93,
+          "single": 275,
+          "families": 8,
+          "same_text": 42,
+          "assignments_groups": {
+            "assignment_only": 246,
+            "independent": 129,
+            "wrong_or_tie": 21
+          },
+          "both_by_assignment": {
+            "assignment_only": 2,
+            "independent": 91,
+            "wrong_or_tie": 0
+          },
+          "failures": 517,
+          "assertions": 430
+        }
+      },
+      "BO_64": {
+        "summary": "af10cb6771432cfadc71cf2e1f6e9daadbe170679721cb58589eddb1607a33f1",
+        "n": 132,
+        "independent": 52,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21405327320098877,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 84,
+          "single": 265,
+          "families": 7,
+          "same_text": 45,
+          "assignments_groups": {
+            "assignment_only": 222,
+            "independent": 156,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 1,
+            "independent": 83,
+            "wrong_or_tie": 0
+          },
+          "failures": 527,
+          "assertions": 452
+        }
+      },
+      "BP_80": {
+        "summary": "d3da4931ee08196696eec13e030401ea674a8b285e46b4bf7800e08add80a046",
+        "n": 132,
+        "independent": 48,
+        "assigned": 128,
+        "ties": 0,
+        "margin_median": 0.22509801387786865,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 102,
+          "single": 297,
+          "families": 8,
+          "same_text": 47,
+          "assignments_groups": {
+            "assignment_only": 240,
+            "independent": 144,
+            "wrong_or_tie": 12
+          },
+          "both_by_assignment": {
+            "assignment_only": 4,
+            "independent": 98,
+            "wrong_or_tie": 0
+          },
+          "failures": 495,
+          "assertions": 422
+        }
+      },
+      "BQ_32": {
+        "summary": "808004eef4d65f2a711f826b4d143fb55c305c82c4d9344d2c961fdca911349f",
+        "n": 132,
+        "independent": 51,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.2105150669813156,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 84,
+          "single": 264,
+          "families": 7,
+          "same_text": 54,
+          "assignments_groups": {
+            "assignment_only": 225,
+            "independent": 153,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 1,
+            "independent": 83,
+            "wrong_or_tie": 0
+          },
+          "failures": 528,
+          "assertions": 458
+        }
+      },
+      "BR_32": {
+        "summary": "4e93db142b974700d08a8519119327773f9eeb295c691bf370f5b0e414a492f5",
+        "n": 132,
+        "independent": 52,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.20249801874160767,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 84,
+          "single": 264,
+          "families": 7,
+          "same_text": 49,
+          "assignments_groups": {
+            "assignment_only": 222,
+            "independent": 156,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 6,
+            "independent": 78,
+            "wrong_or_tie": 0
+          },
+          "failures": 528,
+          "assertions": 455
+        }
+      },
+      "BS_64": {
+        "summary": "5d41d7474262b64067f3e9c7af4499a011294fbb688668b2846e50c29168673e",
+        "n": 132,
+        "independent": 53,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21454745531082153,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 88,
+          "single": 264,
+          "families": 6,
+          "same_text": 38,
+          "assignments_groups": {
+            "assignment_only": 219,
+            "independent": 159,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 2,
+            "independent": 86,
+            "wrong_or_tie": 0
+          },
+          "failures": 528,
+          "assertions": 451
+        }
+      },
+      "BT_64": {
+        "summary": "a97338b9b5f7032afe1d1a221ca053e1bc7000092208cdd4465103fdf14a6e28",
+        "n": 132,
+        "independent": 57,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.20300021767616272,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 83,
+          "single": 253,
+          "families": 6,
+          "same_text": 37,
+          "assignments_groups": {
+            "assignment_only": 207,
+            "independent": 171,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 1,
+            "independent": 82,
+            "wrong_or_tie": 0
+          },
+          "failures": 539,
+          "assertions": 460
+        }
+      },
+      "BU_59": {
+        "summary": "cef711c5574cc84991280b9ecbba1ef092917c672a9ea4a33ee417291d5e3489",
+        "n": 132,
+        "independent": 44,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21236518025398254,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 92,
+          "single": 270,
+          "families": 8,
+          "same_text": 46,
+          "assignments_groups": {
+            "assignment_only": 246,
+            "independent": 132,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 3,
+            "independent": 89,
+            "wrong_or_tie": 0
+          },
+          "failures": 522,
+          "assertions": 447
+        }
+      },
+      "BV_59": {
+        "summary": "eb96cddf4430e8a6952f57c89c098fa4603b33ea5edb2f25f9c3117fcfc177e8",
+        "n": 132,
+        "independent": 49,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21560192108154297,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 94,
+          "single": 280,
+          "families": 8,
+          "same_text": 41,
+          "assignments_groups": {
+            "assignment_only": 231,
+            "independent": 147,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 4,
+            "independent": 90,
+            "wrong_or_tie": 0
+          },
+          "failures": 512,
+          "assertions": 436
+        }
+      },
+      "BW_59": {
+        "summary": "b00291d2dd92826e1242b61bd92d76ab845a1327819da6da852dc82d64ac9a85",
+        "n": 132,
+        "independent": 45,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.22206147015094757,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 86,
+          "single": 272,
+          "families": 8,
+          "same_text": 41,
+          "assignments_groups": {
+            "assignment_only": 243,
+            "independent": 135,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 3,
+            "independent": 83,
+            "wrong_or_tie": 0
+          },
+          "failures": 520,
+          "assertions": 461
+        }
+      },
+      "BX_158": {
+        "summary": "3b5186c4b23283b4aaa0a638785fe330361376821603a5e45d4ac07fa0fde656",
+        "n": 132,
+        "independent": 53,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.20111516118049622,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 86,
+          "single": 226,
+          "families": 7,
+          "same_text": 38,
+          "assignments_groups": {
+            "assignment_only": 219,
+            "independent": 159,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 20,
+            "independent": 66,
+            "wrong_or_tie": 0
+          },
+          "failures": 566,
+          "assertions": 494
+        }
+      },
+      "BY_158": {
+        "summary": "dad0046b2da7f185fc59c2c22cc5172d1f9780d6759943ecf883a32cf68341ea",
+        "n": 132,
+        "independent": 53,
+        "assigned": 125,
+        "ties": 0,
+        "margin_median": 0.20634782314300537,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 92,
+          "single": 246,
+          "families": 7,
+          "same_text": 37,
+          "assignments_groups": {
+            "assignment_only": 216,
+            "independent": 159,
+            "wrong_or_tie": 21
+          },
+          "both_by_assignment": {
+            "assignment_only": 10,
+            "independent": 82,
+            "wrong_or_tie": 0
+          },
+          "failures": 546,
+          "assertions": 485
+        }
+      },
+      "BZ_96": {
+        "summary": "154bce10ba86c4d666d805ca8b1375f4c0059c5d806067771c3d7a6ca64e9e5e",
+        "n": 132,
+        "independent": 49,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.2010730803012848,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 79,
+          "single": 248,
+          "families": 8,
+          "same_text": 35,
+          "assignments_groups": {
+            "assignment_only": 231,
+            "independent": 147,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 17,
+            "independent": 62,
+            "wrong_or_tie": 0
+          },
+          "failures": 544,
+          "assertions": 468
+        }
+      },
+      "CA_1118": {
+        "summary": "638c6ee94cbb7e5b32e99fdc131edb0d6a9e454a74786e50d67e3871f7ed6549",
+        "n": 132,
+        "independent": 50,
+        "assigned": 122,
+        "ties": 0,
+        "margin_median": 0.18687576055526733,
+        "all_assignments_correct_families": 19,
+        "generated": {
+          "both": 73,
+          "single": 248,
+          "families": 6,
+          "same_text": 34,
+          "assignments_groups": {
+            "assignment_only": 216,
+            "independent": 150,
+            "wrong_or_tie": 30
+          },
+          "both_by_assignment": {
+            "assignment_only": 3,
+            "independent": 70,
+            "wrong_or_tie": 0
+          },
+          "failures": 544,
+          "assertions": 486
+        }
+      },
+      "CB_1118": {
+        "summary": "90c4c9f1080401546cd6cd3d0b33522510824ae0258c2283f1ef023ce81c8507",
+        "n": 132,
+        "independent": 48,
+        "assigned": 125,
+        "ties": 0,
+        "margin_median": 0.2170642614364624,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 93,
+          "single": 273,
+          "families": 6,
+          "same_text": 42,
+          "assignments_groups": {
+            "assignment_only": 231,
+            "independent": 144,
+            "wrong_or_tie": 21
+          },
+          "both_by_assignment": {
+            "assignment_only": 9,
+            "independent": 84,
+            "wrong_or_tie": 0
+          },
+          "failures": 519,
+          "assertions": 460
+        }
+      },
+      "CC_80": {
+        "summary": "aa5f589256bd2dccaee0a3894216702b01fd1b7cd86d59489b707329529ec3a8",
+        "n": 132,
+        "independent": 46,
+        "assigned": 128,
+        "ties": 0,
+        "margin_median": 0.22192156314849854,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 104,
+          "single": 296,
+          "families": 7,
+          "same_text": 50,
+          "assignments_groups": {
+            "assignment_only": 246,
+            "independent": 138,
+            "wrong_or_tie": 12
+          },
+          "both_by_assignment": {
+            "assignment_only": 5,
+            "independent": 99,
+            "wrong_or_tie": 0
+          },
+          "failures": 496,
+          "assertions": 419
+        }
+      },
+      "CD_64": {
+        "summary": "66f04c23c814b0695a4bb61df93d3a7753188c475fb631aad7baef7bbece88f3",
+        "n": 132,
+        "independent": 47,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.22752933204174042,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 102,
+          "single": 297,
+          "families": 7,
+          "same_text": 46,
+          "assignments_groups": {
+            "assignment_only": 237,
+            "independent": 141,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 3,
+            "independent": 99,
+            "wrong_or_tie": 0
+          },
+          "failures": 495,
+          "assertions": 415
+        }
+      },
+      "CE_48": {
+        "summary": "a59f56dab052b31a898c36db4527b8afd660989f52ccfe0d381488d61f69d440",
+        "n": 132,
+        "independent": 54,
+        "assigned": 125,
+        "ties": 0,
+        "margin_median": 0.22218656539916992,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 103,
+          "single": 291,
+          "families": 8,
+          "same_text": 41,
+          "assignments_groups": {
+            "assignment_only": 213,
+            "independent": 162,
+            "wrong_or_tie": 21
+          },
+          "both_by_assignment": {
+            "assignment_only": 4,
+            "independent": 98,
+            "wrong_or_tie": 1
+          },
+          "failures": 501,
+          "assertions": 420
+        }
+      },
+      "CF_48": {
+        "summary": "8dd8d2c0c41135b77b177c3fba759ebab6e18c0f88ecc575748f6e640a51b04a",
+        "n": 132,
+        "independent": 54,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21771687269210815,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 100,
+          "single": 293,
+          "families": 7,
+          "same_text": 35,
+          "assignments_groups": {
+            "assignment_only": 216,
+            "independent": 162,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 8,
+            "independent": 92,
+            "wrong_or_tie": 0
+          },
+          "failures": 499,
+          "assertions": 421
+        }
+      },
+      "CG_256": {
+        "summary": "7aa8e025bfe6cad18a4099796f2b19e7699f35f0ce2142d9041af3387129cd44",
+        "n": 132,
+        "independent": 48,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.18924808502197266,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 78,
+          "single": 237,
+          "families": 9,
+          "same_text": 48,
+          "assignments_groups": {
+            "assignment_only": 234,
+            "independent": 144,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 6,
+            "independent": 72,
+            "wrong_or_tie": 0
+          },
+          "failures": 555,
+          "assertions": 506
+        }
+      },
+      "CH_256": {
+        "summary": "1d77910daee4e618c27b87c76040a0386b8f40428554c01dacda62d4000d8d61",
+        "n": 132,
+        "independent": 57,
+        "assigned": 123,
+        "ties": 0,
+        "margin_median": 0.20133382081985474,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 74,
+          "single": 234,
+          "families": 9,
+          "same_text": 43,
+          "assignments_groups": {
+            "assignment_only": 198,
+            "independent": 171,
+            "wrong_or_tie": 27
+          },
+          "both_by_assignment": {
+            "assignment_only": 4,
+            "independent": 70,
+            "wrong_or_tie": 0
+          },
+          "failures": 558,
+          "assertions": 499
+        }
+      },
+      "CI_64": {
+        "summary": "96f1fa29afb888a35fde5a62605b7dc66a758b52b418ddee4c2ff9a5050cdd52",
+        "n": 132,
+        "independent": 64,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.20333171635866165,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 83,
+          "single": 231,
+          "families": 5,
+          "same_text": 40,
+          "assignments_groups": {
+            "assignment_only": 186,
+            "independent": 192,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 3,
+            "independent": 80,
+            "wrong_or_tie": 0
+          },
+          "failures": 561,
+          "assertions": 485
+        }
+      },
+      "CJ_64": {
+        "summary": "cb8d0acba037fcf9693631dfac06b0ce216c3e08e75cbdd0c88ba0c8b011a270",
+        "n": 132,
+        "independent": 49,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.23493193089962006,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 88,
+          "single": 264,
+          "families": 8,
+          "same_text": 38,
+          "assignments_groups": {
+            "assignment_only": 231,
+            "independent": 147,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 4,
+            "independent": 84,
+            "wrong_or_tie": 0
+          },
+          "failures": 528,
+          "assertions": 446
+        }
+      },
+      "CK_649": {
+        "summary": "be4b1a909a2990dc20956070de296e8b17aee12353c4ad7577c4a4fa3245f9a4",
+        "n": 132,
+        "independent": 60,
+        "assigned": 119,
+        "ties": 0,
+        "margin_median": 0.12012013792991638,
+        "all_assignments_correct_families": 19,
+        "generated": {
+          "both": 34,
+          "single": 130,
+          "families": 5,
+          "same_text": 44,
+          "assignments_groups": {
+            "assignment_only": 177,
+            "independent": 180,
+            "wrong_or_tie": 39
+          },
+          "both_by_assignment": {
+            "assignment_only": 5,
+            "independent": 29,
+            "wrong_or_tie": 0
+          },
+          "failures": 662,
+          "assertions": 609
+        }
+      },
+      "CL_649": {
+        "summary": "a84ea4c2b48cd9aef6b80f0bcc26f0f6c4259eac787b1388c24031d1c309e640",
+        "n": 132,
+        "independent": 56,
+        "assigned": 124,
+        "ties": 0,
+        "margin_median": 0.21145591139793396,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 82,
+          "single": 247,
+          "families": 6,
+          "same_text": 48,
+          "assignments_groups": {
+            "assignment_only": 204,
+            "independent": 168,
+            "wrong_or_tie": 24
+          },
+          "both_by_assignment": {
+            "assignment_only": 17,
+            "independent": 65,
+            "wrong_or_tie": 0
+          },
+          "failures": 545,
+          "assertions": 501
+        }
+      },
+      "CM_80": {
+        "summary": "b77ed1bcd3ba6caf88567398b8d603ebdc98ca57db7b6bcdc1009461cb6c0e63",
+        "n": 132,
+        "independent": 44,
+        "assigned": 129,
+        "ties": 0,
+        "margin_median": 0.22724378108978271,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 94,
+          "single": 279,
+          "families": 7,
+          "same_text": 47,
+          "assignments_groups": {
+            "assignment_only": 255,
+            "independent": 132,
+            "wrong_or_tie": 9
+          },
+          "both_by_assignment": {
+            "assignment_only": 6,
+            "independent": 88,
+            "wrong_or_tie": 0
+          },
+          "failures": 513,
+          "assertions": 440
+        }
+      },
+      "CN_80": {
+        "summary": "24ca9e680c9a2066745ed93f5a1e3da0388d12ef1e575b1f7623505b5c831d04",
+        "n": 132,
+        "independent": 44,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21311424672603607,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 111,
+          "single": 289,
+          "families": 9,
+          "same_text": 39,
+          "assignments_groups": {
+            "assignment_only": 246,
+            "independent": 132,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 10,
+            "independent": 101,
+            "wrong_or_tie": 0
+          },
+          "failures": 503,
+          "assertions": 428
+        }
+      },
+      "CO_144": {
+        "summary": "18b7a3a3fc6a4f43d266fd1422f7496016f793a82333c634786c406909cd735e",
+        "n": 132,
+        "independent": 42,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.2107764482498169,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 111,
+          "single": 295,
+          "families": 8,
+          "same_text": 48,
+          "assignments_groups": {
+            "assignment_only": 252,
+            "independent": 126,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 8,
+            "independent": 103,
+            "wrong_or_tie": 0
+          },
+          "failures": 497,
+          "assertions": 432
+        }
+      },
+      "CP_144": {
+        "summary": "ea1065633123a9781b55070a4e2d9441f3b613e7c8c590b76096210dcfa1c990",
+        "n": 132,
+        "independent": 44,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.2132411003112793,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 110,
+          "single": 294,
+          "families": 9,
+          "same_text": 42,
+          "assignments_groups": {
+            "assignment_only": 246,
+            "independent": 132,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 9,
+            "independent": 101,
+            "wrong_or_tie": 0
+          },
+          "failures": 498,
+          "assertions": 432
+        }
+      },
+      "CQ_64": {
+        "summary": "87a28dec2d1357e61144586404f7a85d0d0382d4b8c1d98c07975fc9324ad021",
+        "n": 132,
+        "independent": 53,
+        "assigned": 125,
+        "ties": 0,
+        "margin_median": 0.2142113298177719,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 90,
+          "single": 278,
+          "families": 6,
+          "same_text": 41,
+          "assignments_groups": {
+            "assignment_only": 216,
+            "independent": 159,
+            "wrong_or_tie": 21
+          },
+          "both_by_assignment": {
+            "assignment_only": 0,
+            "independent": 90,
+            "wrong_or_tie": 0
+          },
+          "failures": 514,
+          "assertions": 441
+        }
+      },
+      "CR_80": {
+        "summary": "2e8b9b96fca159adeff352ea67549961132c64fe40fe62bfffa99819c110cec9",
+        "n": 132,
+        "independent": 43,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21565128862857819,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 111,
+          "single": 289,
+          "families": 8,
+          "same_text": 42,
+          "assignments_groups": {
+            "assignment_only": 249,
+            "independent": 129,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 9,
+            "independent": 102,
+            "wrong_or_tie": 0
+          },
+          "failures": 503,
+          "assertions": 431
+        }
+      },
+      "CS_97": {
+        "summary": "8b0cfb44446b332a2b59923ce91c84e04faac8f41cf3df788b4665fa901c056d",
+        "n": 132,
+        "independent": 46,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21375077962875366,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 93,
+          "single": 298,
+          "families": 10,
+          "same_text": 46,
+          "assignments_groups": {
+            "assignment_only": 240,
+            "independent": 138,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 8,
+            "independent": 85,
+            "wrong_or_tie": 0
+          },
+          "failures": 494,
+          "assertions": 433
+        }
+      },
+      "CT_97": {
+        "summary": "4a4f4d69484241cd9014ae8355d9928a3bea4a02699999b68979e8f0fd680a6d",
+        "n": 132,
+        "independent": 48,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.21030430495738983,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 94,
+          "single": 300,
+          "families": 10,
+          "same_text": 44,
+          "assignments_groups": {
+            "assignment_only": 234,
+            "independent": 144,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 9,
+            "independent": 85,
+            "wrong_or_tie": 0
+          },
+          "failures": 492,
+          "assertions": 433
+        }
+      },
+      "CU_1118": {
+        "summary": "9b434bb4299bd8d45eef7e4c03e5cea59374501c65aaab1a2eae9751bd5b88e9",
+        "n": 132,
+        "independent": 59,
+        "assigned": 127,
+        "ties": 0,
+        "margin_median": 0.1997436285018921,
+        "all_assignments_correct_families": 20,
+        "generated": {
+          "both": 81,
+          "single": 254,
+          "families": 8,
+          "same_text": 70,
+          "assignments_groups": {
+            "assignment_only": 204,
+            "independent": 177,
+            "wrong_or_tie": 15
+          },
+          "both_by_assignment": {
+            "assignment_only": 6,
+            "independent": 75,
+            "wrong_or_tie": 0
+          },
+          "failures": 538,
+          "assertions": 465
+        }
+      },
+      "CV_32": {
+        "summary": "486e6701e55791a7101d48cda2017259e039004703c19289df122f2b72bedb12",
+        "n": 132,
+        "independent": 47,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.20873230695724487,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 91,
+          "single": 255,
+          "families": 9,
+          "same_text": 41,
+          "assignments_groups": {
+            "assignment_only": 237,
+            "independent": 141,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 14,
+            "independent": 77,
+            "wrong_or_tie": 0
+          },
+          "failures": 537,
+          "assertions": 472
+        }
+      },
+      "CW_32": {
+        "summary": "532a00d7e8b86fbad062496a5c89fdc7753a5c1c5b48ef916260fcd663418417",
+        "n": 132,
+        "independent": 47,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.20373737812042236,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 100,
+          "single": 273,
+          "families": 9,
+          "same_text": 37,
+          "assignments_groups": {
+            "assignment_only": 237,
+            "independent": 141,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 10,
+            "independent": 90,
+            "wrong_or_tie": 0
+          },
+          "failures": 519,
+          "assertions": 453
+        }
+      },
+      "CY_32": {
+        "summary": "ca2064d1f72bb3dc7387cbe2187a3f43b480ef75f6c2f50327793ccb842a9f70",
+        "n": 132,
+        "independent": 40,
+        "assigned": 126,
+        "ties": 0,
+        "margin_median": 0.2143063247203827,
+        "all_assignments_correct_families": 21,
+        "generated": {
+          "both": 89,
+          "single": 252,
+          "families": 7,
+          "same_text": 44,
+          "assignments_groups": {
+            "assignment_only": 258,
+            "independent": 120,
+            "wrong_or_tie": 18
+          },
+          "both_by_assignment": {
+            "assignment_only": 5,
+            "independent": 84,
+            "wrong_or_tie": 0
+          },
+          "failures": 540,
+          "assertions": 474
+        }
+      }
+    },
+    "frontier_private": {
+      "AQ_24": {
+        "summary": "d4061c6397f5ef28af483b059266695f3ccfbbda71379a37df2f9105719245f1",
+        "n": 120,
+        "independent": 86,
+        "assigned": 108,
+        "ties": 0,
+        "margin_median": 0.29035505652427673,
+        "all_assignments_correct_families": 18,
+        "generated": {
+          "both": 4,
+          "single": 43,
+          "families": 2,
+          "same_text": 18,
+          "assignments_groups": {
+            "assignment_only": 66,
+            "independent": 258,
+            "wrong_or_tie": 36
+          },
+          "both_by_assignment": {
+            "assignment_only": 3,
+            "independent": 1,
+            "wrong_or_tie": 0
+          },
+          "failures": 677,
+          "assertions": 589
+        }
+      },
+      "Q_384": {
+        "summary": "a5e7d43c320b0147849cd2ae72e61c909453209c4b889a4307ad1198c7732bd3",
+        "n": 120,
+        "independent": 83,
+        "assigned": 109,
+        "ties": 0,
+        "margin_median": 0.2789415270090103,
+        "all_assignments_correct_families": 18,
+        "generated": {
+          "both": 0,
+          "single": 20,
+          "families": 0,
+          "same_text": 10,
+          "assignments_groups": {
+            "assignment_only": 78,
+            "independent": 249,
+            "wrong_or_tie": 33
+          },
+          "both_by_assignment": {
+            "assignment_only": 0,
+            "independent": 0,
+            "wrong_or_tie": 0
+          },
+          "failures": 700,
+          "assertions": 588
+        }
+      },
+      "AH_32": {
+        "summary": "c17d672c7faa04846e7c3bedc7895728954f6b526c73d9837cade5d3d50cd330",
+        "n": 120,
+        "independent": 84,
+        "assigned": 109,
+        "ties": 0,
+        "margin_median": 0.2816256582736969,
+        "all_assignments_correct_families": 18,
+        "generated": {
+          "both": 3,
+          "single": 29,
+          "families": 1,
+          "same_text": 9,
+          "assignments_groups": {
+            "assignment_only": 75,
+            "independent": 252,
+            "wrong_or_tie": 33
+          },
+          "both_by_assignment": {
+            "assignment_only": 0,
+            "independent": 3,
+            "wrong_or_tie": 0
+          },
+          "failures": 691,
+          "assertions": 558
+        }
+      },
+      "mix42": {
+        "summary": "e2b86acadf8ed7f1fe222beab13d2835a5ba87e9dd58a70e664182fa17dc0d45",
+        "n": 120,
+        "independent": 86,
+        "assigned": 117,
+        "ties": 0,
+        "margin_median": 0.11970636248588562,
+        "all_assignments_correct_families": 18,
+        "generated": {
+          "both": 0,
+          "single": 7,
+          "families": 0,
+          "same_text": 183,
+          "assignments_groups": {
+            "independent": 258,
+            "assignment_only": 93,
+            "wrong_or_tie": 9
+          },
+          "both_by_assignment": {
+            "independent": 0,
+            "assignment_only": 0,
+            "wrong_or_tie": 0
+          },
+          "failures": 713,
+          "assertions": 219
+        }
+      },
+      "CN_80": {
+        "summary": "156a803ddde39ea245449a402c38e7f4c9800cb46a15424dfe7de320ab6dd75b",
+        "n": 120,
+        "independent": 86,
+        "assigned": 109,
+        "ties": 0,
+        "margin_median": 0.30026787519454956,
+        "all_assignments_correct_families": 18,
+        "generated": {
+          "both": 4,
+          "single": 36,
+          "families": 2,
+          "same_text": 12,
+          "assignments_groups": {
+            "assignment_only": 69,
+            "independent": 258,
+            "wrong_or_tie": 33
+          },
+          "both_by_assignment": {
+            "assignment_only": 2,
+            "independent": 2,
+            "wrong_or_tie": 0
+          },
+          "failures": 684,
+          "assertions": 591
+        }
+      },
+      "CD_64": {
+        "summary": "193de67d7ae0626577a36534aa7c332ce1bb115106f78029c6b568d0caee0881",
+        "n": 120,
+        "independent": 84,
+        "assigned": 110,
+        "ties": 0,
+        "margin_median": 0.28497806191444397,
+        "all_assignments_correct_families": 18,
+        "generated": {
+          "both": 0,
+          "single": 22,
+          "families": 0,
+          "same_text": 12,
+          "assignments_groups": {
+            "assignment_only": 78,
+            "independent": 252,
+            "wrong_or_tie": 30
+          },
+          "both_by_assignment": {
+            "assignment_only": 0,
+            "independent": 0,
+            "wrong_or_tie": 0
+          },
+          "failures": 698,
+          "assertions": 581
+        }
+      }
+    }
+  },
+  "diagnostic_teacher": {
+    "plain": 48,
+    "wrong": 75,
+    "worked": 67
+  },
+  "specialized_teacher_scores": {
+    "n": 2298,
+    "prior": 352,
+    "experts": {
+      "CG_256": {
+        "correct": 493,
+        "rescued": 260,
+        "hard": 92,
+        "lost": 119,
+        "eligible": true
+      },
+      "CH_256": {
+        "correct": 445,
+        "rescued": 213,
+        "hard": 70,
+        "lost": 120,
+        "eligible": true
+      }
+    },
+    "best": "CG_256"
+  },
+  "training_pairs": {
+    "method": "57a4373fe6143b1ff5aea8228babde5c2dc32d220daba5c4b51467f6457ae868",
+    "pairs": 2048,
+    "CG": {
+      "approval": "a1c45790b4cd9f0e077860d2d91d695e30be756fba01af245ad06325b06d15c7",
+      "rows": 8192,
+      "origins": {
+        "programs": 8192
+      },
+      "source_tokens": 497435,
+      "supervised": 3496797,
+      "actual": 7944214,
+      "mass": 8386800,
+      "review": 43652
+    },
+    "CH": {
+      "approval": "ca2e347708b7fc18d30d30d7e1dee679ac1a04ddf6dc261f0dfde21b3658e55d",
+      "rows": 8192,
+      "origins": {
+        "programs": 4096,
+        "alternative": 4096
+      },
+      "source_tokens": 494280,
+      "supervised": 3500389,
+      "actual": 7945101,
+      "mass": 8386061,
+      "review": 43713
+    },
+    "changed_code": 3979,
+    "changed_normalized": 3816,
+    "second_pass": 4096,
+    "recorded": "2026-12-16T12:02:32.617488+08:00"
+  },
+  "additional_training_check": {
+    "passed": 2043,
+    "AssertionError": 5
+  },
+  "effect_of_development_mix": {
+    "research_new": {
+      "labels": [
+        "BM_96",
+        "BN_96",
+        "BP_80",
+        "BQ_32",
+        "BR_32",
+        "BS_64",
+        "BT_64",
+        "BU_59",
+        "BV_59",
+        "BW_59",
+        "BX_158",
+        "BY_158",
+        "CA_1118",
+        "CB_1118",
+        "CC_80",
+        "CE_48",
+        "CF_48",
+        "CG_256",
+        "CH_256",
+        "CI_64",
+        "CJ_64",
+        "CK_649",
+        "CL_649",
+        "CM_80",
+        "CN_80",
+        "CO_144",
+        "CP_144",
+        "CQ_64",
+        "CR_80",
+        "CS_97",
+        "CT_97",
+        "CU_1118",
+        "CV_32",
+        "CW_32",
+        "CY_32"
+      ],
+      "all": "CN_80",
+      "all_pairs": 111,
+      "leave_one": {
+        "CP_144": 1,
+        "CN_80": 17,
+        "CO_144": 3,
+        "CW_32": 1
+      },
+      "left_out_pairs": 92,
+      "left_out_single": 262,
+      "left_out_covered": 8,
+      "changed_by_one": 5,
+      "resampled": {
+        "CN_80": 5625,
+        "CR_80": 3158,
+        "CE_48": 1136,
+        "CP_144": 3781,
+        "CW_32": 3282,
+        "BM_96": 68,
+        "CT_97": 555,
+        "BY_158": 1027,
+        "CO_144": 4062,
+        "BS_64": 339,
+        "CC_80": 72,
+        "BR_32": 446,
+        "BP_80": 79,
+        "CV_32": 90,
+        "CB_1118": 46,
+        "CM_80": 81,
+        "BN_96": 121,
+        "CU_1118": 8,
+        "CF_48": 21,
+        "CS_97": 2,
+        "BX_158": 1
+      },
+      "probability_first": 0.234375,
+      "share_first_on_full": 3
+    },
+    "with_incumbents": {
+      "labels": [
+        "AQ_24",
+        "Q_384",
+        "AH_32",
+        "mix42",
+        "BM_96",
+        "BN_96",
+        "BP_80",
+        "BQ_32",
+        "BR_32",
+        "BS_64",
+        "BT_64",
+        "BU_59",
+        "BV_59",
+        "BW_59",
+        "BX_158",
+        "BY_158",
+        "CA_1118",
+        "CB_1118",
+        "CC_80",
+        "CE_48",
+        "CF_48",
+        "CG_256",
+        "CH_256",
+        "CI_64",
+        "CJ_64",
+        "CK_649",
+        "CL_649",
+        "CM_80",
+        "CN_80",
+        "CO_144",
+        "CP_144",
+        "CQ_64",
+        "CR_80",
+        "CS_97",
+        "CT_97",
+        "CU_1118",
+        "CV_32",
+        "CW_32",
+        "CY_32"
+      ],
+      "all": "AQ_24",
+      "all_pairs": 113,
+      "leave_one": {
+        "AQ_24": 21,
+        "CN_80": 1
+      },
+      "left_out_pairs": 110,
+      "left_out_single": 292,
+      "left_out_covered": 9,
+      "changed_by_one": 1,
+      "resampled": {
+        "CN_80": 3423,
+        "AQ_24": 9222,
+        "CE_48": 975,
+        "CP_144": 1276,
+        "CW_32": 2084,
+        "BM_96": 58,
+        "CR_80": 2216,
+        "CT_97": 456,
+        "BY_158": 951,
+        "CO_144": 1338,
+        "BS_64": 243,
+        "AH_32": 944,
+        "BR_32": 443,
+        "BP_80": 35,
+        "CV_32": 78,
+        "CB_1118": 44,
+        "Q_384": 86,
+        "BN_96": 74,
+        "CU_1118": 8,
+        "CF_48": 13,
+        "CM_80": 28,
+        "CS_97": 1,
+        "CC_80": 3,
+        "BX_158": 1
+      },
+      "probability_first": 0.38425,
+      "share_first_on_full": 1
+    },
+    "all_branches": {
+      "labels": [
+        "AQ_24",
+        "Q_384",
+        "AH_32",
+        "mix42",
+        "BM_96",
+        "BN_96",
+        "BP_80",
+        "BQ_32",
+        "BR_32",
+        "BS_64",
+        "BT_64",
+        "BU_59",
+        "BV_59",
+        "BW_59",
+        "BX_158",
+        "BY_158",
+        "CA_1118",
+        "CB_1118",
+        "CC_80",
+        "CE_48",
+        "CF_48",
+        "CG_256",
+        "CH_256",
+        "CI_64",
+        "CJ_64",
+        "CK_649",
+        "CL_649",
+        "CM_80",
+        "CN_80",
+        "CO_144",
+        "CP_144",
+        "CQ_64",
+        "CR_80",
+        "CS_97",
+        "CT_97",
+        "CU_1118",
+        "CV_32",
+        "CW_32",
+        "CY_32",
+        "BO_64",
+        "BZ_96",
+        "CD_64"
+      ],
+      "all": "AQ_24",
+      "all_pairs": 113,
+      "leave_one": {
+        "AQ_24": 21,
+        "CN_80": 1
+      },
+      "left_out_pairs": 110,
+      "left_out_single": 292,
+      "left_out_covered": 9,
+      "changed_by_one": 1,
+      "resampled": {
+        "CN_80": 3423,
+        "AQ_24": 9222,
+        "CE_48": 975,
+        "CP_144": 1276,
+        "CW_32": 2084,
+        "BM_96": 58,
+        "CR_80": 2216,
+        "CT_97": 456,
+        "BY_158": 951,
+        "CO_144": 1338,
+        "BS_64": 243,
+        "AH_32": 944,
+        "BR_32": 443,
+        "BP_80": 35,
+        "CV_32": 78,
+        "CB_1118": 44,
+        "Q_384": 86,
+        "BN_96": 74,
+        "CU_1118": 8,
+        "CF_48": 13,
+        "CM_80": 28,
+        "CS_97": 1,
+        "CC_80": 3,
+        "BX_158": 1
+      },
+      "probability_first": 0.38425,
+      "share_first_on_full": 1
+    }
+  }
+}

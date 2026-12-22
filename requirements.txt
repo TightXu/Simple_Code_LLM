@@ -6,11 +6,12 @@
 
 torch>=2.6          # 2.12 + cu128 tested; sm_120 needs a recent CUDA build
 tokenizers>=0.15    # BPE training / inference (0.23 tested)
+safetensors>=0.4    # load the release-format weights for the two-suite benchmark
 numpy>=1.26         # 2.4 tested
 tqdm>=4.66          # progress reporting in the data + training loops
 pyarrow>=15.0       # parquet streaming over the raw corpus (25.0 tested)
-datasets>=2.18      # only used by the HuggingFace download helpers
+datasets>=2.18      # the trainers check for this package on startup
 
 # Notes
-# triton            # Inductor backend for torch.compile; Linux-only. The training script
-#                   # probes for it and falls back (eager / CUDA graphs) when absent.
+# matplotlib        # optional, needed by src/plot_loss.py
+# triton            # optional backend for torch.compile

@@ -1,19 +1,9 @@
-# Simple_Code_LLM — the 30-second version
+# Simple_Code_LLM
 
-A code LLM trained from scratch on one RTX 5090: an archived 353M first version and a 435M rebuild trained on 31B tokens of filtered Python, then fine-tuned. The 435M rebuild is what ships; the 353M is archived.
+Python code completion models trained from scratch on one RTX 5090. The repository includes PyTorch trainers, tokenizer and data preparation tools, supervised fine-tuning experiments, and execution results.
 
-## What it shows
-- Same architecture, same GPU, same 32K vocabulary: the archived 353M scores 6/100 on a 10-task human-graded benchmark; the 435M rebuild scores 66/100.
-- The change was the data pipeline, not the architecture: 31B tokens of strictly filtered Python merged into one continuous stream, with no dataset boundaries or optimizer resets.
-- Continuing the 353M on repeated data made it worse: a 14-seed review put fibonacci recursion at 14/14 before and 7/14 after.
-- An intermediate 435M attempt failed outright: validation loss frozen at 1.97 across 21.5B tokens, no usable generation.
-- Post-training was about 30 SFT runs; the tuning-set leader finished last on 12 unseen tasks, 55.8% against the shipped model's 64.6%.
+- **Released models** — [435M base](https://huggingface.co/TightX/code-llm-435m-base), [435M SFT](https://huggingface.co/TightX/code-llm-435m-sft), [1B base](https://huggingface.co/TightX/code-llm-1b-base), [1B mix42](https://huggingface.co/TightX/code-llm-1b-sft) and [1B preserve](https://huggingface.co/TightX/code-llm-1b-preserve).
+- **Evaluation** — The October 1B SFT, mix42, passed 31/55 project attempts and 0/164 original HumanEval prompts. Four extra spaces raised HumanEval to 22/164. The December checkpoint `preserve` passed 36/55 and 31/164 on the original inputs.
+- **Transfer** — `triangle` solved 215/240 new rule combinations in familiar wording and 42/240 after rephrasing. A separate [weight edit on voice](results/benchmark/1b-causal-edit.md) improved filtering on held-out combinations from 10/96 to 17/96. Natural-language requests stayed at 19/196.
 
-## Where to start
-- [README.md](README.md), section `## Start here`
-- Weights: [TightX/code-llm-435m-base](https://huggingface.co/TightX/code-llm-435m-base), [-sft](https://huggingface.co/TightX/code-llm-435m-sft)
-- [DESIGN.md](DESIGN.md) and [post-training/POST_TRAINING.md](post-training/POST_TRAINING.md)
-
-## What it does not claim
-- The headline benchmark is 10 tasks x 5 seeds, human-graded; it says nothing beyond small algorithm problems.
-- The tokenizer, context-length and learning-rate-schedule ablations were closed by reasoning, without training runs.
+[Run a completion](README.md#generate-a-python-function) · [Compare 25 checkpoints](results/benchmark/execution.csv) · [Experiment history](results/README.md)

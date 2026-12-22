@@ -1,0 +1,4113 @@
+{
+  "date": "2026-12-11",
+  "scope": "Frozen development selection, locked public control and the second independent original-family assessment.",
+  "selected": "Q_384",
+  "selection_time": "2026-12-11T08:39:15.143631+08:00",
+  "selection_sha256": "5f54d3a60db3917a0d5ebf81b1fc901e9ecf7b16e329d20aecbb75697471c9a9",
+  "models": {
+    "I_576": {
+      "sha256": "32f7cb86d0539e051024222c0b6d2d8427bfbad1d22650cf8a8ad874da79cfa1",
+      "single": [
+        266,
+        792
+      ],
+      "paired": [
+        97,
+        396
+      ],
+      "families": [
+        8,
+        22
+      ],
+      "project": {
+        "passed": 26,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 42,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 25,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 20,
+        "total": 164
+      },
+      "sum_out_of_219": 51,
+      "development_sha256": "4e4f326d3191881ef9d02a3761d28cf98fe510b9c7b5b2f080c3524a0348faf6",
+      "public_sha256": "004a809b1168da93ab26c54071a80305d1c991a9d4ae049c7761cc40e3dbf194"
+    },
+    "Q_384": {
+      "sha256": "45507ba2839394397353a42ff7bf76f45c93056f43030ffcb635dbb71aac0ce2",
+      "single": [
+        297,
+        792
+      ],
+      "paired": [
+        102,
+        396
+      ],
+      "families": [
+        7,
+        22
+      ],
+      "project": {
+        "passed": 36,
+        "total": 55
+      },
+      "project_instruction": {
+        "passed": 41,
+        "total": 55
+      },
+      "humaneval_original": {
+        "passed": 27,
+        "total": 164
+      },
+      "humaneval_four_spaces": {
+        "passed": 25,
+        "total": 164
+      },
+      "sum_out_of_219": 63,
+      "development_sha256": "ed13a555646da4d928e74fe071f1104d468703a0da80d7e2d6710ef8a6e24461",
+      "public_sha256": "cfc1cee39528eb030b6b1be224878e8108994d4f65e1c3c2a8c7241d3363a68a"
+    }
+  },
+  "paired_percentage_point_change": 1.2626262626262625,
+  "paired_family_bootstrap_95": [
+    -5.303030303030303,
+    7.828282828282829
+  ],
+  "bootstrap_draws": 20000,
+  "fresh_family_assessment": {
+    "selection_time": "2026-12-11T08:39:15.143631+08:00",
+    "fixed_time": "2026-12-11T13:23:16.776747+08:00",
+    "cohort": "f0a78389fdfb0322bdbcdbbb6c4b837a3574947340efe6c132d68876e0731b06",
+    "questions_sha256": "5de55d0c8959ac434be25ed83cbe57bf8ae0c35e2dfb0519716a978017edb9ec",
+    "original_exclusion_match": 0,
+    "budget_check": "576df55cca1d596ab87ae9ba8f311030c96de550a2a285f12fc0092fbe5dfd5a",
+    "models": {
+      "Q_384": {
+        "weight_sha256": "45507ba2839394397353a42ff7bf76f45c93056f43030ffcb635dbb71aac0ce2",
+        "summary_sha256": "0908c6188cc89b69e028ae0af63341570381c37aac112e144d7c7c7576a4590c",
+        "executed_again": 720,
+        "individual": [
+          81,
+          720
+        ],
+        "paired": [
+          2,
+          360
+        ],
+        "covered": [
+          1,
+          20
+        ]
+      },
+      "I_576": {
+        "weight_sha256": "32f7cb86d0539e051024222c0b6d2d8427bfbad1d22650cf8a8ad874da79cfa1",
+        "summary_sha256": "96ec0a3aeeec76dc4c45868f8b1327c04908272a07d6ecdc6e3999968b467fe3",
+        "executed_again": 720,
+        "individual": [
+          54,
+          720
+        ],
+        "paired": [
+          3,
+          360
+        ],
+        "covered": [
+          1,
+          20
+        ]
+      },
+      "mix42": {
+        "weight_sha256": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f",
+        "summary_sha256": "934e2ccba75bc0632c4103131a2a212a810e01715808febfbdc49c6860944e23",
+        "executed_again": 720,
+        "individual": [
+          2,
+          720
+        ],
+        "paired": [
+          0,
+          360
+        ],
+        "covered": [
+          0,
+          20
+        ]
+      }
+    },
+    "comparisons": {
+      "mix42 to I_576": {
+        "change_pp": [
+          7.222222222222222,
+          0.8333333333333334,
+          5.0
+        ],
+        "ci95_by_family": [
+          [
+            1.527777777777778,
+            14.444444444444446
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ],
+        "order": [
+          "single",
+          "both",
+          "family-covered"
+        ],
+        "evidence": "2ac7c624aca4428213a662c41355017db31c733233c30deeb4102438b2ffecd0"
+      },
+      "mix42 to Q_384": {
+        "change_pp": [
+          10.972222222222221,
+          0.5555555555555556,
+          5.0
+        ],
+        "ci95_by_family": [
+          [
+            5.0,
+            17.916666666666668
+          ],
+          [
+            0.0,
+            1.6666666666666667
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ],
+        "order": [
+          "single",
+          "both",
+          "family-covered"
+        ],
+        "evidence": "c6f9c73b218b4f6a0f250be2932841d80a5b16670a4567ff78ead8586d3b98e5"
+      },
+      "I_576 to Q_384": {
+        "change_pp": [
+          3.75,
+          -0.2777777777777778,
+          0.0
+        ],
+        "ci95_by_family": [
+          [
+            -2.361111111111111,
+            10.277777777777779
+          ],
+          [
+            -2.5,
+            1.6666666666666667
+          ],
+          [
+            -15.0,
+            15.0
+          ]
+        ],
+        "order": [
+          "single",
+          "both",
+          "family-covered"
+        ],
+        "evidence": "94933e5431a98540a0ff459a4666b4a51a38f56128d83a152c9070755edf263a"
+      }
+    },
+    "recount_sha256": "0cf44fd965a0c5235c8e5eb07e3e746076e0f67ead47a0ca43aa7989f2b17f90",
+    "reference_length_check": {
+      "reference_endpoints": 240,
+      "within_cap": 240,
+      "within_cap_execution": {
+        "passed": 240
+      }
+    }
+  },
+  "same_panel_generation_diagnostics": {
+    "evidence": {
+      "public": "0cf44fd965a0c5235c8e5eb07e3e746076e0f67ead47a0ca43aa7989f2b17f90",
+      "sampling": "ddc372440366f7bc2032a398d9aec8cab8e9c5d27bc65c43f87065466c60d614",
+      "supplied_candidates": "2f73f3e6710521e5ac2e792ff2d1d4386c9b6c0801e4394c8ed9ac863491d29d",
+      "lexical": "bf8db68697cda4bfbcfca9091194a8e0398a727b5ec9b10317dc3da30724d04d",
+      "base": "ccb4bfe532d481bbbc94aaffa3c9ab2d43c9f9c5a19dcc2342b88157d3e83ba8",
+      "chosen": "97e428de0151d3ccf619f96bd1f27860ec6ac1a3dcf64be92930ed4facdd79b9",
+      "source_control": "93a96fa78f6abf1e22c5686f76b41741b1a3eb59a239d43bf4afc9fc1e6fb746"
+    },
+    "denominators": {
+      "single": 240,
+      "paired": 120,
+      "families": 20
+    },
+    "same_fixed_originals": "f0a78389fdfb0322bdbcdbbb6c4b837a3574947340efe6c132d68876e0731b06",
+    "unassisted_greedy": {
+      "Base": {
+        "individual": 3,
+        "paired": 0,
+        "families": 0
+      },
+      "Q_384": {
+        "individual": 27,
+        "paired": 0,
+        "families": 0
+      }
+    },
+    "fixed_candidate_preference": {
+      "Base": {
+        "contexts": 120,
+        "correct_assignment": 116,
+        "tied_assignment": 0,
+        "both_prefer": 37,
+        "individual_preferences": 155
+      },
+      "mix42": {
+        "contexts": 120,
+        "correct_assignment": 109,
+        "tied_assignment": 0,
+        "both_prefer": 65,
+        "individual_preferences": 182,
+        "generated_single": 2,
+        "generated_pair": 0
+      },
+      "I_576": {
+        "contexts": 120,
+        "correct_assignment": 120,
+        "tied_assignment": 0,
+        "both_prefer": 76,
+        "individual_preferences": 196,
+        "generated_single": 54,
+        "generated_pair": 3
+      },
+      "Q_384": {
+        "contexts": 120,
+        "correct_assignment": 120,
+        "tied_assignment": 0,
+        "both_prefer": 78,
+        "individual_preferences": 198,
+        "generated_single": 81,
+        "generated_pair": 2
+      }
+    },
+    "assisted_base_to_q": {
+      "order": [
+        "correct_assignment",
+        "both_prefer"
+      ],
+      "difference_pp": [
+        3.3333333333333335,
+        34.166666666666664
+      ],
+      "family_bootstrap95": [
+        [
+          0.0,
+          10.0
+        ],
+        [
+          8.333333333333334,
+          59.166666666666664
+        ]
+      ]
+    },
+    "lexical": {
+      "literal": {
+        "total": 120,
+        "matching": 42,
+        "tie": 78,
+        "reversed": 0,
+        "both_individually_prefer": 0
+      },
+      "letters_only": {
+        "total": 120,
+        "matching": 36,
+        "tie": 84,
+        "reversed": 0,
+        "both_individually_prefer": 0
+      }
+    },
+    "draws": {
+      "greedy": {
+        "individual": 27,
+        "paired": 0,
+        "families": 0
+      },
+      "draw_1": {
+        "individual": 24,
+        "paired": 3,
+        "families": 2
+      },
+      "draw_2": {
+        "individual": 19,
+        "paired": 1,
+        "families": 1
+      },
+      "draw_3": {
+        "individual": 26,
+        "paired": 2,
+        "families": 2
+      },
+      "draw_4": {
+        "individual": 20,
+        "paired": 1,
+        "families": 1
+      },
+      "draw_5": {
+        "individual": 19,
+        "paired": 0,
+        "families": 0
+      },
+      "draw_6": {
+        "individual": 22,
+        "paired": 1,
+        "families": 1
+      },
+      "draw_7": {
+        "individual": 18,
+        "paired": 1,
+        "families": 1
+      },
+      "draw_8": {
+        "individual": 18,
+        "paired": 0,
+        "families": 0
+      }
+    },
+    "oracle": {
+      "1": {
+        "passed_at_least_once": 24,
+        "shared_draw_paired": 3,
+        "shared_draw_families": 2,
+        "different_draw_paired": 3,
+        "different_draw_families": 2
+      },
+      "2": {
+        "passed_at_least_once": 37,
+        "shared_draw_paired": 4,
+        "shared_draw_families": 2,
+        "different_draw_paired": 5,
+        "different_draw_families": 3
+      },
+      "4": {
+        "passed_at_least_once": 56,
+        "shared_draw_paired": 7,
+        "shared_draw_families": 4,
+        "different_draw_paired": 10,
+        "different_draw_families": 5
+      },
+      "8": {
+        "passed_at_least_once": 69,
+        "shared_draw_paired": 9,
+        "shared_draw_families": 5,
+        "different_draw_paired": 17,
+        "different_draw_families": 5
+      }
+    },
+    "selection": {
+      "greedy": {
+        "passed": 27,
+        "total": 240,
+        "changed_greedy": 0,
+        "individual": 27,
+        "paired": 0,
+        "families": 0
+      },
+      "first_sample": {
+        "passed": 24,
+        "total": 240,
+        "changed_greedy": 240,
+        "individual": 24,
+        "paired": 3,
+        "families": 2
+      },
+      "native_likelihood": {
+        "passed": 42,
+        "total": 240,
+        "changed_greedy": 157,
+        "individual": 42,
+        "paired": 3,
+        "families": 2
+      },
+      "requirement_gain": {
+        "passed": 18,
+        "total": 240,
+        "changed_greedy": 213,
+        "individual": 18,
+        "paired": 1,
+        "families": 1
+      }
+    },
+    "any_of_nine": 73,
+    "native_rank_comparisons": {
+      "greedy": {
+        "difference_pp": [
+          6.25,
+          2.4999999999999996
+        ],
+        "paired_family95": [
+          [
+            0.4166666666666667,
+            12.916666666666668
+          ],
+          [
+            0.0,
+            6.666666666666666
+          ]
+        ]
+      },
+      "first_sample": {
+        "difference_pp": [
+          7.5,
+          0.0
+        ],
+        "paired_family95": [
+          [
+            1.2500000000000004,
+            14.583333333333334
+          ],
+          [
+            -3.333333333333333,
+            4.166666666666666
+          ]
+        ]
+      }
+    },
+    "interval_description": "Secondary descriptive family bootstrap after the registered selection rules; order is individual, then both rules. Native candidate picks used one question and generated answers. The upper bound uses hidden tests after generation. Ordinary official three-seed scores are separate.",
+    "training_only_selection": {
+      "greedy": {
+        "passed": 0,
+        "total": 160,
+        "changed_greedy": 0
+      },
+      "first_sample": {
+        "passed": 15,
+        "total": 160,
+        "changed_greedy": 160
+      },
+      "native_likelihood": {
+        "passed": 26,
+        "total": 160,
+        "changed_greedy": 107
+      },
+      "requirement_gain": {
+        "passed": 14,
+        "total": 160,
+        "changed_greedy": 143
+      }
+    },
+    "verified_sha256": "129363460e3fe92af291f01ac6c85aed4b515498f6bbd9192a7fb4ac7e3a32b0"
+  },
+  "smaller_public_base_greedy_control": {
+    "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B/tree/8123ea2e9354afb7ffcc6c8641d1b2f5ecf18301",
+    "conversion": "https://huggingface.co/bartowski/Qwen2.5-Coder-0.5B-GGUF/tree/01c1b8072277dfbfd0d051ec95b7a43bb23d2f6a",
+    "upstream_parameters": 494032768,
+    "sha256": "7c7de0659942e2063c1e8418a7ee82fc2e8bb662b2612dc483da08408c4433bf",
+    "format": "F16 GGUF, third-party conversion of public pretrained Base",
+    "settings": {
+      "n_predict": 256,
+      "temperature": 0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_last_n": 1024,
+      "repeat_penalty": 1.2,
+      "seed": 76219071,
+      "cache_prompt": false,
+      "stream": false
+    },
+    "panel": "f0a78389fdfb0322bdbcdbbb6c4b837a3574947340efe6c132d68876e0731b06",
+    "counts": {
+      "WSM_Base": {
+        "individual": 3,
+        "paired": 0,
+        "families": 0
+      },
+      "Q_384": {
+        "individual": 27,
+        "paired": 0,
+        "families": 0
+      },
+      "native": {
+        "individual": 1,
+        "paired": 0,
+        "families": 0
+      },
+      "also_within_wsm_limit": {
+        "individual": 1,
+        "paired": 0,
+        "families": 0
+      }
+    },
+    "denominators": [
+      240,
+      120,
+      20
+    ],
+    "comparisons": {
+      "WSM_Base": {
+        "smaller_minus_own_pp": [
+          -0.8333333333333333,
+          0.0
+        ],
+        "paired_family95": [
+          [
+            -2.9166666666666665,
+            0.8333333333333333
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "Q_384": {
+        "smaller_minus_own_pp": [
+          -10.833333333333332,
+          0.0
+        ],
+        "paired_family95": [
+          [
+            -18.75,
+            -3.75
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "standalone_evidence": "1beec427d6df8b13b17b291554b5f773373e30545c6c058dcd98b8489a890d29",
+    "aligned_comparison": "35e7e7cf066c1cc132a4eeab4d87071f5857f2469593b8fcea697a2f17611b5c",
+    "scope": "Descriptive greedy check on the 240 previously scored original prompts. WSM and Qwen use different pretraining, tokenizers and native inference backends. The separate common WSM-token cap gave the same count for Qwen.",
+    "verified_sha256": "39d38e48b88191403f4a3e805bcced8646f1d04ef55a6352071e258268ab1ec7"
+  },
+  "same_panel_instruction_model_and_code_tokens": {
+    "panel": "f0a78389fdfb0322bdbcdbbb6c4b837a3574947340efe6c132d68876e0731b06",
+    "scope": "Previously published Q twenty-family panel only. The raw continuation is directly paired with the previously measured 0.5B code base and WSM greedy controls. The chat condition uses the checkpoint's own template with the same unmodified question and requests the entire function. Neither condition participates in training or checkpoint selection.",
+    "upstream": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct/tree/ea3f2471cf1b1f0db85067f1ef93848e38e88c25",
+    "conversion": "https://huggingface.co/bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF/tree/69a2c192eed24297fb09a34d8ba948b8624cc3e2",
+    "source_weights": "f9523886352217ded3aeeef552b381af79d568c6d49a4b9e423288cea56b0a44",
+    "f16": "f44732b10856f1137245774806a1ba1d762cd4ae6bd559aabe9e6503cad0b466",
+    "parameters": 494032768,
+    "decoder": {
+      "n_predict": 256,
+      "temperature": 0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_last_n": 1024,
+      "repeat_penalty": 1.2,
+      "seed": 76219071,
+      "cache_prompt": false,
+      "stream": false
+    },
+    "chat_request": "Implement the Python function below according to its docstring. Return the entire function as Python code, without a surrounding explanation or Markdown.",
+    "scoring": "Each input receives one greedy answer with a 256-native-token generation cap. Re-score after a 256-WSM-token cap as well. The raw condition uses the original continuation scorer. In chat, preserve raw executable Python as the primary score, and also report removal of one enclosing Markdown code fence as a separate score. No repair, selection among code blocks or truncation of explanatory prose.",
+    "denominators": [
+      240,
+      120,
+      20
+    ],
+    "order": [
+      "individual",
+      "both_rules",
+      "covered_families"
+    ],
+    "same_output_budget": {
+      "project_base": [
+        3,
+        0,
+        0
+      ],
+      "project_Q": [
+        27,
+        0,
+        0
+      ],
+      "public_base_raw": [
+        1,
+        0,
+        0
+      ],
+      "public_instruct_raw": [
+        12,
+        1,
+        1
+      ],
+      "public_instruct_chat_plain": [
+        0,
+        0,
+        0
+      ],
+      "public_instruct_chat_single_fence": [
+        0,
+        0,
+        0
+      ]
+    },
+    "original_budget_and_format": {
+      "completion": {
+        "native_continuation": {
+          "individual": 12,
+          "paired": 1,
+          "families": 1
+        },
+        "also_within_wsm_limit_continuation": {
+          "individual": 12,
+          "paired": 1,
+          "families": 1
+        }
+      },
+      "chat": {
+        "native_raw_python": {
+          "individual": 0,
+          "paired": 0,
+          "families": 0
+        },
+        "native_one_enclosing_fence": {
+          "individual": 0,
+          "paired": 0,
+          "families": 0
+        },
+        "also_within_wsm_limit_raw_python": {
+          "individual": 0,
+          "paired": 0,
+          "families": 0
+        },
+        "also_within_wsm_limit_one_enclosing_fence": {
+          "individual": 0,
+          "paired": 0,
+          "families": 0
+        }
+      }
+    },
+    "paired_family_differences": {
+      "public_base_raw to public_instruct_raw": {
+        "delta_pp": [
+          4.583333333333334,
+          0.8333333333333334,
+          5.0
+        ],
+        "family95": [
+          [
+            0.4166666666666667,
+            9.583333333333334
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      },
+      "project_Q to public_instruct_raw": {
+        "delta_pp": [
+          -6.25,
+          0.8333333333333334,
+          5.0
+        ],
+        "family95": [
+          [
+            -15.416666666666666,
+            2.0833333333333344
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      },
+      "project_Q to public_instruct_chat_single_fence": {
+        "delta_pp": [
+          -11.25,
+          0.0,
+          0.0
+        ],
+        "family95": [
+          [
+            -19.166666666666664,
+            -4.166666666666667
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "raw_evidence": "86aa4fbd37ab54cb750dc74c1eb923bb994dc5be6bc1a8591cfe780931989ccd",
+    "submissions_reexecuted": 480,
+    "supplied_original_token_choice": {
+      "order": [
+        "individual",
+        "both_requirements",
+        "joint_assignment"
+      ],
+      "denominators": [
+        240,
+        120,
+        120
+      ],
+      "models": {
+        "AO_72": {
+          "counts": [
+            168,
+            48,
+            114
+          ],
+          "tied_tokens": 0,
+          "tied_assignment": 0
+        },
+        "AP_24": {
+          "counts": [
+            168,
+            48,
+            114
+          ],
+          "tied_tokens": 0,
+          "tied_assignment": 0
+        },
+        "AQ_24": {
+          "counts": [
+            169,
+            49,
+            114
+          ],
+          "tied_tokens": 0,
+          "tied_assignment": 0
+        }
+      },
+      "family95": {
+        "AO_72 to AP_24": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "AO_72 to AQ_24": [
+          [
+            0.0,
+            1.25
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "AP_24 to AQ_24": [
+          [
+            0.0,
+            1.25
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "evidence": "208e7816511fb970f0e0752dd0e8555f625bcc1b27230dc41b7d221d7218adb6"
+    },
+    "recount_sha256": "4d737cb986480c764d9ed9035d050c61e6319e4dad95509515f3632f924f01bd"
+  },
+  "small_chat_response_format_recount": {
+    "method": "Take the first opening fence only, as the first nonblank line, with a Python tag, py tag or no tag. First measure only blocks with an actual closing fence. Separately allow all remaining bytes when the answer ends inside that opening block, provided the whole remainder already parses as the requested function. Ignore text following a closed block. Never fix an incomplete line, pick among functions using tests or change indentation. Report both as post hoc format diagnoses on the original native budget.",
+    "registered_after_primary_result": true,
+    "formats": {
+      "at_native_cap": 191,
+      "starts_with_fence": 240,
+      "raw_program": 0,
+      "single_outer_fence_program": 3,
+      "opening_python_or_untagged": 240,
+      "first_block_closed": 107
+    },
+    "denominators": [
+      240,
+      120,
+      20
+    ],
+    "scores": {
+      "first_closed_code_block": {
+        "ready": 107,
+        "metrics": {
+          "individual": 5,
+          "paired": 1,
+          "families": 1
+        }
+      },
+      "first_code_block_allow_parseable_end": {
+        "ready": 182,
+        "metrics": {
+          "individual": 5,
+          "paired": 1,
+          "families": 1
+        }
+      }
+    },
+    "evidence": "a940b2dec31b36d4cb8b3f1f6035f2b6ba5c3e42ed4f8e3cf781ee425a69eb45"
+  },
+  "partial_execution_on_previously_opened_twenty": {
+    "previously_opened": true,
+    "independently_checked_references": 240,
+    "method": "Every saved program is tested on every original input and compared with both typed reference results. The distinguishing subset contains only inputs where the two requirements request different results. Unprofiled programs receive zero successful cases.",
+    "models": {
+      "Q_384": {
+        "programs": 720,
+        "passed": 81,
+        "other_rule_pass": 17,
+        "total": 29352,
+        "correct": 8279,
+        "different": 20340,
+        "correct_different": 4166,
+        "other_different": 612,
+        "failed_within_one": 0,
+        "failed_at_least_eighty_percent": 12,
+        "failed_no_distinguishing_correct": 376,
+        "unprofiled": 4
+      },
+      "AO_72": {
+        "programs": 720,
+        "passed": 61,
+        "other_rule_pass": 25,
+        "total": 29352,
+        "correct": 7979,
+        "different": 20340,
+        "correct_different": 3537,
+        "other_different": 851,
+        "failed_within_one": 0,
+        "failed_at_least_eighty_percent": 11,
+        "failed_no_distinguishing_correct": 416,
+        "unprofiled": 19
+      },
+      "AQ_24": {
+        "programs": 720,
+        "passed": 85,
+        "other_rule_pass": 28,
+        "total": 29352,
+        "correct": 8870,
+        "different": 20340,
+        "correct_different": 4209,
+        "other_different": 918,
+        "failed_within_one": 0,
+        "failed_at_least_eighty_percent": 11,
+        "failed_no_distinguishing_correct": 388,
+        "unprofiled": 19
+      }
+    },
+    "family_comparison_order": [
+      [
+        "correct",
+        "total"
+      ],
+      [
+        "correct_different",
+        "different"
+      ],
+      [
+        "other_different",
+        "different"
+      ]
+    ],
+    "AQ_minus_baseline": {
+      "Q_384": {
+        "change_pp": [
+          2.150243135780341,
+          0.43816604553453437,
+          1.7300944938824034
+        ],
+        "family95": [
+          [
+            -2.3358887455987394,
+            6.443818275591856
+          ],
+          [
+            -4.066969532749434,
+            4.680149348957852
+          ],
+          [
+            -0.07967250075214057,
+            4.98311368852152
+          ]
+        ]
+      },
+      "AO_72": {
+        "change_pp": [
+          2.728058400071005,
+          2.7737202718297023,
+          0.4747412204554305
+        ],
+        "family95": [
+          [
+            -0.5251089582088636,
+            6.680691887915938
+          ],
+          [
+            -0.3943162963260434,
+            6.721286534700862
+          ],
+          [
+            -0.1514802034543787,
+            1.4123995558815234
+          ]
+        ]
+      }
+    },
+    "evidence": "7cfc528f1216a8a1ad124b2ab26d35be4ff1277c0fa35d96c2de5233fd338a8b"
+  },
+  "paired_output_changes_on_previously_opened_twenty": {
+    "fresh": false,
+    "comparison": "Two saved answers to opposite requirements for the same function, matched on indentation, seed and each original input.",
+    "source_sha256": "517c6099ab90bad275bc0c049768fb5456fed556781ad3ad9bae60e947db4ca1",
+    "reference_controls": 240,
+    "models": {
+      "Q_384": {
+        "scheduled_pairs": 360,
+        "scheduled_distinguishing_inputs": 10170,
+        "inputs": 14602,
+        "different": 10118,
+        "both_swapped": 69,
+        "same_value": 777,
+        "other_change": 6016,
+        "undefined": 2547,
+        "own0": 5255,
+        "own1": 3012,
+        "any_change": 6794,
+        "profiled_pairs": 358,
+        "fully_defined_pairs": 265,
+        "identical_valid_all_distinguishing": 24,
+        "at_least_one_changed_value": 261,
+        "same_parsed_bodies": 19,
+        "different_parsed_bodies_but_same_returns_everywhere": 5,
+        "both_required": 709,
+        "at_least_one_jointly_correct": 91,
+        "unprofiled_pairs": 2,
+        "unprofiled_distinguishing_inputs": 52,
+        "jointly_correct_all_distinguishing": 2,
+        "passed_both_programs": 2
+      },
+      "AO_72": {
+        "scheduled_pairs": 360,
+        "scheduled_distinguishing_inputs": 10170,
+        "inputs": 14586,
+        "different": 10091,
+        "both_swapped": 211,
+        "same_value": 533,
+        "other_change": 5383,
+        "undefined": 3321,
+        "own0": 4822,
+        "own1": 3133,
+        "any_change": 6237,
+        "profiled_pairs": 357,
+        "fully_defined_pairs": 232,
+        "identical_valid_all_distinguishing": 8,
+        "at_least_one_changed_value": 255,
+        "different_parsed_bodies_but_same_returns_everywhere": 4,
+        "both_required": 643,
+        "at_least_one_jointly_correct": 85,
+        "unprofiled_pairs": 3,
+        "unprofiled_distinguishing_inputs": 79,
+        "same_parsed_bodies": 4,
+        "jointly_correct_all_distinguishing": 3,
+        "passed_both_programs": 3
+      },
+      "AQ_24": {
+        "scheduled_pairs": 360,
+        "scheduled_distinguishing_inputs": 10170,
+        "inputs": 14518,
+        "different": 10030,
+        "both_swapped": 223,
+        "same_value": 913,
+        "other_change": 5518,
+        "own0": 4927,
+        "own1": 3847,
+        "any_change": 6410,
+        "profiled_pairs": 356,
+        "fully_defined_pairs": 248,
+        "identical_valid_all_distinguishing": 18,
+        "at_least_one_changed_value": 256,
+        "same_parsed_bodies": 10,
+        "different_parsed_bodies_but_same_returns_everywhere": 8,
+        "both_required": 669,
+        "undefined": 2707,
+        "at_least_one_jointly_correct": 85,
+        "unprofiled_pairs": 4,
+        "unprofiled_distinguishing_inputs": 140,
+        "jointly_correct_all_distinguishing": 2,
+        "passed_both_programs": 2
+      }
+    }
+  },
+  "fixed_six_candidate_input_coverage": {
+    "fresh": false,
+    "previous_panel_sha256": "5de55d0c8959ac434be25ed83cbe57bf8ae0c35e2dfb0519716a978017edb9ec",
+    "result_sha256": "79571efb2395ea483e470e34b92bbaad4741f667c2c8bf24bce06139ef4fe871",
+    "reference_controls": 240,
+    "models": {
+      "Q_384": {
+        "original_single": 81,
+        "three_same_indent": {
+          "requests": 240,
+          "whole_candidate": 44,
+          "partially_profiled": 2,
+          "inputwise_covered_observed": 44,
+          "no_whole_but_inputs_covered_observed": 0,
+          "no_whole_but_distinguishing_covered_observed": 0,
+          "certain_at_least_one_input_wrong_in_every_draw": 194,
+          "certain_no_draw_correct_on_any_distinguishing_input": 84,
+          "unresolved_inputwise_coverage": 2
+        },
+        "six_across_indents": {
+          "requests": 120,
+          "whole_candidate": 28,
+          "partially_profiled": 2,
+          "inputwise_covered_observed": 28,
+          "no_whole_but_inputs_covered_observed": 0,
+          "no_whole_but_distinguishing_covered_observed": 0,
+          "certain_at_least_one_input_wrong_in_every_draw": 90,
+          "certain_no_draw_correct_on_any_distinguishing_input": 32,
+          "unresolved_inputwise_coverage": 2
+        },
+        "paired": {
+          "request_pairs": 60,
+          "shared_settings": 1,
+          "any_settings": 4,
+          "original_paired_completions": 2,
+          "families_with_complete_programs_for_both": 2
+        },
+        "profiling_statuses": {
+          "SyntaxError": 2,
+          "Timeout": 2
+        }
+      },
+      "AO_72": {
+        "original_single": 61,
+        "three_same_indent": {
+          "requests": 240,
+          "whole_candidate": 30,
+          "partially_profiled": 2,
+          "inputwise_covered_observed": 30,
+          "no_whole_but_inputs_covered_observed": 0,
+          "no_whole_but_distinguishing_covered_observed": 0,
+          "certain_at_least_one_input_wrong_in_every_draw": 208,
+          "certain_no_draw_correct_on_any_distinguishing_input": 107,
+          "unresolved_inputwise_coverage": 2
+        },
+        "six_across_indents": {
+          "requests": 120,
+          "whole_candidate": 20,
+          "partially_profiled": 2,
+          "inputwise_covered_observed": 20,
+          "no_whole_but_inputs_covered_observed": 0,
+          "no_whole_but_distinguishing_covered_observed": 0,
+          "certain_at_least_one_input_wrong_in_every_draw": 98,
+          "certain_no_draw_correct_on_any_distinguishing_input": 44,
+          "unresolved_inputwise_coverage": 2
+        },
+        "paired": {
+          "request_pairs": 60,
+          "shared_settings": 2,
+          "any_settings": 2,
+          "original_paired_completions": 3,
+          "families_with_complete_programs_for_both": 1
+        },
+        "profiling_statuses": {
+          "SyntaxError": 15,
+          "IndentationError": 1,
+          "Timeout": 3
+        }
+      },
+      "AQ_24": {
+        "original_single": 85,
+        "three_same_indent": {
+          "requests": 240,
+          "whole_candidate": 42,
+          "partially_profiled": 3,
+          "inputwise_covered_observed": 42,
+          "no_whole_but_inputs_covered_observed": 0,
+          "no_whole_but_distinguishing_covered_observed": 0,
+          "certain_at_least_one_input_wrong_in_every_draw": 195,
+          "certain_no_draw_correct_on_any_distinguishing_input": 99,
+          "unresolved_inputwise_coverage": 3
+        },
+        "six_across_indents": {
+          "requests": 120,
+          "whole_candidate": 26,
+          "partially_profiled": 3,
+          "inputwise_covered_observed": 26,
+          "no_whole_but_inputs_covered_observed": 0,
+          "no_whole_but_distinguishing_covered_observed": 0,
+          "certain_at_least_one_input_wrong_in_every_draw": 91,
+          "certain_no_draw_correct_on_any_distinguishing_input": 41,
+          "unresolved_inputwise_coverage": 3
+        },
+        "paired": {
+          "request_pairs": 60,
+          "shared_settings": 1,
+          "any_settings": 5,
+          "original_paired_completions": 2,
+          "families_with_complete_programs_for_both": 2
+        },
+        "profiling_statuses": {
+          "SyntaxError": 15,
+          "Timeout": 4
+        }
+      }
+    }
+  },
+  "near_size_cpu_code_control": {
+    "scope": "Same previously opened Q original-family cohort only. External scores use both indentation boundaries with one native-token greedy output. The separate AQ CPU scores use all distinct requirements at the four-space boundary. Count every original; pair two changing requirements. Quantization, pretraining, template and model architecture differ. Four independent elementary execution controls motivated the second decoding condition. This is a post-selection investigation with no HumanEval or new reserve answers.",
+    "external_model": "deepseek-ai/deepseek-coder-1.3b-instruct",
+    "external_parameters": 1346471936,
+    "project_parameters": 1095845888,
+    "upstream_revision": "e063262dac8366fc1f28a4da0ff3c50ea66259ca",
+    "gguf_sha256": "36eb025121a50ee6d37fe900659393ff8fb5ea34adc0e3c11fc635e07624dcdb",
+    "quantization": "Q8_0",
+    "external_denominators": [
+      240,
+      120,
+      20
+    ],
+    "synthetic_correct_out_of_four": {
+      "1.2": {
+        "completion": 0,
+        "chat": 0
+      },
+      "1.0": {
+        "completion": 4,
+        "chat": 4
+      }
+    },
+    "matching_runtime_detokenizations": 16,
+    "earlier_full_project_greedy_at_1_2": {
+      "Base": [
+        3,
+        0,
+        0
+      ],
+      "Q_384": [
+        27,
+        0,
+        0
+      ]
+    },
+    "external_results": {
+      "1.2": {
+        "completion": {
+          "scores": {
+            "native_continuation": [
+              0,
+              0,
+              0
+            ],
+            "also_within_wsm_limit_continuation": [
+              0,
+              0,
+              0
+            ]
+          },
+          "responses": 240,
+          "native_256_cap": 235,
+          "contains_newline": 65,
+          "exceeds_256_project_tokens": 13
+        },
+        "chat": {
+          "scores": {
+            "native_raw_python": [
+              0,
+              0,
+              0
+            ],
+            "native_one_enclosing_fence": [
+              0,
+              0,
+              0
+            ],
+            "native_first_complete_python_block": [
+              0,
+              0,
+              0
+            ],
+            "also_within_wsm_limit_raw_python": [
+              0,
+              0,
+              0
+            ],
+            "also_within_wsm_limit_one_enclosing_fence": [
+              0,
+              0,
+              0
+            ],
+            "also_within_wsm_limit_first_complete_python_block": [
+              0,
+              0,
+              0
+            ]
+          },
+          "responses": 240,
+          "native_256_cap": 227,
+          "contains_newline": 6,
+          "exceeds_256_project_tokens": 23
+        }
+      },
+      "1.0": {
+        "completion": {
+          "scores": {
+            "native_continuation": [
+              95,
+              32,
+              8
+            ],
+            "also_within_wsm_limit_continuation": [
+              95,
+              32,
+              8
+            ]
+          },
+          "responses": 240,
+          "native_256_cap": 240,
+          "contains_newline": 240,
+          "exceeds_256_project_tokens": 0
+        },
+        "chat": {
+          "scores": {
+            "native_raw_python": [
+              36,
+              15,
+              4
+            ],
+            "native_one_enclosing_fence": [
+              36,
+              15,
+              4
+            ],
+            "native_first_complete_python_block": [
+              61,
+              19,
+              5
+            ],
+            "also_within_wsm_limit_raw_python": [
+              36,
+              15,
+              4
+            ],
+            "also_within_wsm_limit_one_enclosing_fence": [
+              36,
+              15,
+              4
+            ],
+            "also_within_wsm_limit_first_complete_python_block": [
+              61,
+              19,
+              5
+            ]
+          },
+          "responses": 240,
+          "native_256_cap": 119,
+          "contains_newline": 240,
+          "exceeds_256_project_tokens": 0
+        }
+      }
+    },
+    "external_paired_comparisons": {
+      "completion": {
+        "native_continuation": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            95,
+            32,
+            8
+          ],
+          "change_percentage_points": [
+            39.58333333333333,
+            26.666666666666668,
+            40.0
+          ],
+          "paired_family_95_percent": [
+            [
+              23.75,
+              56.249999999999986
+            ],
+            [
+              11.666666666666666,
+              42.500000000000014
+            ],
+            [
+              20.0,
+              60.0
+            ]
+          ]
+        },
+        "also_within_wsm_limit_continuation": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            95,
+            32,
+            8
+          ],
+          "change_percentage_points": [
+            39.58333333333333,
+            26.666666666666668,
+            40.0
+          ],
+          "paired_family_95_percent": [
+            [
+              23.75,
+              56.249999999999986
+            ],
+            [
+              11.666666666666666,
+              42.500000000000014
+            ],
+            [
+              20.0,
+              60.0
+            ]
+          ]
+        }
+      },
+      "chat": {
+        "native_raw_python": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            36,
+            15,
+            4
+          ],
+          "change_percentage_points": [
+            15.0,
+            12.5,
+            20.0
+          ],
+          "paired_family_95_percent": [
+            [
+              3.333333333333333,
+              29.166666666666664
+            ],
+            [
+              0.8333333333333333,
+              26.666666666666668
+            ],
+            [
+              5.0,
+              40.0
+            ]
+          ]
+        },
+        "native_one_enclosing_fence": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            36,
+            15,
+            4
+          ],
+          "change_percentage_points": [
+            15.0,
+            12.5,
+            20.0
+          ],
+          "paired_family_95_percent": [
+            [
+              3.333333333333333,
+              29.166666666666664
+            ],
+            [
+              0.8333333333333333,
+              26.666666666666668
+            ],
+            [
+              5.0,
+              40.0
+            ]
+          ]
+        },
+        "also_within_wsm_limit_raw_python": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            36,
+            15,
+            4
+          ],
+          "change_percentage_points": [
+            15.0,
+            12.5,
+            20.0
+          ],
+          "paired_family_95_percent": [
+            [
+              3.333333333333333,
+              29.166666666666664
+            ],
+            [
+              0.8333333333333333,
+              26.666666666666668
+            ],
+            [
+              5.0,
+              40.0
+            ]
+          ]
+        },
+        "also_within_wsm_limit_one_enclosing_fence": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            36,
+            15,
+            4
+          ],
+          "change_percentage_points": [
+            15.0,
+            12.5,
+            20.0
+          ],
+          "paired_family_95_percent": [
+            [
+              3.333333333333333,
+              29.166666666666664
+            ],
+            [
+              0.8333333333333333,
+              26.666666666666668
+            ],
+            [
+              5.0,
+              40.0
+            ]
+          ]
+        },
+        "native_first_complete_python_block": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            61,
+            19,
+            5
+          ],
+          "change_percentage_points": [
+            25.416666666666668,
+            15.833333333333332,
+            25.0
+          ],
+          "paired_family_95_percent": [
+            [
+              12.5,
+              39.583333333333336
+            ],
+            [
+              5.0,
+              29.166666666666664
+            ],
+            [
+              10.0,
+              45.0
+            ]
+          ]
+        },
+        "also_within_wsm_limit_first_complete_python_block": {
+          "penalty_1_2": [
+            0,
+            0,
+            0
+          ],
+          "penalty_1_0": [
+            61,
+            19,
+            5
+          ],
+          "change_percentage_points": [
+            25.416666666666668,
+            15.833333333333332,
+            25.0
+          ],
+          "paired_family_95_percent": [
+            [
+              12.5,
+              39.583333333333336
+            ],
+            [
+              5.0,
+              29.166666666666664
+            ],
+            [
+              10.0,
+              45.0
+            ]
+          ]
+        }
+      }
+    },
+    "project_cpu_greedy": {
+      "checkpoint": "AQ_24",
+      "weight_sha256": "9ca64c7d1ead6c7147876e6dc1f4c545153e740d02e43d49cb01c5a045ce5aa5",
+      "denominators": [
+        120,
+        60,
+        20
+      ],
+      "scores": {
+        "1.2": [
+          15,
+          0,
+          0
+        ],
+        "1.0": [
+          14,
+          0,
+          0
+        ]
+      },
+      "change_percentage_points": [
+        -0.8333333333333333,
+        0.0,
+        0.0
+      ],
+      "paired_family_95_percent": [
+        [
+          -5.833333333333332,
+          3.333333333333333
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "exact_matches_with_four_archived_gpu_source_outputs": 4,
+      "same_four_execution_results": 4,
+      "first_forty": {
+        "1.2": {
+          "individual": 6,
+          "paired": 0,
+          "families": 0
+        },
+        "1.0": {
+          "individual": 4,
+          "paired": 0,
+          "families": 0
+        }
+      },
+      "other_eighty": {
+        "1.2": {
+          "individual": 9,
+          "paired": 0,
+          "families": 0
+        },
+        "1.0": {
+          "individual": 10,
+          "paired": 0,
+          "families": 0
+        }
+      },
+      "pilot_sha256": "b41c693b2cfedf64b06190eb58af15301bc19dc99342d0c7c2561bba0d2bf9e5",
+      "other_names_sha256": "c84652fe69e1e3be8a22ccb2598ca110af50d30f1eebdd4263800ed0a8bded0c"
+    },
+    "pinned_assets_sha256": "b668a222b6fde3d29e16525148ae7d3a3b9d384121cdc28bb3addc3869109fa5",
+    "synthetic_sha256": "7f53f355dd13d41f5bc33f66166a5940af795d1c72484334f8a6fd2797572661",
+    "prior_public_comparison_sha256": "89b5bd6cb65e6962084f9000fbb154755d3f77c0ea5c35a4c75760f028bba949",
+    "neutral_comparison_sha256": "9e5d5826fa99f78d7229f3b57af73c765b7cf4b2c1f32d6347ee751667e2edef",
+    "recorded": "2026-12-12T00:49:23.169498+08:00",
+    "local_verification_sha256": "a29f0d66e30ede0ef3653bbb4775a1f54dcae4cd49421f83b77c07b131509cae"
+  },
+  "near_size_matched_four_space": {
+    "plan": "df8bd6f86b066933b21f3d6f3df4eec3118fd6e215c5a895e6a44c25b8095730",
+    "all_native_executions_verified": "a29f0d66e30ede0ef3653bbb4775a1f54dcae4cd49421f83b77c07b131509cae",
+    "external": {
+      "1.2": {
+        "completion": {
+          "native_continuation": [
+            0,
+            0,
+            0
+          ],
+          "also_within_wsm_limit_continuation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "chat": {
+          "native_raw_python": [
+            0,
+            0,
+            0
+          ],
+          "native_one_enclosing_fence": [
+            0,
+            0,
+            0
+          ],
+          "also_within_wsm_limit_raw_python": [
+            0,
+            0,
+            0
+          ],
+          "also_within_wsm_limit_one_enclosing_fence": [
+            0,
+            0,
+            0
+          ],
+          "native_first_complete_python_block": [
+            0,
+            0,
+            0
+          ],
+          "also_within_wsm_limit_first_complete_python_block": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "1.0": {
+        "completion": {
+          "native_continuation": [
+            46,
+            15,
+            7
+          ],
+          "also_within_wsm_limit_continuation": [
+            46,
+            15,
+            7
+          ]
+        },
+        "chat": {
+          "native_raw_python": [
+            24,
+            10,
+            4
+          ],
+          "native_one_enclosing_fence": [
+            24,
+            10,
+            4
+          ],
+          "also_within_wsm_limit_raw_python": [
+            24,
+            10,
+            4
+          ],
+          "also_within_wsm_limit_one_enclosing_fence": [
+            24,
+            10,
+            4
+          ],
+          "native_first_complete_python_block": [
+            24,
+            7,
+            4
+          ],
+          "also_within_wsm_limit_first_complete_python_block": [
+            24,
+            7,
+            4
+          ]
+        }
+      }
+    },
+    "AQ_24": {
+      "1.2": [
+        15,
+        0,
+        0
+      ],
+      "1.0": [
+        14,
+        0,
+        0
+      ]
+    },
+    "denominators": [
+      120,
+      60,
+      20
+    ],
+    "recorded": "2026-12-12T00:49:25.681026+08:00",
+    "local_sha256": "a828bf50beba8f412cefa0f51c218b4cf6eab9ad23d3251e59c5634bb17ec330"
+  },
+  "near_size_native_gpu_originals": {
+    "protocol": "92cbc49bbf0100692e78f1ecf6c4873ca5171b5ef694de9dd1d4313d4e9a80a4",
+    "report": "755796946cbfe892653ecba8aaae912a4a9831cda797f2ec82e094e82ccc9d72",
+    "source": "Previously opened twenty original families. Native greedy continuation at penalty 1.0. CPU re-execution of 720 stored GPU outputs.",
+    "denominators": [
+      240,
+      120,
+      20
+    ],
+    "four_space_denominators": [
+      120,
+      60,
+      20
+    ],
+    "stats": {
+      "Base": {
+        "both_indentations": [
+          0,
+          0,
+          0
+        ],
+        "four_space": [
+          0,
+          0,
+          0
+        ],
+        "sha256": "328b973f0ba2d3acd7d2419650532c46dc52c0efe052c566a74c24eac17388e0"
+      },
+      "Q_384": {
+        "both_indentations": [
+          18,
+          0,
+          0
+        ],
+        "four_space": [
+          9,
+          0,
+          0
+        ],
+        "sha256": "45507ba2839394397353a42ff7bf76f45c93056f43030ffcb635dbb71aac0ce2"
+      },
+      "AQ_24": {
+        "both_indentations": [
+          29,
+          1,
+          1
+        ],
+        "four_space": [
+          15,
+          1,
+          1
+        ],
+        "sha256": "9ca64c7d1ead6c7147876e6dc1f4c545153e740d02e43d49cb01c5a045ce5aa5"
+      }
+    },
+    "recorded": "2026-12-14T09:38:59.833968+08:00",
+    "verification_sha256": "88038dbef1016ac4fbd90ca9452c7447f85ce06223275cf6779714356c543a7b"
+  },
+  "aq_original_generation_and_reference_choice": {
+    "eight_draws": {
+      "plan": "c9b38fbceb8d58c34b127836a3cc123a7353b26e9aa8c74078eb61a44d3b73df",
+      "choices": "fff565c01f589f9078bbff0cd19598ac37dc867b9995c2a78ed67990e3a3a4e3",
+      "denominators": [
+        240,
+        120,
+        20
+      ],
+      "draw_results": [
+        {
+          "individual": 29,
+          "paired": 0,
+          "families": 0
+        },
+        {
+          "individual": 23,
+          "paired": 1,
+          "families": 1
+        },
+        {
+          "individual": 26,
+          "paired": 3,
+          "families": 2
+        },
+        {
+          "individual": 22,
+          "paired": 1,
+          "families": 1
+        },
+        {
+          "individual": 16,
+          "paired": 0,
+          "families": 0
+        },
+        {
+          "individual": 21,
+          "paired": 2,
+          "families": 2
+        },
+        {
+          "individual": 20,
+          "paired": 1,
+          "families": 1
+        },
+        {
+          "individual": 20,
+          "paired": 0,
+          "families": 0
+        },
+        {
+          "individual": 19,
+          "paired": 1,
+          "families": 1
+        }
+      ],
+      "methods": {
+        "greedy": {
+          "individual": 29,
+          "paired": 0,
+          "families": 0
+        },
+        "first_sample": {
+          "individual": 23,
+          "paired": 1,
+          "families": 1
+        },
+        "native_likelihood": {
+          "individual": 29,
+          "paired": 2,
+          "families": 1
+        },
+        "requirement_gain": {
+          "individual": 15,
+          "paired": 0,
+          "families": 0
+        }
+      },
+      "cumulative": {
+        "1": {
+          "individual": 23,
+          "paired": 1,
+          "families": 1,
+          "shared_draw_paired": 1,
+          "shared_draw_families": 1
+        },
+        "2": {
+          "individual": 40,
+          "paired": 6,
+          "families": 3,
+          "shared_draw_paired": 4,
+          "shared_draw_families": 3
+        },
+        "4": {
+          "individual": 51,
+          "paired": 11,
+          "families": 4,
+          "shared_draw_paired": 5,
+          "shared_draw_families": 4
+        },
+        "8": {
+          "individual": 69,
+          "paired": 14,
+          "families": 4,
+          "shared_draw_paired": 9,
+          "shared_draw_families": 4
+        }
+      },
+      "prior_q_eight": {
+        "passed_at_least_once": 69,
+        "shared_draw_paired": 9,
+        "shared_draw_families": 5,
+        "different_draw_paired": 17,
+        "different_draw_families": 5
+      },
+      "change_pp": [
+        0.0,
+        -2.5,
+        -5.0
+      ],
+      "paired_family_95_percent": [
+        [
+          -6.249999999999998,
+          5.416666666666665
+        ],
+        [
+          -8.333333333333332,
+          1.6666666666666665
+        ],
+        [
+          -15.0,
+          0.0
+        ]
+      ],
+      "recorded": "2026-12-14T12:27:03.629906+08:00",
+      "evidence_sha256": "d85387eec453023a42eeb89a150125a2ea26162e5257a70309e1d264010d8b17"
+    },
+    "wider_sampling": {
+      "plan": "65b11774fca38c610fcd4a803a51752d6d7a44abb18ca7fc52b3a5ba178b12e1",
+      "denominators": [
+        240,
+        120,
+        20
+      ],
+      "counts": {
+        "8": {
+          "individual": 69,
+          "paired": 14,
+          "families": 4,
+          "shared_draw_paired": 9,
+          "shared_draw_families": 4
+        },
+        "16": {
+          "individual": 88,
+          "paired": 19,
+          "families": 5,
+          "shared_draw_paired": 10,
+          "shared_draw_families": 4
+        },
+        "32": {
+          "individual": 98,
+          "paired": 23,
+          "families": 7,
+          "shared_draw_paired": 14,
+          "shared_draw_families": 5
+        }
+      },
+      "receipts": {
+        "1": "073ee61dea79de6e60393844ff327d42dc45154bc9d14231dbbfed28c0f54195",
+        "2": "a336ddf12a91d0340ed36cc7bb27e1cbd287438e86b3f5cab9e002f17fe33a1d",
+        "3": "b4afaf21d3b08f56eefa54d4251c5d8d13629e31765bd95ed2d5063033df3e94",
+        "4": "1c037a1f46c30609f7ee864004adc1f9f6434a3bf1352163f21d163be9bbd64f",
+        "5": "7db4b8d15f41b13b28b3ab5956788c0d455bed32df826ab7c197c71736e2ac3a",
+        "6": "56785bcd4c57111ce2794f27a81a121c7f958b1ca35025cbd32a33c6eb4483dd",
+        "7": "97b7c979f761cdadc2b9c6badcb361b9b5add4b22ea67555f5b09df92555d1a1",
+        "8": "c81f5d903031af6eb550e78660f71ccee949f71be0c4051b4730674b1417d2b8",
+        "9": "139e480c82218e92f4d68fad1d894fb3cc80e20a497b9033d70d8514ad78aded",
+        "10": "136cccb113929c3e216935f5c6daa1d67976c7c966132aabff331328c910b906",
+        "11": "62130212f34b2860712a5329fb59cbd0ddbc313c2e31483199de4f32c03a89a6",
+        "12": "edddaaad4fbb448c899cf40bf5aebf240bd6fb514ac4c6c66b6bed3b5139d889",
+        "13": "5b2fadd5eb78e25ce8c1278c11f4682666b472e19d9d4949ca4e5597af734af0",
+        "14": "2f27c3480ec2879b28452c68ff92770b5860add920bdd818a1c9706f4ecb37ff",
+        "15": "0d8bd8e731959475021df8425fa69ad2fdaf4b3a0d9e038635d7d58430594c81",
+        "16": "8e83f7add90af3396ce9d51db804753fb4e6242ceb12fc5cdf0991c96e4a5fb0",
+        "17": "65c4b4b944440866527fdb904c2f5880a922fc2656d4a5052d1f3f6130129fae",
+        "18": "b71199510adc106345a7f1e5a879940de0c26291ee65a48b816e65ea1e67b5e0",
+        "19": "6563340bc54d5455d9017ba8fb841bbf5c993bcb795be392b50b9518506945c3",
+        "20": "6906a1c4e3976115944e35f79bd915b9cf6ce85e6c05ad617374545f12c9e046",
+        "21": "46583a6db3c46af2c49efc3985919b524db01e5cfa78d1463684815a55243a06",
+        "22": "c8c64ab95cd70204375bfdae6f559dcbf4dbbb304dc8ad005f095b855a302f9e",
+        "23": "20005ddcbf005125f25fedfb5de2157ff00ba784d1d61123bf7bcf5fdfc9aafd",
+        "24": "a9aac7f52fd36da318a97b61eafff753903f25d9e4bcac4af836c4a648ca096a",
+        "25": "3d8f164a296542c8d9edf909e95a6184987f3bde784bcf518a34e92f7f149c6e",
+        "26": "c3089cabb4eb6a1e0ba87a88b5a5860f792b4a477aa1b5d3346db2d867c72380",
+        "27": "588d8bc352935664406f38743ba8dcc7ad9ab3afb95dc233ac3e95d6c660f6c6",
+        "28": "551e81116c9e0feb3232b753821fa7be9a8b996cab8282bd85d071101dc8beb7",
+        "29": "6d72c62cd4a2501b1eadee6d67597c819ca6b563e214b05b2e5be8b9b5a31bec",
+        "30": "8697a7d90e4eca47a025752df5e0e1cfcbb191fadedc6217db642708a93df83f",
+        "31": "b2295378a49b2fe28def8aed7b038ad51488f6aba4c00b267b2522a6d1dda45c",
+        "32": "569faf32ac30d4b9a5a7845774c32256cb2620a7d42971a25808ac8616381a6e"
+      },
+      "recorded": "2026-12-14T12:36:13.180558+08:00",
+      "evidence_sha256": "a98a92ecd0a7fb2aed8eb70c0b28f5a7a5c31ec6158b0184195751ac6e92991a"
+    },
+    "reference_preference": {
+      "scope": "CPU recount of existing matched preferences on the already opened Q panel. Correct and exchanged reference implementations are supplied in this diagnostic. Official generated scores remain distinct.",
+      "q_receipt": "2f73f3e6710521e5ac2e792ff2d1d4386c9b6c0801e4394c8ed9ac863491d29d",
+      "base_receipt": "ccb4bfe532d481bbbc94aaffa3c9ab2d43c9f9c5a19dcc2342b88157d3e83ba8",
+      "aq_receipt": "6b92fbdb223e373ae105dabded8e0b7f105a72368010f2ab3ccdced68bc3335e",
+      "counts": {
+        "Base": {
+          "contexts": 120,
+          "correct_assignment": 116,
+          "tied_assignment": 0,
+          "both_prefer": 37,
+          "individual_preferences": 155
+        },
+        "Q_384": {
+          "contexts": 120,
+          "correct_assignment": 120,
+          "tied_assignment": 0,
+          "both_prefer": 78,
+          "individual_preferences": 198,
+          "generated_single": 81,
+          "generated_pair": 2
+        },
+        "AQ_24": {
+          "contexts": 120,
+          "correct_assignment": 120,
+          "tied_assignment": 0,
+          "both_prefer": 80,
+          "individual_preferences": 200,
+          "generated_single": 85,
+          "generated_pair": 2
+        }
+      },
+      "Q_to_AQ": {
+        "order": [
+          "correct_assignment",
+          "both_prefer"
+        ],
+        "difference_pp": [
+          0.0,
+          1.6666666666666667
+        ],
+        "family_bootstrap95": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            5.0
+          ]
+        ]
+      },
+      "aq_by_family": {
+        "reserve_030": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 0,
+          "individual_preferences": 6,
+          "generated_single": 7,
+          "generated_pair": 0
+        },
+        "reserve_042": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 0,
+          "individual_preferences": 6,
+          "generated_single": 14,
+          "generated_pair": 0
+        },
+        "reserve_047": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_051": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 0,
+          "individual_preferences": 6,
+          "generated_single": 6,
+          "generated_pair": 0
+        },
+        "reserve_053": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_058": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 0,
+          "individual_preferences": 6,
+          "generated_single": 15,
+          "generated_pair": 0
+        },
+        "reserve_078": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 2,
+          "individual_preferences": 8,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_084": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_095": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_144": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 0,
+          "individual_preferences": 6,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_246": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 18,
+          "generated_pair": 2
+        },
+        "reserve_284": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_307": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_325": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_356": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_425": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_437": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 18,
+          "generated_pair": 0
+        },
+        "reserve_461": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 0,
+          "individual_preferences": 6,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_499": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 0,
+          "generated_pair": 0
+        },
+        "reserve_916": {
+          "contexts": 6,
+          "correct_assignment": 6,
+          "tied_assignment": 0,
+          "both_prefer": 6,
+          "individual_preferences": 12,
+          "generated_single": 7,
+          "generated_pair": 0
+        }
+      },
+      "recorded": "2026-12-14T12:36:59.819776+08:00",
+      "evidence_sha256": "1323d09147239e47a60f84200980295ab668ef9f5ee3f75c8d0b5382722a7462"
+    }
+  },
+  "prospective_self_contained_twenty": {
+    "registered": "2026-12-11T22:06:11.721068+08:00",
+    "frozen": "2026-12-14T14:47:33.654619+08:00",
+    "original_receipt": "630817de7b6275587c856e1e4528449ae65c7c314be7f3021c6cb754df4b0af8",
+    "protocol": "941021a4c5508668a2c76ac8748eee04f5837a4a10cfff1c8a59b8e0b146f1fb",
+    "cohort": "537a63e7d8e24ebba9671bef4ae735765823fc831e5ed11b4dcd300790bfaca4",
+    "decoder": {
+      "max_new": 256,
+      "temperature": 0.2,
+      "top_k": 50,
+      "repetition_penalty": 1.2,
+      "min_p": 0.05
+    },
+    "tested_labels": [
+      "AH_32",
+      "Q_384",
+      "A",
+      "I_576",
+      "mix42",
+      "Base",
+      "AO_72",
+      "AQ_24"
+    ],
+    "denominators": [
+      720,
+      360,
+      20
+    ],
+    "order": [
+      "individual",
+      "both",
+      "families"
+    ],
+    "type_counts": {
+      "P": 5,
+      "R": 5,
+      "W": 5,
+      "N": 5
+    },
+    "independently_reexecuted": 5760,
+    "models": {
+      "AH_32": {
+        "counts": [
+          89,
+          14,
+          2
+        ],
+        "sha256": "9b5b9901cc7d7c286e078e5439ba6e65806f960c04d93453fbe9f32ec79a3a71",
+        "by_seed": {
+          "0": [
+            30,
+            4
+          ],
+          "42": [
+            36,
+            8
+          ],
+          "123": [
+            23,
+            2
+          ]
+        },
+        "case_scores_sha256": "84ca9932cc94761d51bf848f3c0590f3a7b5ce67f954d7be1aac98f83051b311",
+        "failed_both": 285,
+        "no_correct_attempt_in_family": 12
+      },
+      "Q_384": {
+        "counts": [
+          78,
+          17,
+          2
+        ],
+        "sha256": "45507ba2839394397353a42ff7bf76f45c93056f43030ffcb635dbb71aac0ce2",
+        "by_seed": {
+          "0": [
+            24,
+            6
+          ],
+          "42": [
+            24,
+            5
+          ],
+          "123": [
+            30,
+            6
+          ]
+        },
+        "case_scores_sha256": "6c64b461b73abd7fb3ff435c83fbb5b2fe49bd20a353bb8965b1449d2d39bc7b",
+        "failed_both": 299,
+        "no_correct_attempt_in_family": 11
+      },
+      "A": {
+        "counts": [
+          13,
+          0,
+          0
+        ],
+        "sha256": "2e4be529b4940c8ec306b8dce4c308988b241bd8796ff4d1faf60fb7f7e10fc0",
+        "by_seed": {
+          "0": [
+            4,
+            0
+          ],
+          "42": [
+            4,
+            0
+          ],
+          "123": [
+            5,
+            0
+          ]
+        },
+        "case_scores_sha256": "2eab4c6b4c05d900020fe39919fac26c5e011b9864e60a8f6767a72e55a0ccbe",
+        "failed_both": 347,
+        "no_correct_attempt_in_family": 17
+      },
+      "I_576": {
+        "counts": [
+          60,
+          5,
+          2
+        ],
+        "sha256": "32f7cb86d0539e051024222c0b6d2d8427bfbad1d22650cf8a8ad874da79cfa1",
+        "by_seed": {
+          "0": [
+            20,
+            3
+          ],
+          "42": [
+            20,
+            0
+          ],
+          "123": [
+            20,
+            2
+          ]
+        },
+        "case_scores_sha256": "72c3188b4fa6cb12433f4307249b11f27eb86bd2ae3346cf5999b134dfde8de4",
+        "failed_both": 305,
+        "no_correct_attempt_in_family": 12
+      },
+      "mix42": {
+        "counts": [
+          6,
+          1,
+          1
+        ],
+        "sha256": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f",
+        "by_seed": {
+          "0": [
+            2,
+            1
+          ],
+          "42": [
+            4,
+            0
+          ],
+          "123": [
+            0,
+            0
+          ]
+        },
+        "case_scores_sha256": "401566f8a3ead0439e8752f76de9ebd2499c325cff9620b38a7d6d7a9a95d5d3",
+        "failed_both": 355,
+        "no_correct_attempt_in_family": 17
+      },
+      "Base": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "sha256": "328b973f0ba2d3acd7d2419650532c46dc52c0efe052c566a74c24eac17388e0",
+        "by_seed": {
+          "0": [
+            0,
+            0
+          ],
+          "42": [
+            0,
+            0
+          ],
+          "123": [
+            0,
+            0
+          ]
+        },
+        "case_scores_sha256": "6c02d6f7890498ac336725a2a659f362f8db9e574679e9ecfc5a7321528a9986",
+        "failed_both": 360,
+        "no_correct_attempt_in_family": 20
+      },
+      "AO_72": {
+        "counts": [
+          69,
+          4,
+          1
+        ],
+        "sha256": "a0e66be0f9bc717037ed91df149132f085acdd8b7686348be3a5a1ddab639a1a",
+        "by_seed": {
+          "0": [
+            24,
+            2
+          ],
+          "42": [
+            23,
+            0
+          ],
+          "123": [
+            22,
+            2
+          ]
+        },
+        "case_scores_sha256": "4d3b60b3fbb77d3add44c4162d87c84cdb6770e38bbe9dbe1475cb7bcdca09be",
+        "failed_both": 295,
+        "no_correct_attempt_in_family": 11
+      },
+      "AQ_24": {
+        "counts": [
+          73,
+          3,
+          1
+        ],
+        "sha256": "9ca64c7d1ead6c7147876e6dc1f4c545153e740d02e43d49cb01c5a045ce5aa5",
+        "by_seed": {
+          "0": [
+            25,
+            1
+          ],
+          "42": [
+            29,
+            1
+          ],
+          "123": [
+            19,
+            1
+          ]
+        },
+        "case_scores_sha256": "68d0ef25dbce69534a1e83d469bdf08cffe6774c7417cdc8b1f4c7086d8e1071",
+        "failed_both": 290,
+        "no_correct_attempt_in_family": 13
+      }
+    },
+    "aq_differences": {
+      "AH_32": {
+        "change_pp": [
+          -2.222222222222222,
+          -3.0555555555555554,
+          -5.0
+        ],
+        "family_bootstrap95": [
+          [
+            -7.638888888888888,
+            2.2222222222222223
+          ],
+          [
+            -8.055555555555554,
+            0.0
+          ],
+          [
+            -15.0,
+            0.0
+          ]
+        ]
+      },
+      "Q_384": {
+        "change_pp": [
+          -0.6944444444444445,
+          -3.8888888888888893,
+          -5.0
+        ],
+        "family_bootstrap95": [
+          [
+            -5.416666666666667,
+            3.4722222222222223
+          ],
+          [
+            -10.833333333333334,
+            0.0
+          ],
+          [
+            -15.0,
+            0.0
+          ]
+        ]
+      },
+      "A": {
+        "change_pp": [
+          8.333333333333334,
+          0.8333333333333334,
+          5.0
+        ],
+        "family_bootstrap95": [
+          [
+            1.5277777777777777,
+            16.666666666666668
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      },
+      "I_576": {
+        "change_pp": [
+          1.8055555555555558,
+          -0.5555555555555556,
+          -5.0
+        ],
+        "family_bootstrap95": [
+          [
+            -1.8055555555555558,
+            5.416666666666666
+          ],
+          [
+            -2.5,
+            0.8333333333333333
+          ],
+          [
+            -15.0,
+            0.0
+          ]
+        ]
+      },
+      "mix42": {
+        "change_pp": [
+          9.305555555555554,
+          0.5555555555555556,
+          0.0
+        ],
+        "family_bootstrap95": [
+          [
+            2.9166666666666665,
+            17.083333333333332
+          ],
+          [
+            -0.8333333333333333,
+            2.5
+          ],
+          [
+            -15.0,
+            15.0
+          ]
+        ]
+      },
+      "Base": {
+        "change_pp": [
+          10.13888888888889,
+          0.8333333333333334,
+          5.0
+        ],
+        "family_bootstrap95": [
+          [
+            3.6111111111111107,
+            18.194444444444446
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      },
+      "AO_72": {
+        "change_pp": [
+          0.5555555555555556,
+          -0.2777777777777778,
+          0.0
+        ],
+        "family_bootstrap95": [
+          [
+            -1.6666666666666665,
+            2.5000000000000004
+          ],
+          [
+            -0.8333333333333333,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "omitted": {},
+    "context": "This cohort was independently qualified for AH. The complete roster and exclusion rule predate sealing. Each model saw the same 20 original families, three variants, two requirements, two indentations and three seeds. This post-selection comparison does not choose subsequent checkpoints or supply supervision.",
+    "recorded": "2026-12-14T16:35:50.056403+08:00",
+    "summary_sha256": "23b8361841ca0b8cbada359520068a6a24070f6c710002d853dfa0f19cbd1e88"
+  },
+  "opencoder_postlock_fresh_originals": {
+    "registered": "2026-12-14T21:55:00.038721+08:00",
+    "sealed": "2026-12-14T21:50:17.610098+08:00",
+    "plan": "2091b738dc2188ff9153ed9a0c736a433592dac7e2c8211792c14ad11bea4946",
+    "guard": "4ad280edbf9a25152a281db086f67e3326fa7908d1a0f0701b84a86cd6576ccd",
+    "counts": {
+      "AO_72": [
+        23,
+        1,
+        1
+      ],
+      "AH_32": [
+        49,
+        6,
+        2
+      ],
+      "A": [
+        2,
+        0,
+        0
+      ],
+      "I_576": [
+        59,
+        7,
+        1
+      ],
+      "mix42": [
+        0,
+        0,
+        0
+      ],
+      "AQ_24": [
+        30,
+        1,
+        1
+      ],
+      "BH_96": [
+        27,
+        0,
+        0
+      ],
+      "BI_96": [
+        30,
+        0,
+        0
+      ],
+      "BJ_96": [
+        31,
+        1,
+        1
+      ],
+      "BK_96": [
+        31,
+        1,
+        1
+      ],
+      "BL_96": [
+        32,
+        3,
+        1
+      ]
+    },
+    "denominators": [
+      720,
+      360,
+      20
+    ],
+    "order": [
+      "single",
+      "both",
+      "families"
+    ],
+    "family_counts": {
+      "AO_72": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AH_32": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "A": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "I_576": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          17,
+          7,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "mix42": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "AQ_24": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "BH_96": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "BI_96": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "BJ_96": [
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "BK_96": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "BL_96": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "models": {
+      "AO_72": "a0e66be0f9bc717037ed91df149132f085acdd8b7686348be3a5a1ddab639a1a",
+      "AH_32": "9b5b9901cc7d7c286e078e5439ba6e65806f960c04d93453fbe9f32ec79a3a71",
+      "A": "2e4be529b4940c8ec306b8dce4c308988b241bd8796ff4d1faf60fb7f7e10fc0",
+      "I_576": "32f7cb86d0539e051024222c0b6d2d8427bfbad1d22650cf8a8ad874da79cfa1",
+      "mix42": "9ecc6e2d99e81ff0df1655fd714c26e76a556f8b18aa87572adecf9cd0c4f00f",
+      "AQ_24": "9ca64c7d1ead6c7147876e6dc1f4c545153e740d02e43d49cb01c5a045ce5aa5",
+      "BH_96": "9dd057c6efa79c75133f5be74d36bf3e26fc697549ef916fa361cafecc7ea8f9",
+      "BI_96": "7a3dff258f07b8728f0521f7a90eba05fc02d0d0aaa82a8f659159b382f685cf",
+      "BJ_96": "21662d1b854c3350ce163c4b333ba6d734c86c29675fa707a6774b2836da8213",
+      "BK_96": "f5bd5439556d96c5928629716bc2bc9bed7c1afe6ba29de0a7fbe1f35dd5057a",
+      "BL_96": "9689214b2cd781c004726db8ae6c58131ec87707acdf11f32b143d7c877f5334"
+    },
+    "omitted": {},
+    "contrasts": {
+      "BH_96 minus AQ_24": {
+        "diff_pp": [
+          -0.41666666666666663,
+          -0.2777777777777778,
+          -5.0
+        ],
+        "ci95": [
+          [
+            -2.5,
+            1.8055555555555554
+          ],
+          [
+            -0.8333333333333333,
+            0.0
+          ],
+          [
+            -15.0,
+            0.0
+          ]
+        ]
+      },
+      "BI_96 minus AQ_24": {
+        "diff_pp": [
+          0.0,
+          -0.2777777777777778,
+          -5.0
+        ],
+        "ci95": [
+          [
+            -1.6666666666666665,
+            1.6666666666666665
+          ],
+          [
+            -0.8333333333333333,
+            0.0
+          ],
+          [
+            -15.0,
+            0.0
+          ]
+        ]
+      },
+      "BJ_96 minus AQ_24": {
+        "diff_pp": [
+          0.13888888888888892,
+          0.0,
+          0.0
+        ],
+        "ci95": [
+          [
+            -2.2222222222222223,
+            2.6388888888888893
+          ],
+          [
+            -0.8333333333333333,
+            0.8333333333333333
+          ],
+          [
+            -15.0,
+            15.0
+          ]
+        ]
+      },
+      "BK_96 minus AQ_24": {
+        "diff_pp": [
+          0.13888888888888892,
+          0.0,
+          0.0
+        ],
+        "ci95": [
+          [
+            -1.6666666666666667,
+            2.0833333333333335
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "BL_96 minus AQ_24": {
+        "diff_pp": [
+          0.2777777777777776,
+          0.5555555555555556,
+          0.0
+        ],
+        "ci95": [
+          [
+            -2.6388888888888893,
+            3.3333333333333335
+          ],
+          [
+            0.0,
+            1.6666666666666665
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "AQ_24 minus BH_96": {
+        "diff_pp": [
+          0.41666666666666663,
+          0.2777777777777778,
+          5.0
+        ],
+        "ci95": [
+          [
+            -1.8055555555555554,
+            2.5
+          ],
+          [
+            0.0,
+            0.8333333333333333
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      },
+      "BI_96 minus BH_96": {
+        "diff_pp": [
+          0.41666666666666663,
+          0.0,
+          0.0
+        ],
+        "ci95": [
+          [
+            -0.5555555555555556,
+            1.6666666666666667
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "BJ_96 minus BH_96": {
+        "diff_pp": [
+          0.5555555555555556,
+          0.2777777777777778,
+          5.0
+        ],
+        "ci95": [
+          [
+            -2.2222222222222223,
+            3.75
+          ],
+          [
+            0.0,
+            0.8333333333333333
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      },
+      "BK_96 minus BH_96": {
+        "diff_pp": [
+          0.5555555555555556,
+          0.2777777777777778,
+          5.0
+        ],
+        "ci95": [
+          [
+            -0.9722222222222221,
+            2.3611111111111107
+          ],
+          [
+            0.0,
+            0.8333333333333333
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      },
+      "BL_96 minus BH_96": {
+        "diff_pp": [
+          0.6944444444444444,
+          0.8333333333333334,
+          5.0
+        ],
+        "ci95": [
+          [
+            -1.3888888888888888,
+            3.6111111111111107
+          ],
+          [
+            0.0,
+            2.5
+          ],
+          [
+            0.0,
+            15.0
+          ]
+        ]
+      }
+    },
+    "reexecuted": 7920,
+    "scope": "The primary AO panel was sealed before registering this supplemental comparison and remains unexamined. All six additional checkpoints were trained before the freeze, and their development choices were locked before any original assessment. Run AO and its four controls under the original protocol first. Prespecify the same 720 outputs per supplemental model. Check opaque behavior fingerprints before generating any supplemental output. Exclude a whole arm on overlap. The matched BH/BI source index conservatively covers both selections. Re-execute all outputs and report 20-family paired percentile intervals. No changes to any selection, data or public score.",
+    "recorded": "2026-12-14T23:49:12.360981+08:00",
+    "local_receipt": "d66fa3d82c5b937fb9c8e27f4dcc2ddd78d866a3e48e66174788a1db1af238c5"
+  }
+}
