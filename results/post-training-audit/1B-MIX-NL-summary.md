@@ -1,8 +1,8 @@
-# 混比臂 NL（指令）栏 人工评审汇总
+# 混比臂 NL（指令）栏逐条评分汇总
 
-评审人：Hermes subagent｜评审日期：2026-10-14｜口径：2=完全正确，1=结构对/细节错（含符号未定义、函数名不符、漏边界），0=错误或冒充实现
+2026-10-14｜逐条评分规则为 2=完全正确，1=结构对/细节错（含符号未定义、函数名不符、漏边界），0=错误或冒充实现
 数据：`nl_eval_generations.jsonl` 中 `SFT1B-mix42-*` 110 条（2 checkpoint × 11 题 × 5 seed），逐条打分见 `MIX-NL.jsonl`（含 `reason` / `script_passed` / `uncertain` / `verdict`）
-对照：`NL-5SEED-A.jsonl` + `NL-5SEED-B.jsonl` 共 495 条人工分，按 `(model, name|task, seed)` 归一化 join；底座 `BASE1B-*` 未重评
+对照：`NL-5SEED-A.jsonl` + `NL-5SEED-B.jsonl` 共 495 条逐条评分，按 `(model, name|task, seed)` 归一化 join；底座 `BASE1B-*` 未重评
 覆盖：110/110 全部评完（无未评条目）
 
 ---
@@ -61,16 +61,16 @@
 
 重点题：`sum_list` 混比全对、金标准丢 1 分（混比小胜）；`quicksort` 混比明显优于金标准（金标准 best_val 只拿 5/10）；`factorial` 两臂几乎同分（都吃函数名不符的 1 分），差异不构成优势。
 
-## ⑤ 脚本 `passed` vs 人工分 分歧表
+## ⑤ 脚本 `passed` vs 逐条评分 分歧表
 
 | 类型 | 条目 | 说明 |
 |---|---|---|
-| **false_pass（脚本过、人工判错）** | `SFT1B-mix42-merged-final` / is_prime / seed 42 与 2024（2 条，均判 1 分） | `is_prime(4)` 返 True；官方测试集只含 2/17/15/1，偶数合数盲区未覆盖 |
-| false_fail（脚本错、人工判对） | 0 条 | — |
-| agree | 108 条 | 其中 8 条「脚本失败 + 人工 1 分」（merge 未定义、双指针 1-based、丢重复元素） |
+| **false_pass（脚本过、评审判错）** | `SFT1B-mix42-merged-final` / is_prime / seed 42 与 2024（2 条，均判 1 分） | `is_prime(4)` 返 True；官方测试集只含 2/17/15/1，偶数合数盲区未覆盖 |
+| false_fail（脚本错、评审判对） | 0 条 | — |
+| agree | 108 条 | 其中 8 条「脚本失败 + 评审 1 分」（merge 未定义、双指针 1-based、丢重复元素） |
 
-- 混比臂脚本通过率 **80.0%**（88/110），人工满分率 **78.2%**（86/110）→ 脚本口径向乐观偏 ~1.8 个百分点。
-- 对照：同一栏金标准 `s42-merged-final` 脚本 42/55、人工 42/55；`s42-merged-best_val` 脚本 43/55、人工 43/55（历史评审近似无偏）。故本次 2 条 false_pass 是评测集覆盖不足，不是评分口径偏移。
+- 混比臂脚本通过率 **80.0%**（88/110），评审满分率 **78.2%**（86/110）→ 脚本口径向乐观偏 ~1.8 个百分点。
+- 对照：同一栏金标准 `s42-merged-final` 脚本 42/55、评审 42/55；`s42-merged-best_val` 脚本 43/55、评审 43/55（历史评审近似无偏）。故本次 2 条 false_pass 是评测集覆盖不足，不是评分口径偏移。
 - `uncertain: true` 仅 1 条（`mix42-merged-best_val` / two_sum / seed 123，循环条件为 `(current_sum - target) in {0, n}` 的胡话式双指针，1 分与 0 分之间可争，按「骨架可辨」判 1）。
 
 ---

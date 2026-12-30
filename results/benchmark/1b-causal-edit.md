@@ -4,6 +4,8 @@ December 20–21, 2026 · [Aggregate measurements](1b-causal-edit.json) · [Earl
 
 Changing one output row in `voice` raised execution passes from **10 to 17 of 96** on held-out combinations of computation and filtering rules. The gain depended on wording. On 196 independently written requests the count stayed at 19. A larger edit to a second model hurt performance on familiar project tasks. Neither edited model was evaluated on HumanEval.
 
+The project author requested controlled tests to locate the layers that influence solution strategy before editing copies of the models. Codex designed and implemented the interventions, fitted the edits, ran the comparisons and verified the exported weights.
+
 ## The failure
 
 Two English descriptions of the same 64 rules gave `voice` 38 passes with wording A and four with B. Both used `transform_batch(items)`. In one problem, each integer gains 14 points. The function must return the resulting scores of at least 20. Given `[6]`, it should return `[20]`.

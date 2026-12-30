@@ -10,7 +10,7 @@ I pretrained the 435M base on about 31B tokens of filtered Python. For post-trai
 
 Everything below ran on a single RTX 5090 (32 GB). Training runs were 12 minutes to 2 hours each; ~1.9 TB of intermediate checkpoints were produced and archived.
 
-One thing about how the work was organised, because it shaped the results. The implementation — training harness, data pipeline, evaluation harness, most scripts — was developed with AI assistance. Every finding below is backed by a reproducible artefact rather than a summary: the two most valuable ones (a silent bug in the weight-interpolation code, and a "champion" model that did not generalise) surfaced only after re-running the code that produced them.
+Rerunning the comparisons exposed a bug in weight interpolation. Testing the tuning-set leader on additional functions also changed the release selection. The [generation index](results/RAW-INDEX.md) links each run to its saved outputs.
 
 ## 2. Before optimising anything, the measurement had to be fixed
 

@@ -8,7 +8,7 @@ These files record how the 435M and 1B checkpoints handled eleven short Python t
 | 1 | Correct approach with a material error, such as dropping a pivot, mishandling an edge case or omitting an import |
 | 0 | Incorrect approach, unrelated code or an empty function |
 
-The 13 JSONL files contain 2,475 scored rows across the two model sizes. Each row includes a reason, and the `script_passed` field records the separate execution result. Review was AI-assisted. The mix42 instruction report names a Hermes subagent as reviewer, and the 1B signature audit identifies two agent reviewers assigned different seeds. Files marked A and B cover seeds `0, 42, 123` and `999, 2024` respectively. [Instruction review](1B-MIX-NL-summary.md) · [Signature review](1B-SIG-5SEED-A-summary.md)
+The 13 JSONL files contain 2,475 scored rows across the two model sizes. Rubric scores include model judgments. Each row includes a reason, and the `script_passed` field records the separate execution result. Files marked A and B cover seeds `0, 42, 123` and `999, 2024` respectively. [Instruction review](1B-MIX-NL-summary.md) · [Signature review](1B-SIG-5SEED-A-summary.md)
 
 ## 1B results
 

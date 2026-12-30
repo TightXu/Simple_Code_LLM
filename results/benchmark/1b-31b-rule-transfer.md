@@ -1,8 +1,8 @@
 # Does a Python prompt make the problem easier?
 
-On December 17, 2026, I asked why our 1B model passed 31 HumanEval problems yet struggled with new instructions under a shared function signature. Twenty-nine of those 31 successes were on problems with `>>>` in the prompt. I wanted to separate three explanations. Did the model use the examples, did it recognize that particular marker, or were those tasks easier for this model to begin with?
+On December 17, 2026, the 1B checkpoint CN had passed 31 HumanEval problems, 29 of them on prompts containing `>>>`. The controls tested how much of the gap came from the examples themselves, the marker syntax and differences in task difficulty.
 
-An AI assistant implemented the controls, audited the results, and ran the training comparisons locally. The experiments started from the previously selected CN checkpoint at step 80. They kept the same 1,095,845,888 parameters, tokenizer and 30,977,679,360-token pretraining run. The original weights and data stayed intact.
+All 11 training variants started from CN at step 80. They shared the same 1,095,845,888 parameters, tokenizer and 30,977,679,360-token pretraining run. The original weights and data stayed intact.
 
 ## Start with the same problem
 

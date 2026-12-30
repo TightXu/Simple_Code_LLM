@@ -1,6 +1,6 @@
 # What changed with the 1B base and its pretraining held fixed?
 
-On December 15–16, 2026, we tested 38 more post-training runs. I set the goal of improving accuracy on new Python tasks while keeping the 1,095,845,888 parameters and the original 30,977,679,360-token pretraining run fixed. I asked AI assistants to choose and run the comparisons, verify the training examples and check the scores. Each run used gradient-based learning on a separate copy. The released weights and source training data stayed intact.
+The December 15–16, 2026 study compared 38 post-training runs on new Python tasks. All runs shared the same 1,095,845,888-parameter architecture and 30,977,679,360-token pretraining run. Each used gradient-based updates on a separate copy, leaving the released weights and source training data intact.
 
 CN reached 35/55 on the project tasks and 31/164 on HumanEval, giving 66/219. The same checkpoint passed both requirements in just 4 of 360 trials on 20 new families. The two results measure different aspects of writing code from a specification.
 

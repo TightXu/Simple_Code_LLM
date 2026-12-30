@@ -266,7 +266,7 @@ Every design decision in this report maps to a specific v1 failure, and the v1 p
 
 The 1,095,845,888-parameter model has 20 layers, width 2,048, 16 heads and feed-forward width 5,120. It reused the 435M v2 tokenizer and packed Python corpus for a new FP8 pretraining run. The 1B export is an equal average of the last 21 checkpoints. Its source metadata records step 630,000 and 30,977,679,360 tokens. The training log recorded validation loss 1.160929 at that step. [1B training log](results/1b-training-log.csv)
 
-**The evaluation.** Each column contains 11 tasks at five generation seeds, scored 0, 1 or 2 per output. The review was AI-assisted. For example, the mix42 instruction report names a Hermes subagent as reviewer. The separately recorded `script_passed` field measures execution. [Review protocol and samples](results/post-training-audit/README.md)
+**The evaluation.** Each column covers 11 tasks at five generation seeds, with 0, 1 or 2 rubric points per output. The separate `script_passed` field records whether the generated program passed its tests. [Review protocol and samples](results/post-training-audit/README.md)
 
 The 435M base checkpoints span 39 rubric points on signatures (57, 40 and 18). Their six G9 fine-tuned variants span 9 points (79–88). The relative ranking of base checkpoints varied with the task format and generation seed.
 

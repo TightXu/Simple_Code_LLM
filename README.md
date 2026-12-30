@@ -80,6 +80,4 @@ The original runs used Windows, Python 3.12 and CUDA-enabled PyTorch. Start with
 
 ![Training and validation loss over the 1B pretraining run, with the learning-rate cooldown shaded](results/loss_curve_1b.png)
 
-The project author set the experiment goals, chose comparisons and reviewed results. AI assistants helped implement the training pipeline, run experiments and check outputs.
-
 See the [data and licensing notes](data/README.md) and [OpenAI HumanEval license](ablation/LICENSE-HumanEval.txt). Some [archived samples](results/benchmark/README.md#where-the-numbers-came-from) omit generated text after the grading boundary for privacy.
