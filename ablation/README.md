@@ -59,7 +59,9 @@ Recursion emerges between 10B and 31B. That matches a finding from the 353M firs
 |---|---|---|---|
 | Val loss | 1.71 | 1.91 | **−0.20** |
 
-#### @18B comparison (2026-09-10)
+#### @18B comparison (report dated 2026-09-10)
+
+The filtered checkpoint came from the August v2 run. The weak-filter run reached its comparison checkpoint in September. The date identifies the report, not the start of either training run.
 
 The matched evaluation uses filtered v2 at step 375,000 (18.004B tokens) and the weak-filter run at step 380,000 (18.002B). They share the 435M architecture and validation set. The weak-filter checkpoint had reread about 5.97B tokens and used a different source mix.
 
@@ -74,7 +76,7 @@ The filtered run had lower validation loss at 72 of 73 matched points. The mean 
 
 > Detailed analysis in **[`ABLATION_REPORT.md`](ABLATION_REPORT.md)** (matched-scale report: design, token-aligned val, failure modes, HumanEval, threats to validity).
 
-#### What the 18B evaluation actually measured (human review of generations, 5 algorithms × 10 seeds)
+#### What the 18B evaluation actually measured (review of generations, 5 algorithms × 10 seeds)
 
 | Failure pattern | no-filter @18B | filtered v2 @18B | Interpretation |
 |---|---|---|---|
@@ -86,7 +88,7 @@ The filtered run had lower validation loss at 72 of 73 matched points. The mean 
 
 At 31B the merged v2 scored 66/100 on a different ten-task rubric. The two protocols measure different outputs and have different denominators.
 
-#### HumanEval (docstring-style prompts, 163 scored problems × 10 seeds × 2 models = 3,260 generations, 2026-09-10)
+#### HumanEval (docstring-style prompts, 163 scored problems × 10 seeds × 2 models = 3,260 generations, September report)
 
 | Model | pass | human-reviewed |
 |---|---|---|
@@ -110,7 +112,7 @@ The LR-schedule row is unchanged (no run performed or scheduled).
 ## Evaluation methodology (a result in itself; see DESIGN.md §8.3)
 
 1. An implementation that calls `arr.sort()` and then returns the sorted list can pass output tests without implementing quicksort. The later checks inspect the implementation as well.
-2. **Script pass-rates false-negative**: tab/space mixing (TabError) kills logically-correct code. Human review is primary.
+2. **Review and execution answer different questions.** A tab/space mix can cause a `TabError` even if the algorithm looks correct. Historical review labels do not establish who assigned each grade.
 3. **HumanEval prompts.** Base generations often continued a docstring with comments. In the 18B dated comparison above, the filtered checkpoint solved `HumanEval/30` on four seeds. The project algorithm tasks use a separate prompt format.
 4. **Batch generation OOMs**: per-sample generation (~1 GB peak) beats batched attention-mask generation (5× estimated peak).
 

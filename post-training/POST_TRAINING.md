@@ -2,7 +2,7 @@
 
 *September 2026 experiment log for 435M v2, about 30 runs on one RTX 5090. The October 1B comparisons use a different task protocol. [October review](../results/post-training-audit/README.md)*
 
-> In this repo: the project overview is in [`../README.md`](../README.md), pretraining design decisions are in [`../DESIGN.md`](../DESIGN.md), bug stories in [`../CHALLENGES.md`](../CHALLENGES.md). The scripts that produced everything below are in [`scripts/`](scripts/), and every raw output is in [`results/`](results/) — indexed by model and line range in [`results/RAW-INDEX.md`](results/RAW-INDEX.md).
+> [Pretraining](../DESIGN.md) · [Failure analysis](../CHALLENGES.md) · [Historical scripts and dependencies](README.md#historical-scripts) · [Saved outputs by protocol and line range](results/RAW-INDEX.md)
 
 ## 1. Context
 
@@ -16,13 +16,13 @@ Rerunning the comparisons exposed a bug in weight interpolation. Testing the tun
 
 Three problems made the first few weeks of comparisons meaningless.
 
-**Single runs are not comparable.** Same data, same hyperparameters, only the random seed changed: pass rates ranged from 65% to 82%. Any two runs can differ by 6 points with no real difference in quality. (The 65% to 82% range is the spread across the whole seed sweep; the ±6 points quoted in the README is the typical gap between any two runs, not the full spread.) Every early claim of the form "model A beats model B by 3 points" was noise.
+**Training seeds and generation seeds answer different questions.** The same G9 recipe produced different tuning scores across training seeds. Each run supplied its own best validation checkpoint. With only one run per recipe, a small lead could reflect the training seed or the selected step.
 
 **Validation loss does not select models.** This came up three separate times, twice in controlled comparisons where the checkpoint with the *better* validation loss was worse on tasks — once by 17 points, from the same training run, on the same data. Loss on a per-arm validation set is also not comparable across arms, since each arm's validation set comes from its own data distribution. Model selection has to be execution-based.
 
-**The metric itself was contaminated.** The signature-column score was partly measuring output discipline rather than correctness. Correct implementations were marked wrong for printing a usage example after the function, or for sorting a list in place and returning `None` instead of a new list. A hand audit of raw generations showed that on one task, three models had all written a correct merge sort; the only difference was whether they appended `return arr` or an example — 19/20, 4/20 and 0/20 pass rates from that alone.
+**Execution and review disagreed.** A strict check can reject a sort that mutates its input and returns `None`. An appended example can also break execution. Three merge-sort runs had strict counts of 19/20, 4/20 and 0/20 despite similar sorting logic. The lenient check accepts the in-place convention.
 
-The fix was a protocol, not a patch: 20 attempts per task per prompt style (which cuts the uncertainty on a comparison from ±7 points to ±1.7), per-sample hand audits of raw output, a second "lenient" metric reported alongside the strict one (allowing in-place mutation conventions), and a task set that was held out of all selection. Fixing the metric changed more conclusions than any recipe change did, and it made the numbers worse.
+The later tuning comparison used 20 generation seeds per task and prompt style. The [raw index](results/RAW-INDEX.md) separates these from earlier five-seed runs. The release comparison used 12 additional functions after the seven candidates were fixed. Strict execution, lenient execution and rubric review are separate measurements.
 
 ## 3. What was tried
 
@@ -41,13 +41,13 @@ A note on #7: the first pass at it was wrong in a way that produced plausible nu
 
 ## 4. The trap: a champion that did not generalise
 
-By this point one model led the board: 81.6% (mean pass rate across both prompt styles, 20 attempts per task), well clear of the field. The plan was to ship it.
+On the 11 tuning functions, G9 training seed 45 led with 162 signature and 197 instruction passes (359/440, 81.6%). Seed 46 scored 130 and 199 (329/440, 74.8%). Each style used generation seeds 0–19. [Tuning records](results/RAW-INDEX.md#tuning-tasks--20-seeds)
 
-Before choosing the release I evaluated seven candidates on 12 new tasks. Reference implementations passed all 12 under the strict metric. Two in-place implementations also checked that the lenient metric accepted answers using the alternative return convention.
+The seven candidates were fixed before testing 12 new functions with ten generation seeds per style. These results selected the release, so they cannot independently estimate its performance after selection. Reference solutions passed all 12 strict checks. Two in-place implementations also tested the lenient convention.
 
-The tuning-set leader passed 134/240 strict attempts (55.8%), the lowest of the seven candidates. G9 seed 46 passed 155/240 (64.6%), the highest. Each candidate had 12 tasks × 10 seeds × 2 prompt formats. The historical `heldout_summary.json` multiplies the pass fraction by 110. The percentages here divide the per-task strict counts by 240 and multiply by 100. [Per-task counts](results/tables/heldout_results.json)
+Seed 45 passed 54 + 80 = 134/240 strict attempts (55.8%), the lowest total of the seven. Seed 46 led with 54 + 101 = 155/240 (64.6%), two ahead of seed 42. The historical [summary](results/tables/heldout_summary.json) scales the fraction to 110 points. For a percentage, divide the [strict counts](results/tables/heldout_results.json) by 240 and multiply by 100.
 
-The explanation is mundane and worth stating plainly: the "champion" had been selected on a fixed set of 11 tasks over many rounds of comparison. Part of its advantage was a stable formatting habit that happened to match what those tasks rewarded — and that habit paid nothing on new tasks. This is the standard failure mode of selecting on the same set repeatedly, and it produced the single largest correction in the project: a 26-point swing between the leaderboard and an honest evaluation.
+The order reversed on a different set of functions. Repeated selection on the same 11 functions makes that lead hard to interpret. This comparison cannot isolate the effect of formatting or establish a reliable two-attempt advantage over seed 42.
 
 ## 5. What ships, and why
 
@@ -60,7 +60,7 @@ The two 435M downloads contain the pretrained and instruction-tuned weights. [43
 Three caveats apply to every number above.
 
 1. **The benchmark is 23 short algorithmic tasks.** That is a proxy for "writes small functions correctly"; it says nothing about debugging, library use, or multi-file changes. Every number here is bounded by that.
-2. **Training seeds mattered in this 435M sweep.** The observed variation of roughly six points exceeded several three-point recipe differences. The released model comes from one training seed.
+2. **Training seeds mattered in this 435M sweep.** Seeds 45 and 46 differed by 6.8 percentage points on the 11 tuning functions, more than several recipe differences. The released model comes from one training seed.
 3. The 12 held-out tasks informed which of seven candidates to release. Results outside those tasks require another independent evaluation.
 
 ## 7. Follow-up experiments

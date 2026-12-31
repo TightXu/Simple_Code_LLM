@@ -11,7 +11,17 @@
   "passed": 6,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_cross_generations.jsonl",
@@ -25,7 +35,17 @@
   "passed": 5,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_cross_generations.jsonl",
@@ -39,7 +59,17 @@
   "passed": 4,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_sft_generations.jsonl",
@@ -53,7 +83,38 @@
   "passed": 129,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": "generations/generations_noise20_g9x5_sig.jsonl",
+  "same_segment_as": {
+   "file": "generations/generations_noise20_g9x5_sig.jsonl",
+   "lines": [
+    1,
+    220
+   ]
+  }
  },
  {
   "file": "generations/eval_sft_generations_6models.jsonl",
@@ -67,7 +128,17 @@
   "passed": 22,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_sft_generations_6models.jsonl",
@@ -81,7 +152,17 @@
   "passed": 28,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_sft_generations_6models.jsonl",
@@ -95,7 +176,17 @@
   "passed": 23,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_sft_generations_6models.jsonl",
@@ -109,7 +200,23 @@
   "passed": 4,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": {
+   "file": "generations/eval_cross_generations.jsonl",
+   "lines": [
+    111,
+    165
+   ]
+  }
  },
  {
   "file": "generations/eval_sft_generations_6models.jsonl",
@@ -123,7 +230,17 @@
   "passed": 24,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_sft_generations_6models.jsonl",
@@ -137,7 +254,17 @@
   "passed": 23,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/eval_sft_generations_a4final.jsonl",
@@ -151,7 +278,17 @@
   "passed": 33,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a5_nl.jsonl",
@@ -165,7 +302,17 @@
   "passed": 6,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a5_nl.jsonl",
@@ -179,7 +326,17 @@
   "passed": 27,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a5_sig.jsonl",
@@ -193,7 +350,17 @@
   "passed": 24,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a5_sig.jsonl",
@@ -207,7 +374,17 @@
   "passed": 33,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a6_nl.jsonl",
@@ -221,7 +398,17 @@
   "passed": 5,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a6_nl.jsonl",
@@ -235,7 +422,17 @@
   "passed": 25,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a6_sig.jsonl",
@@ -249,7 +446,17 @@
   "passed": 21,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a6_sig.jsonl",
@@ -263,7 +470,17 @@
   "passed": 27,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a7_nl.jsonl",
@@ -277,7 +494,17 @@
   "passed": 34,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a7_nl.jsonl",
@@ -291,7 +518,17 @@
   "passed": 28,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a7_sig.jsonl",
@@ -305,7 +542,17 @@
   "passed": 25,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a7_sig.jsonl",
@@ -319,7 +566,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a8_nl.jsonl",
@@ -333,7 +590,17 @@
   "passed": 39,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a8_nl.jsonl",
@@ -347,7 +614,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a8_sig.jsonl",
@@ -361,7 +638,17 @@
   "passed": 22,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a8_sig.jsonl",
@@ -375,7 +662,17 @@
   "passed": 27,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a9_nl.jsonl",
@@ -389,7 +686,17 @@
   "passed": 35,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a9_nl.jsonl",
@@ -403,7 +710,17 @@
   "passed": 24,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a9_sig.jsonl",
@@ -417,7 +734,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_a9_sig.jsonl",
@@ -431,7 +758,17 @@
   "passed": 19,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g10_nl.jsonl",
@@ -445,7 +782,17 @@
   "passed": 46,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g10_nl.jsonl",
@@ -459,7 +806,17 @@
   "passed": 47,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g10_sig.jsonl",
@@ -473,7 +830,17 @@
   "passed": 26,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g10_sig.jsonl",
@@ -487,7 +854,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g1_nl.jsonl",
@@ -501,7 +878,17 @@
   "passed": 43,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g1_nl.jsonl",
@@ -515,7 +902,17 @@
   "passed": 41,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g1_sig.jsonl",
@@ -529,7 +926,17 @@
   "passed": 13,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g1_sig.jsonl",
@@ -543,7 +950,17 @@
   "passed": 11,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g2_nl.jsonl",
@@ -557,7 +974,17 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g2_nl.jsonl",
@@ -571,7 +998,17 @@
   "passed": 35,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g2_sig.jsonl",
@@ -585,7 +1022,17 @@
   "passed": 8,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g2_sig.jsonl",
@@ -599,7 +1046,17 @@
   "passed": 22,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g3_nl.jsonl",
@@ -613,7 +1070,17 @@
   "passed": 40,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g3_nl.jsonl",
@@ -627,7 +1094,17 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g3_sig.jsonl",
@@ -641,7 +1118,17 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g3_sig.jsonl",
@@ -655,7 +1142,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g4_nl.jsonl",
@@ -669,7 +1166,17 @@
   "passed": 33,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g4_nl.jsonl",
@@ -683,7 +1190,17 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g4_sig.jsonl",
@@ -697,7 +1214,17 @@
   "passed": 19,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g4_sig.jsonl",
@@ -711,7 +1238,17 @@
   "passed": 18,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5_nl.jsonl",
@@ -725,7 +1262,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5_nl.jsonl",
@@ -739,7 +1286,17 @@
   "passed": 43,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5_sig.jsonl",
@@ -753,7 +1310,17 @@
   "passed": 30,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5_sig.jsonl",
@@ -767,7 +1334,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s43_nl.jsonl",
@@ -781,7 +1358,17 @@
   "passed": 34,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s43_nl.jsonl",
@@ -795,7 +1382,17 @@
   "passed": 41,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s43_sig.jsonl",
@@ -809,7 +1406,17 @@
   "passed": 28,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s43_sig.jsonl",
@@ -823,7 +1430,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s44_nl.jsonl",
@@ -837,7 +1454,17 @@
   "passed": 35,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s44_nl.jsonl",
@@ -851,7 +1478,17 @@
   "passed": 42,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s44_sig.jsonl",
@@ -865,7 +1502,17 @@
   "passed": 26,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g5s44_sig.jsonl",
@@ -879,7 +1526,17 @@
   "passed": 37,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g6_nl.jsonl",
@@ -893,7 +1550,23 @@
   "passed": 40,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": "generations/generations_g3_nl.jsonl",
+  "same_segment_as": {
+   "file": "generations/generations_g3_nl.jsonl",
+   "lines": [
+    56,
+    110
+   ]
+  }
  },
  {
   "file": "generations/generations_g6_nl.jsonl",
@@ -907,7 +1580,23 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": "generations/generations_g3_nl.jsonl",
+  "same_segment_as": {
+   "file": "generations/generations_g3_nl.jsonl",
+   "lines": [
+    1,
+    55
+   ]
+  }
  },
  {
   "file": "generations/generations_g6_sig.jsonl",
@@ -921,7 +1610,23 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": "generations/generations_g3_sig.jsonl",
+  "same_segment_as": {
+   "file": "generations/generations_g3_sig.jsonl",
+   "lines": [
+    56,
+    110
+   ]
+  }
  },
  {
   "file": "generations/generations_g6_sig.jsonl",
@@ -935,7 +1640,23 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": "generations/generations_g3_sig.jsonl",
+  "same_segment_as": {
+   "file": "generations/generations_g3_sig.jsonl",
+   "lines": [
+    1,
+    55
+   ]
+  }
  },
  {
   "file": "generations/generations_g7_nl.jsonl",
@@ -949,7 +1670,17 @@
   "passed": 43,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g7_nl.jsonl",
@@ -963,7 +1694,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g7_sig.jsonl",
@@ -977,7 +1718,17 @@
   "passed": 33,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g7_sig.jsonl",
@@ -991,7 +1742,17 @@
   "passed": 38,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8_nl.jsonl",
@@ -1005,7 +1766,17 @@
   "passed": 47,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8_nl.jsonl",
@@ -1019,7 +1790,17 @@
   "passed": 45,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8_sig.jsonl",
@@ -1033,7 +1814,17 @@
   "passed": 34,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8_sig.jsonl",
@@ -1047,7 +1838,17 @@
   "passed": 30,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s43_nl.jsonl",
@@ -1061,7 +1862,17 @@
   "passed": 45,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s43_nl.jsonl",
@@ -1075,7 +1886,17 @@
   "passed": 42,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s43_sig.jsonl",
@@ -1089,7 +1910,17 @@
   "passed": 30,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s43_sig.jsonl",
@@ -1103,7 +1934,17 @@
   "passed": 29,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s44_nl.jsonl",
@@ -1117,7 +1958,17 @@
   "passed": 44,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s44_nl.jsonl",
@@ -1131,7 +1982,17 @@
   "passed": 45,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s44_sig.jsonl",
@@ -1145,7 +2006,17 @@
   "passed": 29,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8s44_sig.jsonl",
@@ -1159,7 +2030,17 @@
   "passed": 30,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8x3_nl.jsonl",
@@ -1173,7 +2054,17 @@
   "passed": 47,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8x3_nl.jsonl",
@@ -1187,7 +2078,17 @@
   "passed": 43,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8x3_sig.jsonl",
@@ -1201,7 +2102,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g8x3_sig.jsonl",
@@ -1215,7 +2126,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9_nl.jsonl",
@@ -1229,7 +2150,17 @@
   "passed": 50,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9_nl.jsonl",
@@ -1243,7 +2174,17 @@
   "passed": 35,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9_sig.jsonl",
@@ -1257,7 +2198,17 @@
   "passed": 28,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9_sig.jsonl",
@@ -1271,7 +2222,17 @@
   "passed": 28,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s43_nl.jsonl",
@@ -1285,7 +2246,17 @@
   "passed": 44,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s43_nl.jsonl",
@@ -1299,7 +2270,17 @@
   "passed": 38,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s43_sig.jsonl",
@@ -1313,7 +2294,17 @@
   "passed": 27,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s43_sig.jsonl",
@@ -1327,7 +2318,17 @@
   "passed": 29,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s44_nl.jsonl",
@@ -1341,7 +2342,17 @@
   "passed": 48,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s44_nl.jsonl",
@@ -1355,7 +2366,17 @@
   "passed": 34,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s44_sig.jsonl",
@@ -1369,7 +2390,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_g9s44_sig.jsonl",
@@ -1383,7 +2414,17 @@
   "passed": 28,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g5x3fi_nl.jsonl",
@@ -1397,7 +2438,32 @@
   "passed": 163,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g5x3fi_sig.jsonl",
@@ -1411,7 +2477,32 @@
   "passed": 139,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g8bv_nl.jsonl",
@@ -1425,7 +2516,32 @@
   "passed": 175,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g8bv_sig.jsonl",
@@ -1439,7 +2555,32 @@
   "passed": 129,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g8s43_nl.jsonl",
@@ -1453,7 +2594,32 @@
   "passed": 169,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g8s43_sig.jsonl",
@@ -1467,7 +2633,32 @@
   "passed": 119,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g8s44_nl.jsonl",
@@ -1481,7 +2672,32 @@
   "passed": 174,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g8s44_sig.jsonl",
@@ -1495,7 +2711,32 @@
   "passed": 109,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9bv_nl.jsonl",
@@ -1509,7 +2750,32 @@
   "passed": 201,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9bv_sig.jsonl",
@@ -1523,7 +2789,32 @@
   "passed": 120,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9g5_030_nl.jsonl",
@@ -1537,7 +2828,32 @@
   "passed": 188,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9g5_030_sig.jsonl",
@@ -1551,7 +2867,32 @@
   "passed": 129,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s43_nl.jsonl",
@@ -1565,7 +2906,32 @@
   "passed": 178,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s43_sig.jsonl",
@@ -1579,7 +2945,32 @@
   "passed": 110,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s44_nl.jsonl",
@@ -1593,7 +2984,32 @@
   "passed": 193,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s44_sig.jsonl",
@@ -1607,7 +3023,32 @@
   "passed": 131,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s45_nl.jsonl",
@@ -1621,7 +3062,32 @@
   "passed": 197,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s45_sig.jsonl",
@@ -1635,7 +3101,32 @@
   "passed": 162,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s46_nl.jsonl",
@@ -1649,7 +3140,32 @@
   "passed": 199,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9s46_sig.jsonl",
@@ -1663,7 +3179,32 @@
   "passed": 130,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9top2_nl.jsonl",
@@ -1677,7 +3218,32 @@
   "passed": 191,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9top2_sig.jsonl",
@@ -1691,7 +3257,32 @@
   "passed": 130,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9x3bv_nl.jsonl",
@@ -1705,7 +3296,32 @@
   "passed": 195,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9x3bv_sig.jsonl",
@@ -1719,7 +3335,32 @@
   "passed": 121,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9x5_nl.jsonl",
@@ -1733,7 +3374,32 @@
   "passed": 186,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_g9x5_sig.jsonl",
@@ -1747,7 +3413,32 @@
   "passed": 129,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_soup3_nl.jsonl",
@@ -1761,7 +3452,32 @@
   "passed": 196,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_noise20_soup3_sig.jsonl",
@@ -1775,7 +3491,32 @@
   "passed": 123,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1789,7 +3530,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1803,7 +3554,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1817,7 +3578,17 @@
   "passed": 38,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1831,7 +3602,17 @@
   "passed": 35,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1845,7 +3626,17 @@
   "passed": 39,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1859,7 +3650,17 @@
   "passed": 42,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1873,7 +3674,17 @@
   "passed": 43,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1887,7 +3698,17 @@
   "passed": 44,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1901,7 +3722,17 @@
   "passed": 48,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1915,7 +3746,17 @@
   "passed": 47,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1929,7 +3770,17 @@
   "passed": 45,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_nl.jsonl",
@@ -1943,7 +3794,17 @@
   "passed": 47,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -1957,7 +3818,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -1971,7 +3842,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -1985,7 +3866,17 @@
   "passed": 29,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -1999,7 +3890,17 @@
   "passed": 33,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2013,7 +3914,17 @@
   "passed": 35,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2027,7 +3938,17 @@
   "passed": 33,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2041,7 +3962,17 @@
   "passed": 36,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2055,7 +3986,17 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2069,7 +4010,17 @@
   "passed": 32,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2083,7 +4034,17 @@
   "passed": 31,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2097,7 +4058,17 @@
   "passed": 35,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/generations_soup_sig.jsonl",
@@ -2111,7 +4082,17 @@
   "passed": 33,
   "lenient": null,
   "seeds": 5,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning5",
+  "seed_values": [
+   0,
+   42,
+   123,
+   999,
+   2024
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2125,7 +4106,22 @@
   "passed": 91,
   "lenient": 91,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2139,7 +4135,22 @@
   "passed": 58,
   "lenient": 68,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2153,7 +4164,22 @@
   "passed": 97,
   "lenient": 101,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2167,7 +4193,22 @@
   "passed": 56,
   "lenient": 66,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2181,7 +4222,22 @@
   "passed": 91,
   "lenient": 91,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2195,7 +4251,22 @@
   "passed": 52,
   "lenient": 63,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2209,7 +4280,22 @@
   "passed": 80,
   "lenient": 80,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2223,7 +4309,22 @@
   "passed": 54,
   "lenient": 64,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2237,7 +4338,22 @@
   "passed": 101,
   "lenient": 101,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2251,7 +4367,22 @@
   "passed": 54,
   "lenient": 66,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2265,7 +4396,22 @@
   "passed": 91,
   "lenient": 91,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2279,7 +4425,22 @@
   "passed": 60,
   "lenient": 70,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2293,7 +4454,22 @@
   "passed": 93,
   "lenient": 93,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/heldout_generations.jsonl",
@@ -2307,7 +4483,22 @@
   "passed": 55,
   "lenient": 66,
   "seeds": 10,
-  "tasks": 12
+  "tasks": 12,
+  "protocol": "selection10",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "same_file_as": null,
+  "same_segment_as": null
  },
  {
   "file": "generations/nl_eval_generations.jsonl",
@@ -2321,6 +4512,37 @@
   "passed": 186,
   "lenient": null,
   "seeds": 20,
-  "tasks": 11
+  "tasks": 11,
+  "protocol": "tuning20",
+  "seed_values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "same_file_as": "generations/generations_noise20_g9x5_nl.jsonl",
+  "same_segment_as": {
+   "file": "generations/generations_noise20_g9x5_nl.jsonl",
+   "lines": [
+    1,
+    220
+   ]
+  }
  }
 ]

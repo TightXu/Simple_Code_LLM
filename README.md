@@ -51,7 +51,7 @@ The project suite runs 11 functions with five seeds each. HumanEval uses one com
 | 1B · CN, step 80 | 35 | 31 | 66 |
 | 1B · preserve | 36 | 31 | 67 |
 
-**Prompt formatting matters.** On the original HumanEval prompts, mix42 emitted EOS first on all 164 tasks. Appending four spaces produced 22 passes with the same seed and tests. The table keeps the original prompt scores. [Indentation control](results/benchmark/README.md#how-much-did-four-spaces-change-humaneval)
+The table uses the original prompts. [Formatting controls](results/benchmark/README.md#how-much-did-four-spaces-change-humaneval) and [paired tests, including AQ’s two same-day panels](results/benchmark/README.md#which-360-pairs) have separate scores.
 
 Inspect or cross-check the [full table](results/benchmark/execution.csv) with the Python standard library. These commands read recorded results without loading a model or running sample code.
 
@@ -60,19 +60,21 @@ python src/eval/execution_table.py
 python src/eval/execution_table.py --check
 ```
 
-[Generation and scoring protocol](results/benchmark/README.md) · [Archived attempts](results/benchmark/samples.jsonl.gz) · [Run a checkpoint evaluation](results/benchmark/README.md#check-the-results-locally)
+[Generation and scoring protocol](results/benchmark/README.md) · [Attempts for the first 14 checkpoints](results/benchmark/samples.jsonl.gz) · [Run a checkpoint evaluation](results/benchmark/README.md#check-the-results-locally)
 
 ## Experiments
 
-| Stage | Main change | Record |
-| --- | --- | --- |
-| 353M → 435M | Fixed data replay and optimizer state handling after restarts. Rebuilt the tokenizer and input stream. | [Failure analysis](CHALLENGES.md) · [18B filtering comparison](ablation/ABLATION_REPORT.md) |
-| 435M → 1B | Reused the 32K tokenizer and packed corpus. Trained a wider network with FP8 linear layers and averaged 21 late checkpoints. | [Training log](results/1b-training-log.csv) · [Model design](DESIGN.md#12-scaling-to-11b) |
-| Supervised fine-tuning | Compared data order, training seeds and validation checkpoints for signature completion and English instructions. | [435M SFT](post-training/README.md) · [1B audit](results/post-training-audit/README.md) |
-| Specification following | Tested different requirements under the same signature, then varied training data, execution feedback and example formatting. | [Paired tasks](results/benchmark/1b-specification.md) · [38 follow-up runs](results/benchmark/1b-31b-followup.md) · [11 controlled variants](results/benchmark/1b-31b-rule-transfer.md) |
-| Weight editing | Tested opening tokens and layer interventions before comparing static edits on copies of two SFT checkpoints. | [Layer and weight experiments](results/benchmark/1b-causal-edit.md) |
+[Timeline and model ancestry](results/README.md) · [Model names and evidence](results/benchmark/README.md#checkpoint-names) · [What can be checked from the archive?](results/benchmark/README.md#where-the-numbers-came-from)
 
-On held-out compute-then-filter tasks, editing one output row of `voice` improved greedy execution from 10/96 to 17/96. On 196 separately written requests the result stayed at 19/196. Neither edited checkpoint was evaluated on HumanEval.
+| Observation | What the comparison showed |
+| --- | --- |
+| Training resumed but made little progress | [353M reread data](archive/353M/README.md#the-continuation-run-8b--16b). [435M v1 updated the wrong parameters](CHALLENGES.md#1-the-failed-first-attempt-435m-v1). [v2 resumed at the wrong learning rate](CHALLENGES.md#31-cooldown-silently-disabled-the-active_lr-bug). |
+| Lower loss after filtering | At 18B tokens, [the weak-filter run also changed sources and replayed 5.97B tokens](ablation/ABLATION_REPORT.md). |
+| The tuning leader lost | [G9 seed 45 lost to 46 on 12 new functions](post-training/POST_TRAINING.md#4-the-trap-a-champion-that-did-not-generalise). [Self-distillation yielded few solutions and blends failed to beat the best parent](post-training/POST_TRAINING.md#3-what-was-tried). |
+| Scaling from 435M to 1B | [FP8 linear layers](DESIGN.md#12-scaling-to-11b) and [21 late checkpoints](results/README.md#one-billion) produced a new base on the same corpus. |
+| mix42 returned nothing on HumanEval | [Four trailing spaces](results/benchmark/README.md#how-much-did-four-spaces-change-humaneval) cut immediate EOS from 164 to 0 and raised passes from 0 to 22. |
+| Same signature, different rules | [Paired tests](results/benchmark/1b-specification.md) exposed weak transfer. After [38 runs](results/benchmark/1b-31b-followup.md) and [11 variants](results/benchmark/1b-31b-rule-transfer.md#development-record), rewording still cut `triangle` from [215/240 to 42/240](results/benchmark/1b-31b-rule-transfer.md#confirmation-on-new-combinations). |
+| A missing `import` and a discarded 6 | [One edit helped mix42 import math](results/post-training-audit/1B-SFT-WEIGHT-EDIT-summary.md). [Another helped voice add 14 before filtering](results/benchmark/1b-causal-edit.md#the-failure), raising passes from 10 to 17 of 96 while natural requests stayed at 19/196. |
 
 ## Training
 

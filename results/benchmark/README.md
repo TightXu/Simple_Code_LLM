@@ -9,7 +9,21 @@
 | Combined | Sum of the two execution counts. Each project function contributes five attempts. | 219 attempts |
 | Paired requirements | Both implementations for the same signature pass their respective tests. | Reported per panel |
 
-The [consolidated CSV](execution.csv) includes the 14 checkpoints below, nine additional 1B checkpoints and the two December 17 public evaluations. Base and mix42 occur in two source tables and count once each. The last column identifies the source file for each row. Review points, the four-space control, English instruction prompts and paired tests stay in their respective reports.
+[Checkpoint names](#checkpoint-names) · [Which 360 pairs?](#which-360-pairs) · [Four spaces](#how-much-did-four-spaces-change-humaneval) · [Evidence by row](#where-the-numbers-came-from)
+
+## Checkpoint names
+
+| Label in [execution.csv](execution.csv) | Weights actually evaluated |
+| --- | --- |
+| `435m-sft` | [G9, training seed 46](../../post-training/POST_TRAINING.md#5-what-ships-and-why), validation save at step 2,800. All 11 project functions also appeared in September tuning. The 12 release-selection functions were different. |
+| `1b-merged`, `1b-sft` | Base averaged over 21 checkpoints, then [October mix42](../post-training-audit/README.md#training-order-and-checkpoint-selection), actual save at step 2,100. |
+| `1b-sft-edit` | [December 4 import edit](../post-training-audit/1B-SFT-WEIGHT-EDIT-summary.md) fitted on mix42, output row 516. |
+| `A_1050` through `CD_64` | Run name and update within the run. See [starting weights](../README.md#where-the-weights-came-from). |
+| `preserve`, `voice` | Two [CN students](1b-31b-rule-transfer.md#development-record), both unedited. The [later voice and anchored edits](1b-causal-edit.md) have no HumanEval scores. |
+
+In `1b-31b` filenames, 1B is the rounded parameter count (1,095,845,888) and 31B is the rounded pretraining token count (30,977,679,360). All December branches share that pretraining run.
+
+## Records by study
 
 | Date in 2026 | Experiment | Evidence |
 | --- | --- | --- |
@@ -19,7 +33,26 @@ The [consolidated CSV](execution.csv) includes the 14 checkpoints below, nine ad
 | Dec 17 | Example markers, new rule combinations and rephrasing | [Execution results](#december-17) · [11 variants](1b-31b-rule-transfer.md) |
 | Dec 20–21 | Activation swaps and static edits on copies of two SFT models | [Report](1b-causal-edit.md) · [Measurements](1b-causal-edit.json) |
 
-The December 20–21 edits have no HumanEval result. The edited 1B row in the initial comparison refers to the December 4 `import` experiment on mix42.
+## Which 360 pairs?
+
+Each row below uses its own 20 families. Compare models **within a row**. Three settings × two indentation boundaries × three seeds give 18 paired trials per family. Both programs must pass in the same trial. Each score below lists individual passes out of 720, then paired passes out of 360. Dates and times are local in 2026.
+
+Follow the arrows one JSON key at a time. Replace *model* with the recorded checkpoint name, such as `AQ_24`. A dot inside a key belongs to its name. For example, `native.single` is one key.
+
+| Panel and purpose | Individual / paired counts | Lookup in the recorded data |
+| --- | --- | --- |
+| Dec 11 · I against earlier SFT | A 60 / 11, B 62 / 12, I 47 / 18 | [Original assessment](1b-original-generalization.json) → `models` → model → `originals` → `blind` |
+| Dec 11 · Q continuation | I 54 / 3, Q 81 / 2 | [Language study](1b-sft-language-followup.json) → `fresh_family_assessment` → `models` |
+| Dec 14, 14:47 · [eight checkpoints](1b-specification.md#eight-checkpoints-on-a-fresh-set-of-20-original-families) | Q 78 / 17, AH 89 / 14, AQ 73 / 3 | [Language study](1b-sft-language-followup.json) → `prospective_self_contained_twenty` → `models` → model → `counts` |
+| Dec 14, 21:50 · [OpenCoder comparison](1b-specification.md#opencoder-follow-up-on-another-20-original-families) | AQ 30 / 1, BL 32 / 3 | [Language study](1b-sft-language-followup.json) → `opencoder_postlock_fresh_originals` → `counts` |
+| Dec 15 · AQ before the 38 runs | AQ 56 / 2 | [First 28](1b-31b-first28.json) → `previous_assessment` → `models` |
+| Dec 16 · [main assessment](1b-31b-sealed.csv) after selection | AQ 43 / 4, CN 36 / 4, CD 22 / 0 | [Recount](1b-31b-verified.json) → `assessment` → `analysis` → `models` |
+| Dec 16 · separate check of CT’s individual lead | AQ 35 / 1, CN 32 / 0, CT 26 / 2 | [CT comparison](1b-31b-individual-confirmation.json) → `metrics` |
+| Dec 17 · [independently written blind test](1b-31b-rule-transfer.md#a-separate-blind-test-on-independently-written-families) | CN 9 / 0, triangle 26 / 1, preserve 24 / 0 | [Rule transfer](1b-31b-rule-transfer.json) → `after_training` → `confirmation` → `totals` → model → `native.single` and `native.both` |
+
+Both Dec 14 records identify the same `AQ_24` weights. The family set changed. Later [curriculum checks](1b-sft-curriculum-comparisons.json) reused the opened Q panel, including AQ’s 85 / 2. Look for `previously_opened_twenty` or `previously_opened_originals`. These are diagnostics. The [A/B test](1b-specification.md) used 16 families (288 pairs), and later development used 22 (396 pairs).
+
+**Which 240?** [triangle’s development count](1b-31b-rule-transfer.md#development-record) fell from 205/240 with familiar wording to 31/240 with reserved wording. On a [different confirmation set](1b-31b-rule-transfer.md#confirmation-on-new-combinations) of 60 families × four combinations, the same 240 tasks yielded 215 passes with familiar wording and 42 after rewriting. In [the JSON](1b-31b-rule-transfer.json), compare `unseen.long.single` and `unseen.other.single` under `after_training` → `confirmation` → `totals` → `triangle`. The separately written natural requests (24/196) and the blind test above are different again.
 
 ## Initial comparison
 
@@ -61,6 +94,18 @@ The December 5–6 archive includes a separate 0–2 review of each completion, 
 
 ## Where the numbers came from
 
+| Rows in [execution.csv](execution.csv) | What can be checked here |
+| --- | --- |
+| First 14 | [3,066 attempts](samples.jsonl.gz) with prompt, graded text, execution flag and separate review. Recount by model and compare with [scores.csv](scores.csv). The [820 indentation controls](humaneval-indent4.jsonl.gz) are separate. |
+| Nine additional checkpoints | [11 recorded rows](1b-31b-checkpoints.csv) include two earlier controls, Base and mix42. [Changes by task](1b-31b-public-changes.json) and [verification results](1b-31b-verified.json) supplement the counts. |
+| preserve and voice | In [Rule transfer](1b-31b-rule-transfer.json), start both lookups at `after_training`. Project uses `development` → `totals` → model → `native.signature` (one key). Original HumanEval uses `confirmation` → `external` → `rates` → model → `0`. Read `passed` and `n` from each record. |
+
+[`execution_table.py --check`](../../src/eval/execution_table.py) recounts recorded flags for the first 14, checks the two overlaps and compares the consolidated recorded counts. It neither generates nor executes code. A row identifies an evaluated model. It does not guarantee downloadable weights or per-attempt text.
+
+The later [paired studies](1b-specification.md), [rule transfers](1b-31b-rule-transfer.md) and [interventions](1b-causal-edit.json) publish measurements and selected examples. Full private task banks, per-attempt generations, experiment drivers and fitted patches remain outside this tree. Replaying a private case or reproducing a training run needs the local archive.
+
+### Origins of the first 14 rows
+
 | Rows | Generations | Review points |
 |---|---|---|
 | Two 353M checkpoints | Complete August archive, 219 attempts per checkpoint. The 8B row uses step 140,000. | December reread of all 438 attempts. The August score is retained wherever one existed. |
@@ -68,7 +113,7 @@ The December 5–6 archive includes a separate 0–2 review of each completion, 
 | 435M v1 final and both 18B checkpoints | Fresh generation from the archived native training checkpoints. | December per-sample review. |
 | 435M SFT, 1B SFT and edited 1B SFT | Fresh generation from the BF16 exports. | December review, with the October mix42 judgments checked where applicable. Identical outputs from the original and edited 1B share a judgment. |
 
-The per-attempt file uses `model, type, name, seed` as its key. It includes `prompt`, `completion`, `execution`, `review_score`, `review_reason` and `review_uncertain`. Historical execution flags and earlier review points are included where available. All 1,752 archived execution decisions reproduced. Rubric scores include model judgments from different review rounds. The execution columns use the same assertions for every checkpoint. [Checkpoint labels, input paths and SHA-256 digests](provenance.json)
+The per-attempt file uses `model, type, name, seed` as its key. It includes `prompt`, `completion`, `execution`, `review_score`, `review_reason` and `review_uncertain`. Historical execution flags and earlier review points are included where available. All 1,752 archived execution decisions reproduced. Historical `human` labels refer to rubric review. Scores include model judgments from different review rounds. The execution columns use the same assertions for every checkpoint. [Checkpoint labels, input paths and SHA-256 digests](provenance.json)
 
 **Public sample handling.** Some generations continued into unrelated file headers, contact details, paths, URLs or credential-like strings after the scorer's stop marker. On those rows the public copy keeps only the exact prefix used for grading and sets `completion_scope` to `graded_prefix_only`. This applies to 219 of 3,066 main records and 1 of 820 indentation controls. The prompts, scored prefixes and historical judgments are unchanged. Re-executing the public files reproduced every recorded verdict. Historical review notes refer to the original generations.
 
@@ -128,7 +173,7 @@ The next selection used 22 development families. Q, AH and AQ passed 102, 102 an
 
 ## December 15–16 · The fixed 1B and 31B-token follow-up
 
-The next independent assessment for the previously chosen AQ checkpoint gave 56/720 individual passes, 2/360 paired passes and coverage of two families. We then ran 38 more experiments. Their best paired development count was 111/396, behind AQ at 113. CT reached 300/792 individual passes and covered ten development families. The selection rule put paired passes first, then family coverage. CN won the new research branch and CD the local noncommercial branch.
+The next independent assessment for the previously chosen AQ checkpoint gave 56/720 individual passes, 2/360 paired passes and coverage of two families. The 38 experiments include the [first 28](1b-31b-first28.csv). Their best paired development count was 111/396, behind AQ at 113. CT reached 300/792 individual passes and covered ten development families. The selection rule put paired passes first, then family coverage. CN won the new research branch and CD the local noncommercial branch.
 
 | Checkpoint | Project /55 | HumanEval /164 | Sum /219 | Full instructions /55 | HumanEval with four spaces /164 |
 | --- | ---: | ---: | ---: | ---: | ---: |

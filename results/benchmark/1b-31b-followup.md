@@ -4,7 +4,7 @@ The December 15–16, 2026 study compared 38 post-training runs on new Python ta
 
 CN reached 35/55 on the project tasks and 31/164 on HumanEval, giving 66/219. The same checkpoint passed both requirements in just 4 of 360 trials on 20 new families. The two results measure different aspects of writing code from a specification.
 
-[All 38 development runs](1b-31b-development.csv) · [Independent assessment](1b-31b-sealed.csv) · [Public tests by checkpoint](1b-31b-checkpoints.csv) · [Recounts and evidence](1b-31b-verified.json) · [Project history](README.md)
+[All 38 development runs](1b-31b-development.csv) · [Independent assessment](1b-31b-sealed.csv) · [Public tests by checkpoint](1b-31b-checkpoints.csv) · [Recounts and evidence](1b-31b-verified.json) · [Project history](../README.md)
 
 ## December 15 · How far did the previous winner transfer?
 
@@ -18,19 +18,19 @@ The next 20 original families were ready on December 15. They had been reserved 
 | AO, step 72 | 51 | 1 | 1 |
 | AQ, step 24 | 56 | 2 | 2 |
 
-I also scored two supplied reference programs under each requirement. AQ gave the correct program the higher mean token log probability for both requirements in 86 of 120 comparisons. This diagnostic already supplies the solutions. It does not measure the model's ability to write them.
+The ranking test scored two supplied reference programs under each requirement. AQ gave the correct program the higher mean token log probability for both requirements in 86 of 120 comparisons. This diagnostic already supplies the solutions. It does not measure the model's ability to write them.
 
 ## December 15 · Earlier checkpoints and new instruction sources
 
-Using the original 22 development families, the first question was whether I had kept tuning an already specialized checkpoint. On the same [OpenCoder educational](https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2) training stream, starting at Q, AH and AQ gave 94, 93 and 93 paired passes respectively, below the starting scores of 102, 102 and 113.
+The first comparison on the original 22 development families tested whether the starting checkpoint was already specialized. On the same [OpenCoder educational](https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage2) training stream, starting at Q, AH and AQ gave 94, 93 and 93 paired passes respectively, below the starting scores of 102, 102 and 113.
 
 Two 64-step runs from Q each used 1,024 new tested functions with earlier examples for rehearsal. The [KodCode](https://huggingface.co/datasets/KodCode/KodCode-V1) run gave 84 pairs. The [APPS](https://huggingface.co/datasets/codeparrot/apps) and [OpenCodeInstruct](https://huggingface.co/datasets/nvidia/OpenCodeInstruct) mixture gave 88. Low-rank adaptation on the latter stream gave 83. It trained 5,406,720 low-rank parameters and used its own learning rate. The frozen parent tensors matched bit for bit after training, and exporting the effective weights preserved the checked logits.
 
-A subsequent audit of the mixture found a dictionary-key intersection whose written specification allowed any ordering. Its exact list test failed intermittently across processes. A separate test confirmed the required list type, membership, case and multiplicities on the ten provided inputs and 64 additional ones. I preserved the original measurements and screened out order-sensitive cases for the larger runs.
+A subsequent audit of the mixture found a dictionary-key intersection whose written specification allowed any ordering. Its exact list test failed intermittently across processes. A separate test confirmed the required list type, membership, case and multiplicities on the ten provided inputs and 64 additional ones. The original measurements are retained here. The larger runs excluded order-sensitive cases.
 
 ## December 15–16 · Execution feedback and preference learning
 
-Eight completions per training prompt let me ask whether the model was already sampling a working answer. In the first run, 784 of 1,280 training prompts had eight failures. I repeated the experiment with partial credit for exact matches on individual inputs, requiring at least two different correct outputs. All development scores still require every test to pass.
+Eight completions per training prompt measured how often the model already sampled a working answer. In the first run, 784 of 1,280 training prompts had eight failures. A repeat used partial credit for exact matches on individual inputs, requiring at least two different correct outputs. All development scores still require every test to pass.
 
 | Start | Reward used for training | Training prompts with varying rewards /1,280 | Development pairs /396 | Coverage /22 |
 | --- | --- | ---: | ---: | ---: |
@@ -41,23 +41,23 @@ Eight completions per training prompt let me ask whether the model was already s
 
 The group updates used a [leave-one-out baseline](https://arxiv.org/abs/2402.14740) and constrained the change from a frozen parent on sampled prefixes. With the same prompts and Q as the start, a fourfold increase in peak learning rate yielded 104 additional fully passing training completions, yet the development score went from 102 pairs to 94. The two Q reward rules differed by two development pairs. A paired bootstrap over families gave a 95% interval of −1.01 to +2.27 percentage points.
 
-I separately formed 512 training pairs of correct and incorrect solutions from these trajectories. For 196 pairs, the small model had generated the passing solution. The remaining positives used a verified training reference. Learning from the positives and adding a [preference objective](https://arxiv.org/abs/2305.18290) gave 84 pairs each. Each model solved six pairs that the other missed.
+The same trajectories supplied 512 training pairs of correct and incorrect solutions. For 196 pairs, the small model had generated the passing solution. The remaining positives used a verified training reference. Learning from the positives and adding a [preference objective](https://arxiv.org/abs/2305.18290) gave 84 pairs each. Each model solved six pairs that the other missed.
 
 ## December 16 · Which data should keep receiving gradients?
 
-On 384 pairs built from [TinyPython](https://huggingface.co/datasets/BertilBraun/TinyPython), I checked two independently generated implementations and required the wrong rule's program to fail. Uniform answer supervision gave 103 development pairs. Giving more weight to the positions where the two answers diverged gave 100, with the same total answer weight and the same input tokens.
+On 384 pairs built from [TinyPython](https://huggingface.co/datasets/BertilBraun/TinyPython), the evaluation checked two independently generated implementations and required the wrong rule's program to fail. Uniform answer supervision gave 103 development pairs. Giving more weight to the positions where the two answers diverged gave 100, with the same total answer weight and the same input tokens.
 
-I also split the gradients in the earlier APPS and OpenCodeInstruct mixture. Learning only from the new programs gave 83 pairs. Rehearsal alone gave 88. Training on both gave 88, though these two tied runs each passed 19 pairs missed by the other. Learning the new programs while matching the frozen parent's token distributions at rehearsal positions gave 90.
+Another control split the gradients in the earlier APPS and OpenCodeInstruct mixture. Learning only from the new programs gave 83 pairs. Rehearsal alone gave 88. Training on both gave 88, though these two tied runs each passed 19 pairs missed by the other. Learning the new programs while matching the frozen parent's token distributions at rehearsal positions gave 90.
 
 ## December 16 · More data and a new start from Base
 
-The source audit compared 11,694 public instruction candidates with independently proposed tests from a local teacher that only saw each request and signature. Of those, 5,509 produced usable literal fixtures, and 1,869 passed execution and overlap checks. Failure can reflect ambiguity or an incorrect test as well as an incorrect program. I removed repeated tasks before constructing training streams. All 111,182 distinct whitespace-normalized instructions in the OpenCoder Evol release already occurred in [Magicoder-Evol](https://huggingface.co/datasets/ise-uiuc/Magicoder-Evol-Instruct-110K). I found 92,474 shared instructions in the 156,526-row [CodeFeedback](https://huggingface.co/datasets/m-a-p/CodeFeedback-Filtered-Instruction) file and the two Magicoder sources.
+The source audit compared 11,694 public instruction candidates with independently proposed tests from a local teacher that only saw each request and signature. Of those, 5,509 produced usable literal fixtures, and 1,869 passed execution and overlap checks. Failure can reflect ambiguity or an incorrect test as well as an incorrect program. The pipeline removed repeated tasks before constructing training streams. All 111,182 distinct whitespace-normalized instructions in the OpenCoder Evol release already occurred in [Magicoder-Evol](https://huggingface.co/datasets/ise-uiuc/Magicoder-Evol-Instruct-110K). The overlap check found 92,474 shared instructions in the 156,526-row [CodeFeedback](https://huggingface.co/datasets/m-a-p/CodeFeedback-Filtered-Instruction) file and the two Magicoder sources.
 
 The 5,056-task public mixture included [BigCode Self-OSS](https://huggingface.co/datasets/bigcode/self-oss-instruct-sc2-exec-filter-50k), [Magicoder-OSS](https://huggingface.co/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K), [UltraInteract](https://huggingface.co/datasets/openbmb/UltraInteract_sft), [OpenCoder user requests](https://huggingface.co/datasets/OpenCoder-LLM/opc-sft-stage1), [OpenCodeGeneticInstruct](https://huggingface.co/datasets/nvidia/OpenCodeGeneticInstruct) and other sources. The individual sources varied widely in size. Only one directly extracted TACO task remained after filtering. Learning the mixed tasks from AQ gave 86 development pairs. Adding older examples gave 92. The latter gained eight pairs and lost two, concentrated in just two families.
 
 A separate 3,072-task mixture of KodCode, [CodeFuse Python exercises](https://huggingface.co/datasets/codefuse-ai/CodeExercise-Python-27k) and [CodeFuse Evol](https://huggingface.co/datasets/codefuse-ai/Evol-instruction-66k) scored 79. All arms using sources marked for noncommercial use remained separate local research runs. No weights or dataset copies from those runs are provided here.
 
-The wider OpenCodeInstruct audit covered all 5,000,000 training records. I used a structure-based holdout, removed duplicates across shards and checked both original and neutral function names in independent interpreters. The final 20,768 functions supplied 41,536 presentations with 2,897,879 supervised target tokens. The direct Base run reached 34/396 pairs from 4/396, while the Q continuation dropped from 102 to 82. The learning rates differed between these recipes.
+The wider OpenCodeInstruct audit covered all 5,000,000 training records. The pipeline held out functions by structure, removed duplicates across shards and checked both original and neutral function names in independent interpreters. The final 20,768 functions supplied 41,536 presentations with 2,897,879 supervised target tokens. The direct Base run reached 34/396 pairs from 4/396, while the Q continuation dropped from 102 to 82. The learning rates differed between these recipes.
 
 | Training from the unedited merged Base | Paired /396 | Individual /792 | Coverage /22 | Project signatures /55 |
 | --- | ---: | ---: | ---: | ---: |
@@ -66,13 +66,13 @@ The wider OpenCodeInstruct audit covered all 5,000,000 training records. I used 
 | Public mixture, then earlier I and Q examples | 73 | 248 | 6 | 32 |
 | The same 1,118 updates in shuffled order | 93 | 273 | 6 | 34 |
 
-The last two runs used identical token blocks, weights, seed and learning-rate schedule. I preserved both members of each training pair in the same update. Shuffling gained 25 development pairs and lost five, with a paired family interval of 0 to +11.36 percentage points. Both runs covered six families.
+The last two runs used identical token blocks, weights, seed and learning-rate schedule. Both members of each training pair stayed in the same update. Shuffling gained 25 development pairs and lost five, with a paired family interval of 0 to +11.36 percentage points. Both runs covered six families.
 
-Finally I compared three sets of answers to 944 identical training requests. Source solutions scored 92 development pairs, verified local teacher solutions scored 94, and adding a short explanatory comment scored 86. Answer length changed how many rehearsal examples fit in each run.
+A final comparison used three sets of answers to 944 identical training requests. Source solutions scored 92 development pairs, verified local teacher solutions scored 94, and adding a short explanatory comment scored 86. Answer length changed how many rehearsal examples fit in each run.
 
 ## Did selecting one of eight solutions help?
 
-This additional test used a single group of eight candidates per prompt, with 132 pairs. The scoring head learned from execution on training tasks. It only received a single requirement and the generated code at evaluation time. Its decision was saved before running the evaluation tests. I subsequently tried a separate exploratory vote over program outputs on 32 generic unlabeled inputs.
+This additional test used a single group of eight candidates per prompt, with 132 pairs. The scoring head learned from execution on training tasks. It only received a single requirement and the generated code at evaluation time. Its decision was saved before running the evaluation tests. A separate exploratory check used a vote over program outputs on 32 generic unlabeled inputs.
 
 | Method | AQ individual /264 | AQ pairs /132 | BP individual /264 | BP pairs /132 |
 | --- | ---: | ---: | ---: | ---: |
@@ -82,9 +82,9 @@ This additional test used a single group of eight candidates per prompt, with 13
 | Unlabeled behavior vote | 99 | 37 | 100 | 29 |
 | Best possible after reading test outcomes | 135 | 49 | 137 | 53 |
 
-The last row measures the available solutions in these samples. A real selector cannot see those answers. Neither scoring method improved on greedy paired execution. I kept the additional-budget results separate from the official three-seed scores.
+The last row measures the available solutions in these samples. A real selector cannot see those answers. Neither scoring method improved on greedy paired execution. The additional-budget results are reported separately from the official three-seed scores.
 
-Across the first 28 runs, CN and CR tied at 111 development pairs, behind AQ at 113. These comparisons use the same development families repeatedly. The reported intervals resample complete families and do not correct for trying multiple recipes. They cannot establish an architectural ceiling.
+The [38-run table](1b-31b-development.csv) includes the first 28 runs and ten later runs. Across the first 28, CN and CR tied at 111 development pairs, behind AQ at 113. These comparisons use the same development families repeatedly. The reported intervals resample complete families and do not correct for trying multiple recipes. They cannot establish an architectural ceiling.
 
 [First 28 runs in training order](1b-31b-first28.csv) · [Screening, data sources and early measurements](1b-31b-first28.json)
 

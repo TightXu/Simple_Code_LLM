@@ -122,7 +122,7 @@ The 435M v2 merged checkpoint measured validation loss 1.2363, equivalent to per
 | Precision | BF16 mixed | — |
 | torch.compile | **`default` mode** | `reduce-overhead` (CUDA graphs) measured *20% slower* on sm_120 + PyTorch 2.13 (52K vs 43K tok/s), plus CUDAGraph static-buffer errors; see CHALLENGES.md |
 | Checkpoints | every 5,000 steps + tail every 500 | enables both scaling-law snapshots and merge-window selection |
-| Merge | weighted average of last 10K steps (cooldown segment 30% / stable segment 70% weight, by LR) | treats the cooldown as a distinct quality regime rather than averaging it away |
+| Merge | Last 10K steps. The script defaults to 30% cooldown and 70% stable weight. | The exact launch arguments for the 435M merge are unverified. |
 
 **Resume checks.** Create the optimizer against the restored model, reapply compilation, and strip the compiled-module prefix when saving. The learning-rate scheduler needs the original peak LR when resuming during cooldown. On Windows, the accompanying JSON metadata needs an explicit UTF-8 encoding. [Training incidents](CHALLENGES.md)
 
@@ -213,7 +213,7 @@ Five evaluation failures were diagnosed and fixed over the course of this projec
 
 1. A quicksort that calls `arr.sort()` and then returns the sorted list can pass a value check. The evaluator also inspects the implementation.
 2. **Formatting failures.** The early 435M review awarded partial credit when a recognizable algorithm failed to run because of indentation. The December execution tables count a `TabError` as a failed program and list review points separately.
-3. The base models often continued a HumanEval docstring with comments or test code. The September 18B run did solve `HumanEval/30` in four samples from the filtered checkpoint. Bare-signature tasks and standard HumanEval prompts are reported separately. [18B evaluation](ablation/ABLATION_REPORT.md)
+3. The base models often continued a HumanEval docstring with comments or test code. The September 18B comparison recorded passes on `HumanEval/30` in four samples from the filtered checkpoint. Bare-signature tasks and standard HumanEval prompts are reported separately. [18B evaluation](ablation/ABLATION_REPORT.md)
 4. **Batch generation OOMs**: per-sample generation (≈1GB peak) vs batched attention-mask generation (5× estimated peak, SDPA inefficiency).
 5. **Reference-pass false negatives for docstring-writers** (found 2026-09-10): even with docstring-free *prompts*, a model trained on GitHub-style code writes a docstring first (`"""Binary search..."""`), consumes the generation budget, and leaves the function body truncated. Judging the raw continuation text → 0% pass on logically-correct implementations.
 

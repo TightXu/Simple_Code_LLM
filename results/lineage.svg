@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="454" viewBox="0 0 820 454" role="img" aria-labelledby="title desc">
+  <title id="title">Selected weight sources</title>
+  <desc id="desc">Independent pretraining runs. G9 starts from 435M v2. Four branches start from 1B merged. CN starts eleven students, four shown. Edited copies are separate endpoints.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto"><path fill="#4e6376" d="M0 0L8 4 0 8Z"/></marker>
+    <style>
+      text { font: 600 15px Arial, sans-serif; fill: #18324a; text-anchor: middle }
+      .note { font: 14px Arial, sans-serif; fill: #425970; text-anchor: start }
+      .base { fill: #e1eefc; stroke: #6b98c1 }
+      .run { fill: #f4f7fb; stroke: #839bb0 }
+      .release { fill: #def5ef; stroke: #31816c }
+      .copy { fill: #fff2df; stroke: #bf8043 }
+      .edge { stroke: #4e6376; stroke-width: 1.8; fill: none; marker-end: url(#arrow) }
+    </style>
+  </defs>
+  <rect width="820" height="454" fill="white" rx="10"/>
+  <text class="note" x="18" y="25">Separate pretraining runs</text>
+  <path d="M18 92H802" stroke="#cfdae4"/>
+  <text class="note" x="18" y="118">1B branches</text>
+  <text class="note" x="18" y="301">Four of CN’s eleven students</text>
+  <rect class="base" x="18" y="39" width="102" height="36" rx="6"/>
+  <text x="69" y="62">353M</text>
+  <rect class="base" x="143" y="39" width="119" height="36" rx="6"/>
+  <text x="202" y="62">435M v1</text>
+  <rect class="base" x="287" y="39" width="183" height="36" rx="6"/>
+  <text x="378" y="62">435M v2 merged</text>
+  <path class="edge" d="M470 57H518"/>
+  <rect class="release" x="521" y="39" width="166" height="36" rx="6"/>
+  <text x="604" y="62">G9 · seed 46</text>
+  <rect class="base" x="18" y="176" width="125" height="36" rx="6"/>
+  <text x="80" y="199">1B merged</text>
+  <path class="edge" d="M143 194H166V121H185"/>
+  <rect class="release" x="188" y="103" width="121" height="36" rx="6"/>
+  <text x="248" y="126">mix42 · 2100</text>
+  <path class="edge" d="M143 194H166V169H185"/>
+  <rect class="run" x="188" y="151" width="121" height="36" rx="6"/>
+  <text x="248" y="174">A · 1050</text>
+  <path class="edge" d="M143 194H166V217H185"/>
+  <rect class="run" x="188" y="199" width="121" height="36" rx="6"/>
+  <text x="248" y="222">B · 1050</text>
+  <path class="edge" d="M143 194H166V265H185"/>
+  <rect class="run" x="188" y="247" width="121" height="36" rx="6"/>
+  <text x="248" y="270">I · 576</text>
+  <path class="edge" d="M309 121H341"/>
+  <rect class="copy" x="344" y="103" width="180" height="36" rx="6"/>
+  <text x="434" y="126">Dec 4 · import edit</text>
+  <path class="edge" d="M309 265H326"/>
+  <rect class="run" x="329" y="247" width="81" height="36" rx="6"/>
+  <text x="369" y="270">Q · 384</text>
+  <path class="edge" d="M410 265H424"/>
+  <rect class="run" x="427" y="247" width="81" height="36" rx="6"/>
+  <text x="467" y="270">AH · 32</text>
+  <path class="edge" d="M508 265H522"/>
+  <rect class="run" x="525" y="247" width="81" height="36" rx="6"/>
+  <text x="565" y="270">AO · 72</text>
+  <path class="edge" d="M606 265H620"/>
+  <rect class="run" x="623" y="247" width="81" height="36" rx="6"/>
+  <text x="663" y="270">AQ · 24</text>
+  <path class="edge" d="M704 265H718"/>
+  <rect class="run" x="721" y="247" width="81" height="36" rx="6"/>
+  <text x="761" y="270">CN · 80</text>
+  <path class="edge" d="M761 283V315H94V335"/>
+  <rect class="release" x="18" y="338" width="152" height="36" rx="6"/>
+  <text x="94" y="361">preserve</text>
+  <path class="edge" d="M761 283V315H279V335"/>
+  <rect class="run" x="210" y="338" width="138" height="36" rx="6"/>
+  <text x="279" y="361">triangle</text>
+  <path class="edge" d="M761 283V315H468V335"/>
+  <rect class="run" x="391" y="338" width="154" height="36" rx="6"/>
+  <text x="468" y="361">voice</text>
+  <path class="edge" d="M468 374V398"/>
+  <rect class="copy" x="391" y="401" width="154" height="36" rx="6"/>
+  <text x="468" y="424">Output row edit</text>
+  <path class="edge" d="M761 283V315H702V335"/>
+  <rect class="run" x="602" y="338" width="200" height="36" rx="6"/>
+  <text x="702" y="361">anchored</text>
+  <path class="edge" d="M702 374V398"/>
+  <rect class="copy" x="602" y="401" width="200" height="36" rx="6"/>
+  <text x="702" y="424">Attention edit</text>
+  <rect x="562" y="107" class="base" width="13" height="13" rx="2"/><text class="note" x="581" y="119">Pretrained</text>
+  <rect x="684" y="107" class="run" width="13" height="13" rx="2"/><text class="note" x="703" y="119">Study</text>
+  <rect x="562" y="137" class="release" width="13" height="13" rx="2"/><text class="note" x="581" y="149">SFT release</text>
+  <rect x="684" y="137" class="copy" width="13" height="13" rx="2"/><text class="note" x="703" y="149">Edited copy</text>
+</svg>

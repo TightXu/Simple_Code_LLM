@@ -1,7 +1,7 @@
 # Ablation Report: Data Quality at 18B Tokens
 ## Filtered vs. no-filter pretraining — a matched-scale comparison
 
-**Date**: 2026-09-10
+**Report date** 2026-09-10. The filtered checkpoint came from the August training run and the weak-filter checkpoint from the September run.
 **Models compared**: `filtered v2 @18B` (step_375000, 18.004B tokens) vs `no-filter @18B` (step_380000, 18.0018B tokens)
 **Author**: TightXu
 **Repo**: single-repository layout (`src/train.py`, `src/eval/eval.py`, `ablation/`)
@@ -123,7 +123,7 @@ Protocol: prompt = function signature + indent (`def fibonacci(n):\n    `), temp
 
 Standard HumanEval prompts (docstring + signature), docstring prompt style, same generation parameters. The shipped task set `ablation/HumanEval.jsonl` holds 164 problems; this run's records cover 163 of them (`HumanEval/0` has no generations), so every denominator below is 1,630 per model, 3,260 across both.
 
-| Model | reference pass | tasks with ≥1 passing seed | human verification |
+| Model | reference pass | tasks with ≥1 passing seed | output review |
 |---|---|---|---|
 | no-filter @18B | 0/1,630 | 0/163 | all outputs are comment walls / import dumps, so the model never engages with the task |
 | filtered v2 @18B | **4/1,630 (0.2%)** | 1/163 | verified correct: `HumanEval/30 get_positive` implemented as `[i for i in l if i > 0]`, reproduced across seeds 999, 2024, 12, 55 |
@@ -173,11 +173,11 @@ The judge used here is not the judge used in older runs in this repo:
 - The implementation check now runs on `prompt + gen` (the `def` line lives in the prompt).
 - Both 18B models used the same execution judge. The August 353M result of 6/100 at 8B used rubric points on ten tasks. A December review of the saved 8B samples corrected six grades and scored the omitted eleventh task, giving 14/110. [Historical scoring comparison](README.md#cross-model-comparison-the-headline)
 
-Verification performed on the updated judge: no false positives (all AST-unparseable generations still fail; no empty-body passes); v2 @31B moved 0/50 → 7/50 with every passing sample hand-checked.
+Verification performed on the updated judge: no false positives (all AST-unparseable generations still fail; no empty-body passes); v2 @31B moved 0/50 → 7/50 with every passing sample reviewed.
 
 ### 5.2 EOS asymmetry (disclosed, judged immaterial)
 
-The filtered pipeline injects `<eos>` (id 4) at sample boundaries; the no-filter pipeline does not (see §6.3). In principle this could make the filtered model more likely to stop generating. In practice: **neither model emits EOS in any of the 3,260 generations** (nor does v2@31B), because at 0.062% of tokens the signal is too weak to teach stopping. The generation stop condition in the harness is `</s>` (id 1), which neither model ever produces; both therefore generate to the 256-token cap. **The asymmetry, if anything, penalises the filtered model** (its data carries an additional undocumented token), and the human review only reads the correct portion of each generation in any case.
+The filtered pipeline injects `<eos>` (id 4) at sample boundaries; the no-filter pipeline does not (see §6.3). In principle this could make the filtered model more likely to stop generating. In practice: **neither model emits EOS in any of the 3,260 generations** (nor does v2@31B), because at 0.062% of tokens the signal is too weak to teach stopping. The generation stop condition in the harness is `</s>` (id 1), which neither model ever produces; both therefore generate to the 256-token cap. **The asymmetry, if anything, penalises the filtered model** (its data carries an additional undocumented token), and the output review only reads the correct portion of each generation in any case.
 
 ### 5.3 Data recipes are not identical (§2.2)
 
@@ -246,7 +246,9 @@ Three bugs found when the released harness was first actually run, plus one judg
 
 ---
 
-## 7. Reproduce
+## 7. Historical commands
+
+These commands and Appendix A refer to the original experiment layout. The training logs, checkpoints and full generation files listed there are outside this repository. See the [available code and input requirements](README.md#paths-this-repository-does-not-ship).
 
 ```bash
 # 1. the two checkpoints (the WSM trainer is now src/train.py; the original script is not shipped)
@@ -279,7 +281,7 @@ Artifacts from this run:
 1. The filtered pipeline had lower validation loss at 72 of the 73 matched points, with a mean gap of about 0.12 and a gap of 0.021 at 18B.
 2. Both 18B checkpoints scored 0/50 in this five-algorithm grid. The 31B result of 66/100 used the ten-task rubric in the separate August review.
 3. **Failure modes differ qualitatively**: the filtered model mis-implements but writes idiomatic, docstring-bearing, edge-case-guarded code (and resorts to builtin sorting in 13 of the 50 five-algorithm generations, 26%); the no-filter model mis-reads problems and produces structurally broken code, but never cheats.
-4. **The only correct HumanEval implementation across the 3,260 HumanEval generations belongs to the filtered model** (1 problem, 4 seeds, hand-verified), a direction signal rather than a capability result.
+4. **The only correct HumanEval implementation across the 3,260 HumanEval generations belongs to the filtered model** (1 problem, 4 seeds, checked), a direction signal rather than a capability result.
 5. A matched comparison using the same source proportions, data positions and budget would be needed to estimate filtering’s independent effect.
 
 ---

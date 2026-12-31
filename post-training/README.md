@@ -13,7 +13,7 @@ The December 1B work is recorded separately. The [December 4 experiment](../resu
 | `POST_TRAINING.md` | the experiment log: eight approaches, their scores, and the corrections |
 | `scripts/` | data preparation, SFT training, evaluation, weight averaging, output indexing |
 | `results/tables/` | per-model summaries (both metric columns, 20-seed runs, held-out set, lenient re-judge) |
-| `results/generations/` | every generation, one JSON record per attempt: `prompt`, `completion`, `passed` |
+| `results/generations/` | saved attempts, one JSON record per line with `prompt`, `completion`, `passed` |
 | `results/RAW-INDEX.md` | model → file → line range → pass counts; regenerate with `scripts/build_raw_index.py` |
 
 ## The pipeline as it was run
@@ -30,7 +30,11 @@ The December 1B work is recorded separately. The [December 4 experiment](../resu
 8. Held-out validation (`scripts/eval_heldout.py`) scored seven candidates on 12 new tasks after the candidate list had been fixed. Those results informed the 435M release choice.
 9. Weight averaging: `scripts/soup_models.py` (builds interpolations, with an exact-average self-check before writing anything) and `scripts/soup_sweep.py`.
 
-Orchestration examples live in `scripts/` too: `chain_g_ext.sh` (gold-standard ratio sweep), `chain_night_quality.sh` (seed-noise quantification), `chain_recipe_soup.sh`, `chain_seed_20seeds.sh`, `chain_g9_soup_final.sh` (20-seed precision runs and weight soups). They call the tools above in sequence and log to `logs/`; everything ran serially on a single GPU.
+## Historical scripts
+
+The [shell chains](scripts/) record run order. They assume the old training tree, packed data, masks, checkpoints and logs. For example, [chain_g9_soup_final.sh](scripts/chain_g9_soup_final.sh) changes to the parent directory before calling `sft_train.py`, which now lives in `scripts/`. [build_sft_data.py](scripts/build_sft_data.py) references `os.environ` without importing `os`. The evaluation scripts expect local paths. [rejudge_lenient.py](scripts/rejudge_lenient.py) reads and writes under its own `eval/` directory and executes generated code. These are historical references.
+
+From the repository root, `python post-training/scripts/build_raw_index.py --check` verifies the saved indexes without executing completions. Use `--output-dir <scratch-directory>` to preview a rebuild. The [index](results/RAW-INDEX.md) identifies copies and overlapping samples.
 
 ## Check a recorded score
 
@@ -49,10 +53,10 @@ For other runs, see the [generation index](results/RAW-INDEX.md) and [lenient sc
 
 ## Caveats worth knowing before trusting a number
 
-- In the September seed sweep, changing only the training seed moved a model’s tuning-set score by roughly six points on the reported scale.
+- Each training seed had its own validation-selected checkpoint. Generation seeds sample that checkpoint repeatedly.
 - In the reported comparisons, a checkpoint with better validation loss sometimes scored lower on the code tasks. The release choice used the held-out generations.
 - **The strict metric under-counts.** A correct implementation that sorts a list in place and returns `None`, or appends a usage example after the function, is marked wrong, which is why both columns are reported.
-- **5-seed and 20-seed numbers are different protocols** (different seed sets), so they must not be compared with each other.
+- The five- and twenty-seed tuning protocols share seed 0. Compare within each protocol and avoid double-counting shared attempts.
 - The 12 held-out tasks were used for the final choice among the seven candidates. Their individual pass counts support the comparison on that set.
 - **Checkpoint paths in the shipped tables are historical.** They read `fine-tuning/ckpt_g9_s46/best_val`, the directory layout of the machine that trained them; this repo ships the directory as `post-training/` and no checkpoints, so those paths do not resolve here.
-- The scripts are the working versions from the experiments (paths parameterized, comments in English). The checkpoints they produced are not in the repo; the evidence in `results/` is.
+- Review fields historically labeled `human` include model judgments in the [later audit](../results/post-training-audit/README.md). Use execution flags for pass counts.
